@@ -1,0 +1,16 @@
+Bodri;kutya;2019;24.5;igen
+Cirmi;macska;2021;4.2;igen
+Morzsi;kutya;2023;8.7;nem
+Tapsi;nyúl;2024;1.9;nem
+Mirci;macska;2018;5.1;igen
+Rex;kutya;2016;31.0;igen
+Füles;nyúl;2022;2.3;igen
+Bundás;kutya;2020;18.4;igen
+Kormi;macska;2024;3.0;nem
+Pamacs;tengerimalac;2023;0.9;nem
+Buksi;kutya;2022;12.6;nem
+Lili;macska;2020;4.6;igen
+Zokni;macska;2022;3.8;igen
+Vakarcs;kutya;2025;5.2;nem
+Répa;nyúl;2021;2.6;igen
+Dió;tengerimalac;2024;1.1;igen

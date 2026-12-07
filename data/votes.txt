@@ -1,0 +1,23 @@
+11;8;Orosz Kornél;Diákrádió
+13;21;Urbán Luca;független
+13;36;Vadász Zalán;Filmklub
+9;19;Erdős Milán;Diákrádió
+13;25;Bakos Marcell;Sportkör
+10;9;Jakab Petra;független
+9;34;Bodnár Lili;Zöld Suli
+11;17;Major Dániel;független
+9;12;Fodor Zita;Filmklub
+10;45;Illés Noel;Diákrádió
+9;27;Csonka Áron;Sportkör
+9;41;Deák Hanna;független
+11;33;Nyári Flóra;Sportkör
+11;29;Kardos Vince;Filmklub
+11;52;Lengyel Sára;Zöld Suli
+12;26;Rigó Barnabás;Zöld Suli
+10;38;Gulyás Bálint;Sportkör
+10;22;Hajdú Dorka;Zöld Suli
+12;31;Sipos Lenke;Diákrádió
+13;18;Zentai Boglárka;Zöld Suli
+13;11;Cseh Jázmin;Diákrádió
+12;14;Tamás Olivér;Filmklub
+12;52;Pásztor Emília;Sportkör

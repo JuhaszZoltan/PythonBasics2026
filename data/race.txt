@@ -1,0 +1,15 @@
+101;Kiss Dóra;ifjúsági;27.4
+102;Nagy Bence;felnőtt;22.8
+103;Tóth Lili;ifjúsági;25.1
+104;Varga Máté;szenior;29.6
+105;Szabó Anna;felnőtt;24.3
+106;Horváth Gergő;szenior;31.2
+107;Molnár Zsófia;felnőtt;21.9
+108;Balogh Ádám;ifjúsági;23.7
+109;Fekete Áron;felnőtt;26.5
+110;Papp Zalán;ifjúsági;30.8
+111;Simon Kristóf;szenior;27.9
+112;Vincze Olivér;felnőtt;23.0
+113;Lakatos Bálint;felnőtt;28.4
+114;Hegedűs Noel;ifjúsági;24.9
+115;Major Levente;szenior;33.7

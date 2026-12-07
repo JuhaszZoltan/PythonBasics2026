@@ -1,0 +1,18 @@
+Egri csillagok;Gárdonyi Géza;6;48
+A láthatatlan ember;Gárdonyi Géza;2;7
+Az arany ember;Jókai Mór;5;31
+A kőszívű ember fiai;Jókai Mór;5;29
+Egy magyar nábob;Jókai Mór;2;4
+A Pál utcai fiúk;Molnár Ferenc;8;57
+Légy jó mindhalálig;Móricz Zsigmond;6;35
+Rokonok;Móricz Zsigmond;2;9
+Árvácska;Móricz Zsigmond;3;12
+Szent Péter esernyője;Mikszáth Kálmán;4;26
+A fekete város;Mikszáth Kálmán;2;5
+Abigél;Szabó Magda;7;52
+Az ajtó;Szabó Magda;3;18
+Tüskevár;Fekete István;6;44
+Vuk;Fekete István;4;23
+Édes Anna;Kosztolányi Dezső;4;21
+Pacsirta;Kosztolányi Dezső;2;6
+Iskola a határon;Ottlik Géza;2;11

@@ -1,0 +1,10 @@
+Rántotta;10;tojás, vaj, só
+Palacsinta;30;liszt, tojás, tej, só, olaj
+Paprikás krumpli;45;krumpli, hagyma, paprika, kolbász, só, olaj
+Tejbegríz;15;tej, búzadara, cukor
+Lecsó;35;paprika, paradicsom, hagyma, só, olaj
+Bundás kenyér;15;kenyér, tojás, tej, só, olaj
+Rakott krumpli;75;krumpli, tojás, kolbász, tejföl, só
+Túrós csusza;25;tészta, túró, tejföl, szalonna, só
+Gulyásleves;120;marhahús, krumpli, hagyma, paprika, sárgarépa, só
+Madártej;40;tej, tojás, cukor, vanília
