@@ -2,7 +2,7 @@
 
 Jegyzet és feladatgyűjtemény az ágazati alapvizsga „Programozás Pythonban” feladatához. Teljesen kezdőknek szól: az első fejezet a fájlokkal, a mappákkal és a munkakörnyezettel indul, a tizenkettedik teljes vizsgafeladatsorokkal zár. Egy fejezet egy alkalom anyaga.
 
-**Verzió:** 0.1 (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
+**Verzió:** [0.1](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.1) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
 
 ## Jegyzet
 
