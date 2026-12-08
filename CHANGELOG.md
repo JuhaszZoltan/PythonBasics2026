@@ -7,6 +7,7 @@ A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását köve
 ### Módosítva
 
 - README: a verziószám az aktuális kiadás (release) oldalára mutat.
+- README: állandó link a legfrissebb kiadásra (`/releases/latest`).
 - CHANGELOG: a verziók címsora a kiadás oldalára mutat.
 
 ## [0.1] – 2026-12-07

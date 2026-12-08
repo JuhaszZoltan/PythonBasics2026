@@ -4,6 +4,8 @@ Jegyzet és feladatgyűjtemény az ágazati alapvizsga „Programozás Pythonban
 
 **Verzió:** [0.1](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.1) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
 
+Legfrissebb verzió: https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest
+
 ## Jegyzet
 
 [python-notes.md](python-notes.md)
