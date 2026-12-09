@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="190" viewBox="0 0 520 190">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#52606d"/></marker></defs>
+<rect width="520" height="190" fill="white"/>
+<rect x="104" y="34" width="52" height="46" rx="0" fill="#eaf1fa" stroke="#52606d" stroke-width="1.3"/>
+<text x="130.0" y="62.0" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="15" text-anchor="middle" fill="#1f2933" xml:space="preserve">P</text>
+<rect x="156" y="34" width="52" height="46" rx="0" fill="#fde7a7" stroke="#52606d" stroke-width="1.3"/>
+<text x="182.0" y="62.0" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="15" text-anchor="middle" fill="#1f2933" xml:space="preserve">y</text>
+<rect x="208" y="34" width="52" height="46" rx="0" fill="#fde7a7" stroke="#52606d" stroke-width="1.3"/>
+<text x="234.0" y="62.0" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="15" text-anchor="middle" fill="#1f2933" xml:space="preserve">t</text>
+<rect x="260" y="34" width="52" height="46" rx="0" fill="#fde7a7" stroke="#52606d" stroke-width="1.3"/>
+<text x="286.0" y="62.0" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="15" text-anchor="middle" fill="#1f2933" xml:space="preserve">h</text>
+<rect x="312" y="34" width="52" height="46" rx="0" fill="#eaf1fa" stroke="#52606d" stroke-width="1.3"/>
+<text x="338.0" y="62.0" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="15" text-anchor="middle" fill="#1f2933" xml:space="preserve">o</text>
+<rect x="364" y="34" width="52" height="46" rx="0" fill="#eaf1fa" stroke="#52606d" stroke-width="1.3"/>
+<text x="390.0" y="62.0" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="15" text-anchor="middle" fill="#1f2933" xml:space="preserve">n</text>
+<text x="130.0" y="24" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" text-anchor="middle" fill="#1f5fa8" font-weight="700" xml:space="preserve">0</text>
+<text x="182.0" y="24" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" text-anchor="middle" fill="#1f5fa8" font-weight="700" xml:space="preserve">1</text>
+<text x="234.0" y="24" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" text-anchor="middle" fill="#1f5fa8" font-weight="700" xml:space="preserve">2</text>
+<text x="286.0" y="24" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" text-anchor="middle" fill="#1f5fa8" font-weight="700" xml:space="preserve">3</text>
+<text x="338.0" y="24" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" text-anchor="middle" fill="#1f5fa8" font-weight="700" xml:space="preserve">4</text>
+<text x="390.0" y="24" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="14" text-anchor="middle" fill="#1f5fa8" font-weight="700" xml:space="preserve">5</text>
+<text x="90" y="24" font-family="'DejaVu Sans', 'Segoe UI', Verdana, Arial, sans-serif" font-size="12" text-anchor="end" fill="#5d6878" xml:space="preserve">index</text>
+<path d="M 160 86 v 7 H 308 v -7" fill="none" stroke="#1f5fa8" stroke-width="1.3"/>
+<text x="234.0" y="110" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="13" text-anchor="middle" fill="#1f2933" xml:space="preserve">word[1:4] → "yth"</text>
+<path d="M 108 128 v 7 H 204 v -7" fill="none" stroke="#52606d" stroke-width="1.3"/>
+<text x="156" y="152" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="13" text-anchor="middle" fill="#1f2933" xml:space="preserve">word[:2]</text>
+<path d="M 212 128 v 7 H 412 v -7" fill="none" stroke="#52606d" stroke-width="1.3"/>
+<text x="312" y="152" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="13" text-anchor="middle" fill="#1f2933" xml:space="preserve">word[2:]</text>
+<text x="260" y="180" font-family="'DejaVu Sans', 'Segoe UI', Verdana, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#5d6878" xml:space="preserve">A kezdőindex beletartozik a szeletbe, a záróindex már nem.</text>
+</svg>

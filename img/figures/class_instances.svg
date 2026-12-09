@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="258" viewBox="0 0 620 258">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#52606d"/></marker></defs>
+<rect width="620" height="258" fill="white"/>
+<rect x="20" y="66" width="170" height="118" rx="4" fill="white" stroke="#52606d" stroke-width="1.3" stroke-dasharray="5 4"/>
+<rect x="20" y="66" width="170" height="28" rx="3" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.3"/>
+<text x="105" y="85" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="13" text-anchor="middle" fill="white" font-weight="700" xml:space="preserve">class Contact</text>
+<text x="36" y="118" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="13" text-anchor="start" fill="#1f2933" xml:space="preserve">name: str</text>
+<text x="36" y="142" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="13" text-anchor="start" fill="#1f2933" xml:space="preserve">phone: str</text>
+<text x="36" y="166" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="13" text-anchor="start" fill="#1f2933" xml:space="preserve">city: str</text>
+<text x="105" y="204" font-family="'DejaVu Sans', 'Segoe UI', Verdana, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#5d6878" xml:space="preserve">az osztály: tervrajz</text>
+<rect x="330" y="20" width="250" height="96" rx="4" fill="#eaf1fa" stroke="#52606d" stroke-width="1.3"/>
+<rect x="330" y="20" width="80" height="22" rx="3" fill="#52606d" stroke="#52606d" stroke-width="1.3"/>
+<text x="370" y="36" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="12" text-anchor="middle" fill="white" font-weight="700" xml:space="preserve">first</text>
+<text x="344" y="64" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="12" text-anchor="start" fill="#1f2933" xml:space="preserve">name = "Kiss Dóra"</text>
+<text x="344" y="84" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="12" text-anchor="start" fill="#1f2933" xml:space="preserve">phone = "+36 30 555 0142"</text>
+<text x="344" y="104" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="12" text-anchor="start" fill="#1f2933" xml:space="preserve">city = "Győr"</text>
+<line x1="190" y1="125" x2="326" y2="68" stroke="#52606d" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="330" y="136" width="250" height="96" rx="4" fill="#eaf1fa" stroke="#52606d" stroke-width="1.3"/>
+<rect x="330" y="136" width="80" height="22" rx="3" fill="#52606d" stroke="#52606d" stroke-width="1.3"/>
+<text x="370" y="152" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="12" text-anchor="middle" fill="white" font-weight="700" xml:space="preserve">second</text>
+<text x="344" y="180" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="12" text-anchor="start" fill="#1f2933" xml:space="preserve">name = "Nagy Bence"</text>
+<text x="344" y="200" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="12" text-anchor="start" fill="#1f2933" xml:space="preserve">phone = "+36 20 555 0187"</text>
+<text x="344" y="220" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="12" text-anchor="start" fill="#1f2933" xml:space="preserve">city = "Szeged"</text>
+<line x1="190" y1="125" x2="326" y2="184" stroke="#52606d" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="258" y="70" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="12" text-anchor="middle" fill="#1f5fa8" xml:space="preserve">Contact(…)</text>
+<text x="258" y="190" font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-size="12" text-anchor="middle" fill="#1f5fa8" xml:space="preserve">Contact(…)</text>
+<text x="455" y="250" font-family="'DejaVu Sans', 'Segoe UI', Verdana, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#5d6878" xml:space="preserve">a példányok: önálló objektumok saját adatokkal</text>
+</svg>

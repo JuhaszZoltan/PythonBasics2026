@@ -7,5 +7,5 @@ sh tools/pdf/build_collection.sh python-notes.md \
   "Python programozási alapok" "Jegyzet az ágazati alapvizsgához" "Python programozási alapok"
 echo "kész: python-notes.pdf"
 sh tools/pdf/build_collection.sh python-appendices.md \
-  "Python programozási alapok: kiegészítők" "Kihívások, klasszikus példák, teknőcgrafika, pythonosabban" "Python programozási alapok: kiegészítők"
+  "Python programozási alapok: kiegészítők" "Kihívások, klasszikus példák, teknőcgrafika, pythonosabban, vizsgamegoldások" "Python programozási alapok: kiegészítők"
 echo "kész: python-appendices.pdf"

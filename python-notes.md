@@ -36,7 +36,7 @@ Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed
 - **Egy fejezet egy alkalom.** Az első hét fejezet az eszközöket adja a kezedbe, a 08–11. fejezet az algoritmusokat és az adatfájlok feldolgozását, a 12. fejezet teljes vizsgafeladatsorokkal zár.
 - Minden feladat **egy-két új elemet** hoz, minden más már ismert.
 - A feladatok hétköznapi helyzetekről szólnak, és **kevés bennük a matematika**. A matekos és a versenyjellegű feladatok a kiegészítők A függelékében vannak.
-- Mintamegoldás nincs. A leírás, a minta kimenet és az **Ellenőrizd** táblázat együtt megmutatja, mikor jó a program.
+- A feladatokhoz nincs mintamegoldás: a leírás, a minta kimenet és az **Ellenőrizd** táblázat együtt megmutatja, mikor jó a program. Kivétel a 12. fejezet három vizsgafeladatsora: ezek megoldása a kiegészítők E függelékében van.
 
 **Milyen eszközökkel?** Python, Visual Studio Code, és semmi más. A programok a terminálba írnak és onnan olvasnak. Külön telepítendő csomag (package) egyik feladathoz sem kell.
 
@@ -78,7 +78,9 @@ Egy feladat felépítése:
 5. **Ellenőrizd**: próbáld ki ezeket az eseteket. Ha mind jól működik, kész vagy.
 6. **Továbbfejlesztési lehetőségek**: ötletek a program bővítésére, ha maradt időd.
 
-A fejezetek végén két rövid rész van: a **Mit ír ki?** kódolvasást gyakoroltat (előbb tippelj, utána futtasd le), a **Gyakorló feladatok** otthoni gyakorlásra valók.
+**Ha kevés az idő.** Egy fejezet több feladatot tartalmaz, mint amennyi egy alkalomba kényelmesen belefér. A fejezet fejlécében a **Törzsfeladatok** sor azt az öt-hat feladatot nevezi meg, amelyre a következő fejezetek építenek: ezeket mindenképp oldd meg. A többi feladat ugyanazt gyakoroltatja más helyzetben; órán akkor kerül sorra, ha marad idő, különben otthonra való.
+
+A fejezetek végén négy rövid rész áll: az **Összefoglalás** egy helyre gyűjti a fejezet új elemeit; a **Mit ír ki?** kódolvasást gyakoroltat; a **Kapott program** kész programot ad, amelyet előbb megértesz, utána átalakítasz (a vizsgán is előfordul ilyen feladat); a **Gyakorló feladatok** otthonra valók. A jegyzet végén **Fogalomtár** segít visszakeresni a szakszavakat.
 
 ### A minta kimenetek jelölései
 
@@ -98,6 +100,7 @@ A feladatokban szereplő nevek és adatok kitaláltak, és csak példák: a saj�
 |---|---|
 | **Témakör** | fájl és mappa; a Python és a Visual Studio Code telepítése; az első program; kiírás (`print()`); megjegyzés; a hibaüzenetek olvasása; egész szám, valós szám, szöveg |
 | **Előfeltétel** | semmi: elég, ha tudsz gépelni és egeret használni |
+| **Törzsfeladatok** | 1.1, 1.2, 1.3, 1.5, 1.6 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
 
 Egy program utasítások (statement) sorozata, amelyeket a számítógép sorban, felülről lefelé végrehajt. Az utasításokat egy egyszerű szövegfájlba írod: ez a forráskód (source code). Ebben a fejezetben előkészíted a gépedet, megírod az első programjaidat, és megtanulod elolvasni, mit üzen a Python, ha valamit elrontottál. Hibázni fogsz, mindenki hibázik: a programozás nagy része a hibák megkeresése és kijavítása.
@@ -429,7 +432,7 @@ print(5. vaj)
 > | `SyntaxError` | szintaktikai hiba (syntax error): a sor nem szabályos Python | hiányzó idézőjel, zárójel vagy vessző |
 > | `IndentationError` | hibás behúzás (indentation) | szóköz a sor elején, ahol nem kell |
 > | `NameError` | a Python nem ismeri ezt a nevet | elgépelt név, nagybetű kisbetű helyett, lemaradt idézőjel |
-| `TypeError` | a művelet nem végezhető el ilyen típusú adatokkal | szöveg és szám összeadása |
+> | `TypeError` | a művelet nem végezhető el ilyen típusú adatokkal | szöveg és szám összeadása |
 >
 > **A Python egyszerre csak egy hibát mutat.** Javítsd ki, futtasd újra, és jön a következő. A hiba néha nem abban a sorban van, amelyet az üzenet mutat, hanem az előzőben: ha egy sorban nem találod, nézd meg a fölötte lévőt is.
 >
@@ -537,6 +540,31 @@ Az átírásnál három helyen kellett javítanod a kenyér árát. A következ�
 
 ---
 
+## Összefoglalás
+
+- A program utasítások sorozata egy `.py` kiterjesztésű szövegfájlban. A Python felülről lefelé, sorban hajtja végre őket.
+- A `print()` kiír a terminálba. A szöveg idézőjelek között áll; az üres `print()` üres sort ad.
+- A `#` jel utáni rész megjegyzés: az olvasónak szól, a Python átugorja.
+- Escape karakterek a szövegben: `\n` új sor, `\t` tabulátor, `\"` idézőjel, `\\` maga a `\` jel.
+- A `print()` több adatot is kiír, vesszővel elválasztva. A `sep` megadja, mi kerüljön közéjük, az `end` azt, mi kerüljön a végére.
+- A hibaüzenetet alulról felfelé olvasd: az utolsó sor a hiba fajtája (`SyntaxError`, `IndentationError`, `NameError`), fölötte a hibás sor és a sorszáma. A Python egyszerre egy hibát mutat.
+- A `3` szám, a `"3"` szöveg. Számolni számokkal lehet (`+`, `-`, `*`, `/`); az egész szám típusa `int`, a valósé `float`, a szövegé `str`. A tizedesjel pont.
+
+A fejezet mintái egy programban:
+
+```python
+# Napi ajánlat: a megjegyzés megmondja, mit csinál a program.
+print("Napi ajánlat")                       # szöveg kiírása
+print()                                     # üres sor
+print("Leves:\tgulyásleves")                # \t: tabulátor
+print("Ár:", 1890, "Ft")                    # több adat, közöttük szóköz
+print("06", "1", "555", "0199", sep="-")    # 06-1-555-0199
+print("Két menü: ", end="")                 # a sor nem ér véget
+print(2 * 1890)                             # 3780: a Python számol
+print("3" + "4")                            # 34: két szöveg összefűzve
+print(10 / 4)                               # 2.5: az osztás eredménye float
+```
+
 ## Mit ír ki?
 
 Előbb írd le papírra, szerinted mi jelenik meg, utána futtasd le. Ahol tévedtél, keresd meg az okát a fejezetben.
@@ -579,6 +607,7 @@ print(9 / 3)
 |---|---|
 | **Témakör** | változó és értékadás; bekérés a billentyűzetről (`input()`); típusok és típuskonverzió (`int()`, `float()`); type hint; f-string és kerekítés; aritmetikai operátorok (`//`, `%`, `**`); konstans |
 | **Előfeltétel** | 01. fejezet: `print()`, szöveg és szám, a program futtatása |
+| **Törzsfeladatok** | 2.1, 2.2, 2.3, 2.5, 2.6, 2.9 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
 
 Az előző fejezet programjai mindig ugyanazt írták ki. Egy igazi program adatot kér a felhasználótól, megjegyzi, számol vele, és az eredményt írja ki. Ehhez kell a **változó**. A fejezet végére meg tudod oldani az alapvizsga első, legkönnyebb részfeladatának több korábbi változatát.
@@ -618,6 +647,8 @@ Vác szép hely. Üdv a tanfolyamon!
 > - csupa kisbetű, a szavak között aláhúzás (`snake_case`): `first_name`, `total_price`;
 > - angol szó legyen, és mondja meg, mi van a változóban: `city` jó, `c` vagy `valtozo1` nem;
 > - a Python saját szavai (keyword, például `if`, `for`, `class`) nem használhatók névnek. A VS Code ezeket más színnel írja.
+
+<p class="figure diagram"><img src="img/figures/variable.svg" alt="Két változó: a name tárolóban a Boglárka, a city tárolóban a Vác szöveg" width="440"></p>
 
 > **Új elem: bekérés (`input()`)**
 >
@@ -703,6 +734,8 @@ Havi bruttó fizetés (Ft): «450000»
 > A Python futás közben nem ellenőrzi a jelölést, de a VS Code igen: ha bekapcsoltad a típusellenőrzést (1.1 feladat), aláhúzza, ha a változóba más típusú adat kerülne. A jelölés tehát nem alakít át semmit, csak kimondja a szándékodat, hogy a szerkesztő számon kérhesse.
 >
 > Mostantól **minden változót type hinttel** hozunk létre. Sok más nyelvben, például a C#-ban, ez nem választható, hanem kötelező.
+>
+> Az interneten és más könyvekben talált Python-kódban a változók mellől a típusjelölés többnyire hiányzik. Ez nem hiba: a Python nem követeli meg, a program nélküle is ugyanúgy fut. Mi azért írjuk ki, mert segít a szerkesztőnek és az olvasónak, és előkészíti a következő nyelvet.
 
 **Működés:**
 
@@ -930,6 +963,7 @@ Felvenni kívánt összeg (Ft): «87000»
 > | `x /= 2` | `x = x / 2` |
 > | `x //= 2` | `x = x // 2` |
 > | `x %= 10` | `x = x % 10` |
+> | `x **= 2` | `x = x ** 2` (a `**` a hatványozás jele, a 2.8 feladatban jön) |
 >
 > A type hintet csak egyszer, a változó létrehozásakor kell kiírni.
 
@@ -1023,7 +1057,7 @@ Testtömegindex: 22.7
 
 > **Új elem: hatványozás (`**`)**
 >
-> A `**` operátor hatványoz: `5 ** 2` eredménye `25`, `2 ** 10` eredménye `1024`.
+> A `**` operátor hatványoz: `5 ** 2` eredménye `25`, `2 ** 10` eredménye `1024`. Rövidített értékadása is van: az `x **= 2` ugyanaz, mint az `x = x ** 2` (2.6 feladat).
 >
 > A hatványozás megelőzi a szorzást és az osztást, ezért a `weight / height ** 2` kifejezésben előbb a négyzetre emelés történik meg, utána az osztás. A teljes sorrend:
 >
@@ -1114,6 +1148,38 @@ Fizetendő:            3807 Ft
 
 ---
 
+## Összefoglalás
+
+- A változó névvel ellátott tároló, az `=` jel értéket ad neki. A neve beszédes, kisbetűs, a szavak között aláhúzás áll.
+- Az `input()` mindig szöveget ad vissza. Számoláshoz át kell alakítani: `int()` egész, `float()` valós számot készít belőle.
+- Type hint: a név után kettősponttal a típus (`age: int = 32`). A változó létrehozásakor írjuk ki, egyszer.
+- F-string: `f"Szia, {name}!"`. Formázás a kapcsos zárójelben: `:.2f` két tizedesjegy, `:>8` jobbra, `:<8` balra igazítás 8 karakter szélesen.
+- A konstans a program elején áll, a neve CSUPA_NAGYBETŰ, és a program nem változtatja meg.
+- Operátorok: `+`, `-`, `*`, `/`, egész osztás `//`, maradék `%`, hatványozás `**`. A sorrend: zárójel, hatványozás, szorzás és osztás, összeadás és kivonás.
+- Rövidített értékadás: az `x += 5` ugyanaz, mint az `x = x + 5`.
+- A `round(x)` egészre, a `round(x, 2)` két tizedesjegyre kerekít.
+
+A fejezet mintái egy programban:
+
+```python
+EUR_RATE: float = 392.5                          # konstans
+
+name: str = input("Hogy hívnak? ")               # szöveg bekérése
+minutes: int = int(input("Hány perc? "))         # egész szám bekérése
+euros: float = float(input("Hány euró? "))       # valós szám bekérése
+
+hours: int = minutes // 60                       # egész osztás
+rest: int = minutes % 60                         # maradék
+forints: float = euros * EUR_RATE
+total: int = round(forints)                      # kerekítés egészre
+total += 500                                     # rövidített értékadás
+
+print(f"Szia, {name}!")
+print(f"{minutes} perc = {hours} óra {rest} perc")
+print(f"{euros:.2f} euró = {forints:.2f} Ft")
+print(f"{'Fizetendő':<12}{total:>8} Ft")
+```
+
 ## Mit ír ki?
 
 Előbb írd le papírra, szerinted mi jelenik meg, utána futtasd le.
@@ -1142,6 +1208,50 @@ print(f"{a} + {b} = {a + b}")
 print(f"{3.14159:.2f}")
 ```
 
+## Kapott program: mozijegy
+
+A `cinema.py` fájl a jegyzet `data` mappájában van. Másold a `ch02` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+
+```python
+# Kapott program a 02. fejezethez: mozijegy-foglalás.
+TICKET_PRICE: int = 2600
+POPCORN_PRICE: int = 1500
+
+name: str = input("Név: ")
+tickets: int = int(input("Jegyek száma: "))
+popcorns: int = int(input("Popcorn (db): "))
+
+ticket_total: int = tickets * TICKET_PRICE
+popcorn_total: int = popcorns * POPCORN_PRICE
+total: int = ticket_total + popcorn_total
+
+print(f"Foglalás: {name}")
+print(f"{'Jegy':<10}{tickets:>3} db{ticket_total:>8} Ft")
+print(f"{'Popcorn':<10}{popcorns:>3} db{popcorn_total:>8} Ft")
+print(f"{'Összesen':<16}{total:>8} Ft")
+```
+
+**Előbb értsd meg:**
+
+1. Mit ír ki a program 3 jegyre és 2 popcornra? Számold ki fejben, utána futtasd le.
+2. Mit jelent a kiíró sorokban a `:<10`, a `:>3` és a `:>8`? Írd át az egyiket, és nézd meg, mi változik.
+3. Miért éppen `:<16` áll az „Összesen” sorban? Számold össze, hány karakter széles a fölötte lévő sorokban az első két oszlop a `db` szóval együtt.
+
+**Módosítsd:**
+
+1. Lehessen üdítőt is rendelni, darabja 900 Ft. Az ár konstans legyen, az üdítő kapjon saját sort a kiírásban, és számítson bele a végösszegbe.
+2. Az online foglalás 10% kedvezményt ad. A kedvezmény mértéke konstans. A program írja ki a kedvezmény összegét egészre kerekítve, alatta a fizetendő összeget.
+3. A társaság egyenlően osztja el a fizetendő összeget, annyi felé, ahány jegyet vettek. Írd ki, mennyi jut egy főre egész forintban, és mennyi marad ki az osztásból.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| 4 jegy, 2 popcorn, 1 üdítő | összesen 14300 Ft, kedvezmény 1430 Ft, fizetendő 12870 Ft; fejenként 3217 Ft, marad 2 Ft |
+| 3 jegy, 0 popcorn, 0 üdítő | összesen 7800 Ft, kedvezmény 780 Ft, fizetendő 7020 Ft; fejenként 2340 Ft, marad 0 Ft |
+| Megnézed a kiírás oszlopait | az új sorokban is pontosan egymás alatt állnak |
+
+
 ## Gyakorló feladatok
 
 1. **Lakcím.** Kérd be az irányítószámot, a települést, a közterület nevét, jellegét (utca, tér…) és a házszámot, majd írd ki egy sorban: `2600 Vác, Tavasz utca 12.`
@@ -1164,6 +1274,7 @@ print(f"{3.14159:.2f}")
 |---|---|
 | **Témakör** | logikai érték (`bool`) és relációs operátorok; `if`, `else`, `elif`; blokk és behúzás; szövegek összehasonlítása, `lower()`; logikai operátorok (`and`, `or`, `not`); egymásba ágyazott elágazás; gyökvonás a `math` modulból |
 | **Előfeltétel** | 02. fejezet: változó, bekérés, típuskonverzió, f-string, aritmetikai operátorok (`%`, `**`), konstans |
+| **Törzsfeladatok** | 3.1, 3.2, 3.3, 3.4, 3.6, 3.7 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
 
 Az eddigi programjaid minden futáskor ugyanazokat az utasításokat hajtották végre, ugyanabban a sorrendben. A legtöbb programnak azonban döntenie kell: más történik, ha a jelszó helyes, és más, ha hibás. Ebben a fejezetben megtanulod, hogyan válasszon a program két vagy több lehetőség közül. Ez az **elágazás** (branch).
@@ -1324,7 +1435,7 @@ Egy másik futtatás:
 
 ```text
 Születési éved: «2027»
-Hibás adat: a születési év nem lehet későbbi, mint 2026.
+Hibás adat: a születési év csak 2026 előtti lehet.
 ```
 
 > **Új elem: `bool` típusú változó**
@@ -1332,7 +1443,7 @@ Hibás adat: a születési év nem lehet későbbi, mint 2026.
 > A feltétel eredményét változóban is eltárolhatod. A típusa `bool`:
 >
 > ```python
-> is_valid: bool = birth_year <= CURRENT_YEAR
+> is_valid: bool = birth_year < CURRENT_YEAR
 >
 > if is_valid:
 >     print("Az adat rendben van.")
@@ -1348,7 +1459,7 @@ Hibás adat: a születési év nem lehet későbbi, mint 2026.
 
 1. Új fájl: `age.py`. Az aktuális év legyen konstans.
 2. Kérd be a születési évet egész számként.
-3. Az `is_valid` változóba tedd el, hogy a születési év nem későbbi-e az aktuálisnál.
+3. Az `is_valid` változóba tedd el, hogy a születési év korábbi-e az aktuálisnál. Aki idén született, annak még nincs betöltött életéve, ezért az idei évet sem fogadjuk el.
 4. Ha az adat érvényes, számold ki és írd ki az életkort. Különben írj ki hibaüzenetet; az évszámot a konstansból vedd.
 
 **Ellenőrizd:**
@@ -1356,7 +1467,8 @@ Hibás adat: a születési év nem lehet későbbi, mint 2026.
 | Mit csinálsz? | Mi az elvárt eredmény? |
 |---|---|
 | `1994` | `Idén a(z) 32. életévedet töltöd be.` |
-| `2026` | a 0. életév: ez még érvényes adat |
+| `2025` | az 1. életév: ez a legkésőbbi érvényes születési év |
+| `2026` | hibaüzenet: ez a határeset, az idei év már nem érvényes |
 | `2027` | hibaüzenet |
 | `2008` | a 18. életév |
 
@@ -1813,6 +1925,46 @@ Ilyen kávénk nincs.
 
 ---
 
+## Összefoglalás
+
+- A feltétel értéke `True` vagy `False`, a típusa `bool`. Relációs operátorok: `==`, `!=`, `<`, `<=`, `>`, `>=`.
+- Az `if` sora kettősponttal végződik, a hozzá tartozó blokk négy szóközzel beljebb áll. A behúzás mutatja meg, mi tartozik az elágazáshoz.
+- Az `else` a „különben” ág. Az `elif` további feltételeket ad: felülről lefelé az első igaz ág fut le, a többi kimarad.
+- A változó az elágazás előtt kap kezdőértéket, az ágak csak módosítják, a kiírás a végén áll, egyszer.
+- A szövegek összehasonlítása betűre pontos; a `lower()` metódussal a kis- és nagybetű különbsége eltüntethető.
+- Logikai operátorok: `and` (mindkettő igaz), `or` (legalább az egyik igaz), `not` (tagadás).
+- Egymást kizáró esetekre `if`–`elif`–`else` való, egymástól független feltételekre külön `if` utasítások.
+- A bemenetet számolás előtt ellenőrizd, és hibás adatra adj érthető üzenetet.
+
+A fejezet mintái egy programban:
+
+```python
+ADULT_AGE: int = 18
+
+age: int = int(input("Életkor: "))
+has_card: str = input("Van törzskártyád (i/n)? ").lower()
+price: int = 0                               # kezdőérték az elágazás előtt
+
+if age < 0 or age > 120:                     # a bemenet ellenőrzése
+    print("Hibás életkor.")
+else:
+    if age < 6:                              # egymást kizáró esetek
+        price = 0
+    elif age < ADULT_AGE:
+        price = 1900
+    else:
+        price = 3800
+
+    if has_card == "i" and price > 0:        # független feltétel
+        price -= 500
+
+    is_free: bool = price == 0               # a feltétel értéke változóban
+    if is_free:
+        print("A belépés ingyenes.")
+    else:
+        print(f"A jegy ára: {price} Ft")
+```
+
 ## Mit ír ki?
 
 Előbb írd le papírra, szerinted mi jelenik meg, utána futtasd le. Ahol tévedtél, keresd meg az okát a fejezetben.
@@ -1852,6 +2004,60 @@ if temperature > 0:
 print("vége")
 ```
 
+## Kapott program: kiszállítási díj
+
+A `delivery.py` fájl a jegyzet `data` mappájában van. Másold a `ch03` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+
+```python
+# Kapott program a 03. fejezethez: kiszállítási díj.
+FREE_LIMIT: int = 15000
+NEAR_FEE: int = 990
+FAR_FEE: int = 1690
+
+order_value: int = int(input("A rendelés értéke (Ft): "))
+distance_km: float = float(input("Távolság (km): "))
+fee: int = 0
+
+if order_value >= FREE_LIMIT:
+    fee = 0
+elif distance_km <= 5:
+    fee = NEAR_FEE
+else:
+    fee = FAR_FEE
+
+if fee == 0:
+    print("A kiszállítás ingyenes.")
+else:
+    print(f"Kiszállítási díj: {fee} Ft")
+print(f"Fizetendő: {order_value + fee} Ft")
+```
+
+**Előbb értsd meg:**
+
+1. Mennyi a díj egy 9000 Ft-os rendelésre 3, 5 és 5.1 kilométer távolságra? Tippelj, utána próbáld ki.
+2. Egy 20 000 Ft-os rendelés 3 kilométerre megy. Melyik ág fut le? Mi lenne az eredmény, ha az első két feltétel sorrendjét felcserélnéd?
+3. Miért kap a `fee` változó értéket már az elágazás előtt?
+
+**Módosítsd:**
+
+1. Az 5 kilométeres határ legyen konstans.
+2. A bolt 20 kilométernél messzebbre nem szállít. Ilyenkor a program csak ennyit írjon ki: `Ilyen messzire nem szállítunk.`
+3. Ha a rendelés értéke nem pozitív, vagy a távolság negatív, a program `Hibás adat.` üzenetet adjon, és ne számoljon.
+4. Az expressz kiszállítás 500 Ft felárral jár, akkor is, ha a kiszállítás egyébként ingyenes volna. A program kérdezze meg, kérik-e (`i` vagy `n`), de csak akkor, ha egyáltalán szállít.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| `9000`, `3`, `n` | díj 990 Ft, fizetendő 9990 Ft |
+| `9000`, `3`, `i` | díj 1490 Ft, fizetendő 10490 Ft |
+| `20000`, `12`, `n` | a kiszállítás ingyenes, fizetendő 20000 Ft |
+| `20000`, `3`, `i` | díj 500 Ft, fizetendő 20500 Ft: az expressz felár az ingyenes kiszállításra is rákerül |
+| `9000`, `25` | `Ilyen messzire nem szállítunk.`; az expresszre nem kérdez rá |
+| `-5`, `3` | `Hibás adat.` |
+| `9000`, `20`, `n` | még szállít, a díj 1690 Ft: a 20 kilométer a határ, és az még belefér |
+
+
 ## Gyakorló feladatok
 
 1. **Előjel.** Kérj be egy valós számot, és írd ki, hogy pozitív, negatív vagy nulla.
@@ -1876,6 +2082,7 @@ print("vége")
 |---|---|
 | **Témakör** | ismétlés feltétellel (`while`); ciklusváltozó és számláló; végtelen ciklus; a hibás bemenet újrakérése; összetett ciklusfeltétel; véletlenszám (`random`, `randint()`); összegzés végjelig; `while True` és `break` |
 | **Előfeltétel** | 03. fejezet: feltétel, `if`, `elif`, `else`, logikai operátorok (`and`, `or`); 02. fejezet: összevont értékadás (`+=`, `-=`) |
+| **Törzsfeladatok** | 4.1, 4.2, 4.4, 4.5, 4.6, 4.8 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
 
 A számítógép abban a legjobb, amit az ember a leghamarabb megun: ugyanazt a lépést akárhányszor megismétli, hiba nélkül. Az ismétlést **ciklusnak** (loop) hívjuk. Ebben a fejezetben a ciklus addig fut, amíg egy feltétel igaz. A fejezet második felében a programjaid véletlen számokat is használnak, ettől lesznek belőlük játékok.
@@ -1919,6 +2126,8 @@ Kilövés!
 > 1. **kezdőérték** a ciklus előtt;
 > 2. **feltétel** a `while` sorában;
 > 3. **léptetés** a ciklusmagban, hogy a feltétel egyszer hamissá váljon.
+
+<p class="figure diagram"><img src="img/figures/while_loop.svg" alt="A while ciklus folyamatábrája: kezdőérték, feltétel, igaz ágon a ciklusmag és visszaugrás, hamis ágon a ciklus utáni sor" width="470"></p>
 
 > **Új elem: végtelen ciklus**
 >
@@ -2168,6 +2377,19 @@ Bedobott összeg (0 = vége): «0»
 > ```
 >
 > Ezt a mintát **összegzésnek** hívjuk. A 08. fejezetben, a nevezetes algoritmusok között újra találkozol vele.
+
+> **Jó tudni: a hibakereső (debugger)**
+>
+> Ha a program lefut, de rossz eredményt ad, hibaüzenet nem segít: a hibát neked kell megkeresned. Erre való a **hibakereső** (debugger): megállítja a programot az általad kijelölt sornál, onnan soronként léptetheted, és közben látod a változók értékét. Próbáld ki a kész `piggy_bank.py` programon:
+>
+> 1. Kattints a `total += amount` sor sorszámától balra: piros pötty jelenik meg. Ez a **töréspont** (breakpoint). Az **F9** is ki- és bekapcsolja abban a sorban, ahol a kurzor áll.
+> 2. A ▷ gomb melletti kis nyílra kattintva válaszd a *Python Debugger: Debug Python File* parancsot.
+> 3. Írd be a terminálba az első összeget. A program a töréspontnál megáll: a sor kiemelést kap, és **még nem hajtódott végre**.
+> 4. Bal oldalon, a *Run and Debug* panel *Variables* részében látod a változók pillanatnyi értékét. A szerkesztő is megmutatja, ha az egeret egy változó neve fölé viszed.
+> 5. Az **F10** (*Step Over*) végrehajtja a kiemelt sort, és a következőn áll meg. Lépkedj, és figyeld, hogyan változik a `total` és a `count`. Amikor a program bekérésnél vár, a terminálba kell gépelned.
+> 6. Az **F5** (*Continue*) a következő töréspontig futtatja a programot, a **Shift+F5** (*Stop*) leállítja.
+>
+> A végén kapcsold ki a töréspontot: kattints újra a piros pöttyre. A hibakereső nem csak hibás programhoz jó: ha egy ciklus működését nem érted, léptesd végig vele.
 
 **Működés:**
 
@@ -2455,6 +2677,53 @@ A szabályok: mindkét csiga minden körben 1 és 6 centiméter közötti vélet
 
 ---
 
+## Összefoglalás
+
+- A `while` ciklus magja addig ismétlődik, amíg a feltétel igaz. A feltételt a ciklusmag előtt vizsgálja, ezért előfordulhat, hogy a mag egyszer sem fut le.
+- Három dolog kell hozzá: kezdőérték a ciklus előtt, feltétel, és a ciklusmagban egy lépés, amely a feltételt egyszer hamissá teszi. Ha ez kimarad, végtelen ciklus lesz; a programot a Ctrl+C állítja le.
+- Hibás bemenet újrakérése: bekérés a ciklus előtt, és újra a ciklusmag végén.
+- A számláló egyesével nő (`count += 1`), a gyűjtőváltozó összead (`total += amount`); mindkettő 0-ról indul.
+- A végjel megbeszélt érték (például a 0), amely a bevitel végét jelzi, és nem számít bele az adatokba.
+- Véletlen egész szám: `from random import randint`; a `randint(1, 6)` mindkét határt tartalmazza.
+- Összetett ciklusfeltételnél a ciklus után kell eldönteni, melyik rész miatt állt meg.
+- A `while True:` és a `break` akkor jó, ha a kilépés feltétele a ciklusmag közepén derül ki.
+
+A fejezet mintái egy programban:
+
+```python
+from random import randint
+
+MAX_ROLLS: int = 10
+
+total: int = 0                               # gyűjtőváltozó
+count: int = 0                               # számláló
+amount: int = int(input("Összeg (0 = vége): "))
+
+while amount != 0:                           # ismétlés végjelig
+    total += amount
+    count += 1
+    amount = int(input("Összeg (0 = vége): "))
+
+print(f"{count} tétel, összesen {total} Ft")
+
+rolls: int = 1
+dice: int = randint(1, 6)                    # véletlen egész 1 és 6 között
+
+while dice != 6 and rolls < MAX_ROLLS:       # összetett feltétel
+    dice = randint(1, 6)
+    rolls += 1
+
+if dice == 6:                                # miért állt meg a ciklus?
+    print(f"{rolls} dobás kellett a hatoshoz.")
+else:
+    print(f"{MAX_ROLLS} dobásból nem jött ki hatos.")
+
+while True:                                  # kilépés a ciklus közepéről
+    answer: str = input("Kilépsz (i/n)? ").lower()
+    if answer == "i":
+        break
+```
+
 ## Mit ír ki?
 
 Előbb írd le papírra, szerinted mi jelenik meg, utána futtasd le. Érdemes táblázatban követned, hogyan változik körönként a változók értéke.
@@ -2500,6 +2769,50 @@ while count < 3:
 print("F:", word)
 ```
 
+## Kapott program: gyűjtés
+
+A `savings.py` fájl a jegyzet `data` mappájában van. Másold a `ch04` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+
+```python
+# Kapott program a 04. fejezethez: gyűjtés egy célra.
+GOAL: int = 30000
+
+saved: int = 0
+weeks: int = 0
+
+while saved < GOAL:
+    amount: int = int(input("Mennyit teszel félre ezen a héten (Ft)? "))
+    saved += amount
+    weeks += 1
+    print(f"Eddig {saved} Ft gyűlt össze.")
+
+print(f"Megvan! {weeks} hét alatt {saved} Ft-ot gyűjtöttél.")
+```
+
+**Előbb értsd meg:**
+
+1. Hányszor fut le a ciklusmag, ha minden héten 10 000 Ft-ot teszel félre? És ha az első héten 40 000 Ft-ot?
+2. Mi történik, ha minden héten `0`-t írsz be? Hogyan állítod le a programot?
+3. Mi történik, ha negatív összeget írsz be?
+
+**Módosítsd:**
+
+1. A cél ne konstans legyen: a program az elején kérje be.
+2. Az „Eddig … gyűlt össze” sor helyett a program azt írja ki, mennyi hiányzik még. Ha a cél megvan, ez a sor maradjon el.
+3. A program ne fogadjon el negatív összeget: figyelmeztessen, és kérje újra (4.2 feladat). A hibás próbálkozás ne számítson hétnek.
+4. A gyűjtés legfeljebb 10 hétig tart; a határ konstans. Ha addig nem jön össze a cél, a program ezt írja ki, azzal együtt, mennyi hiányzik.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Cél `30000`; `10000`, `15000`, `5000` | `Még 20000 Ft hiányzik.`, `Még 5000 Ft hiányzik.`, majd `Megvan! 3 hét alatt 30000 Ft-ot gyűjtöttél.` |
+| Cél `30000`; `10000`, `-500`, `15000`, `5000` | a `-500` után figyelmeztetés és új kérdés; a végén ugyanúgy 3 hét |
+| Cél `30000`; tízszer `1000` | a tizedik hét után: `10 hét alatt nem jött össze: 20000 Ft hiányzik.` |
+| Cél `30000`; kilencszer `1000`, majd `21000` | a tizedik héten éppen összejön: `Megvan!` |
+| Cél `0` | a ciklusmag egyszer sem fut le: `Megvan! 0 hét alatt 0 Ft-ot gyűjtöttél.` |
+
+
 ## Gyakorló feladatok
 
 1. **Páros számok.** Írd ki a páros számokat 2-től 20-ig, mindegyiket külön sorba.
@@ -2523,6 +2836,7 @@ print("F:", word)
 |---|---|
 | **Témakör** | számlálós ciklus (`for`, `range()`); ciklus és elágazás együtt; egymásba ágyazott ciklus; a szöveg mint karaktersorozat: `len()`, indexelés, bejárás, szeletelés; szövegmetódusok (`upper()`, `strip()`, `replace()`, `isalpha()`, `isdigit()`, `startswith()`, `endswith()`); tartalmazás (`in`) |
 | **Előfeltétel** | 04. fejezet: `while`, számláló, gyűjtőváltozó; 03. fejezet: elágazás, `lower()`; 02. fejezet: igazítás az f-stringben |
+| **Törzsfeladatok** | 5.1, 5.2, 5.5, 5.7, 5.8, 5.10 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
 
 Az előző fejezet 4.6 feladatában pontosan ötször kellett ismételni, és ehhez három sor kellett: kezdőérték, feltétel, léptetés. Ha a három közül egy kimarad, kész a végtelen ciklus. Az előre ismert számú ismétlésre a `for` ciklus való, amely mindhármat egyetlen sorba sűríti. A fejezet második felében kiderül, hogy a `for` a szöveg betűin is végig tud menni, és megtanulod darabokra szedni a szövegeket.
@@ -2893,6 +3207,8 @@ A L M A
 >
 > A szöveg karakterei nem írhatók át: a `word[0] = "A"` hibát okoz. Ha más szöveg kell, újat kell készíteni.
 
+<p class="figure diagram"><img src="img/figures/string_index.svg" alt="Az alma szó négy karaktere a 0–3 indexszel, alatta a hátulról számolt −4 és −1 közötti indexek" width="400"></p>
+
 > **Új elem: a szöveg bejárása**
 >
 > A karaktereken kétféleképp mehetsz végig. Ha a sorszámra is szükséged van, az indexeken:
@@ -2965,6 +3281,8 @@ Ez a szó visszafelé olvasva is ugyanaz.
 > ```
 >
 > A szeletelés az indexeléssel ellentétben nem okoz hibát, ha a szöveg rövidebb: az `"ab"[:3]` eredménye egyszerűen `ab`.
+
+<p class="figure diagram"><img src="img/figures/string_slice.svg" alt="A Python szó hat karaktere indexekkel; kiemelve az 1–3 indexű karakterek, vagyis a word[1:4] szelet" width="440"></p>
 
 **Működés:**
 
@@ -3155,6 +3473,45 @@ A szabályok: a jelszó legalább 8 karakter hosszú; van benne betű; van benne
 
 ---
 
+## Összefoglalás
+
+- A `for i in range(n):` ciklus n-szer ismétel; az `i` értéke 0-tól n − 1-ig megy.
+- A `range()` három alakja: `range(vég)`, `range(kezdet, vég)`, `range(kezdet, vég, lépés)`. A vég soha nincs benne.
+- Ha előre tudod, hány ismétlés kell, `for` ciklust írj; ha nem, `while` ciklust.
+- Kiírás egy sorba ciklusból: `print(…, end=" ")`, a ciklus után egy üres `print()` zárja le a sort.
+- A szöveg karakterek sorozata: a `len()` a hosszát adja, az index 0-tól indul, a `-1` az utolsó karakter.
+- Bejárás karakterenként: `for char in text:`. Ha az index is kell: `for i in range(len(text)):`.
+- Szeletelés: `text[kezdet:vég]`, a vég itt sincs benne; a `text[::-1]` a szöveg visszafelé.
+- Tartalmazás: `in` és `not in`. Szövegmetódusok: `upper()`, `lower()`, `strip()`, `replace()`, `isalpha()`, `isdigit()`, `startswith()`, `endswith()`. A metódus új szöveget ad vissza, az eredeti nem változik.
+
+A fejezet mintái egy programban:
+
+```python
+VOWELS: str = "aáeéiíoóöőuúüű"
+
+for i in range(1, 10, 2):                    # 1 3 5 7 9
+    print(i, end=" ")
+print()                                      # a sor lezárása
+
+text: str = input("Szöveg: ").strip()        # szóközök le a két végéről
+print(len(text))                             # a szöveg hossza
+print(text[0], text[-1])                     # az első és az utolsó karakter
+print(text[:3], text[-3:])                   # az első és az utolsó három
+print(text[::-1].upper())                    # visszafelé, nagybetűvel
+
+vowels: int = 0
+digits: int = 0
+for char in text.lower():                    # bejárás karakterenként
+    if char in VOWELS:                       # tartalmazás
+        vowels += 1
+    elif char.isdigit():
+        digits += 1
+print(f"{vowels} magánhangzó, {digits} számjegy")
+
+for i in range(len(text)):                   # bejárás indexszel
+    print(f"{i}: {text[i]}")
+```
+
 ## Mit ír ki?
 
 Előbb írd le papírra, szerinted mi jelenik meg, utána futtasd le.
@@ -3196,6 +3553,52 @@ for row in range(3):
     print()
 ```
 
+## Kapott program: felirat keretben
+
+A `banner.py` fájl a jegyzet `data` mappájában van. Másold a `ch05` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+
+```python
+# Kapott program az 05. fejezethez: felirat keretben.
+text: str = input("Felirat: ").strip()
+width: int = len(text) + 4
+
+print("*" * width)
+print(f"* {text.upper()} *")
+print("*" * width)
+
+for i in range(len(text)):
+    print(f"{i + 1}. karakter: {text[i]}")
+
+spaces: int = 0
+for char in text:
+    if char == " ":
+        spaces += 1
+print(f"Szóközök száma: {spaces}")
+```
+
+**Előbb értsd meg:**
+
+1. Miért `len(text) + 4` a keret szélessége?
+2. Milyen számokat állít elő a `range(len(text))` a `Nyitva tartás` feliratra, és miért `i + 1` áll a kiírásban?
+3. Mit ír ki a program, ha a felirat elé és mögé szóközöket gépelsz? És ha csak Entert nyomsz?
+
+**Módosítsd:**
+
+1. A keret karakterét is kérd be. Ha a felhasználó több karaktert ír be, csak az elsőt használd.
+2. A keretbe a felirat alá kerüljön be a felirat visszafelé is, szintén nagybetűvel.
+3. A karakterek felsorolása hátulról előre haladjon; a sorszámok maradjanak az eredetiek.
+4. A szóközök helyett a magánhangzókat számold meg; a nagybetűs magánhangzó is számítson (5.9 feladat).
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| `Nyitva tartás`, `#` | a keret `#` karakterekből áll; a két belső sor: `# NYITVA TARTÁS #` és `# SÁTRAT AVTIYN #` |
+| ugyanez | a felsorolás első sora `13. karakter: s`, az utolsó `1. karakter: N`; magánhangzók száma: 4 |
+| `Zárva`, `=+` | a keret karaktere `=`; magánhangzók száma: 2 |
+| `ÁÉÍ`, `*` | magánhangzók száma: 3 |
+
+
 ## Gyakorló feladatok
 
 1. **Számsor.** Írd ki egy sorba, szóközzel elválasztva az egész számokat 1-től 20-ig, a következő sorba visszafelé 20-tól 1-ig, a harmadikba ötösével 0-tól 100-ig.
@@ -3220,6 +3623,7 @@ for row in range(3):
 |---|---|
 | **Témakör** | lista (`list[str]`, `list[int]`): létrehozás, index, hossz, bejárás, elem módosítása; üres lista feltöltése (`append()`); rendezés (`sort()`); tartalmazás (`in`, `not in`); szöveg darabolása és összefűzése (`split()`, `join()`); `choice()`; `insert()`, `remove()` |
 | **Előfeltétel** | 05. fejezet: `for`, `range()`, `len()`, index, bejárás, `in`; 04. fejezet: `while`, végjel, `randint()` |
+| **Törzsfeladatok** | 6.1, 6.3, 6.4, 6.5, 6.6, 6.8 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
 
 Eddig minden adatnak külön változó kellett. Három vendég nevéhez három változó még elmegy, de harminchoz vagy előre nem ismert számúhoz már nem. A **lista** (list) egyetlen változó, amelyben akárhány adat elfér, sorszámozva. Amit az előző fejezetben a szövegről tanultál (index, hossz, bejárás, `in`), szinte változtatás nélkül működik a listán is. Az alapvizsga legnagyobb feladata listával dolgozik, ezért ez a fejezet a jegyzet egyik legfontosabb része.
@@ -3823,6 +4227,48 @@ Viszlát!
 
 ---
 
+## Összefoglalás
+
+- A lista több adatot tárol egyetlen változóban, sorrendben: `names: list[str] = ["Anna", "Bence"]`. Az üres lista: `[]`.
+- Ami a szövegnél működött, itt is működik: `len()`, index 0-tól, `-1` az utolsó, bejárás `for` ciklussal, `in` és `not in`. A különbség: a lista eleme felülírható (`names[0] = "Zita"`).
+- Az `append()` a lista végére tesz, az `insert(0, …)` az elejére; a `remove()` kiveszi az első ilyen elemet, de előbb nézd meg, benne van-e.
+- A `sort()` helyben rendez. A nagybetű megelőzi a kisbetűt, az ékezetes kezdőbetű a végére kerül.
+- Előbb eltárolni, utána feldolgozni: a listában megmaradnak az adatok, így többször is bejárhatod őket.
+- A `split()` a szöveget darabolja listává (elválasztóval: `split(";")`), a `join()` a listát fűzi szöveggé. A darabok mind szövegek.
+- Új lista válogatással: üres lista, bejárás, feltétel, `append()`.
+- A `choice()` véletlen elemet ad a listából (`from random import choice`).
+
+A fejezet mintái egy programban:
+
+```python
+from random import choice
+
+names: list[str] = ["Lili", "Bence", "Anna"]
+names.append("Dóra")                         # a lista végére
+names.insert(0, "Máté")                      # a lista elejére
+names[1] = "Lilla"                           # elem felülírása
+print(len(names), names[0], names[-1])       # 5 Máté Dóra
+
+if "Bence" in names:                         # törlés előtt ellenőrzés
+    names.remove("Bence")
+
+names.sort()                                 # rendezés helyben
+for i in range(len(names)):                  # bejárás indexszel
+    print(f"{i + 1}. {names[i]}")
+print(", ".join(names))                      # listából szöveg
+print(choice(names))                         # véletlen elem
+
+row: str = "Kovács Anna;1994;Vác\n"
+data: list[str] = row.strip().split(";")     # szövegből lista
+birth_year: int = int(data[1])               # a darabok szövegek!
+
+short_names: list[str] = []                  # új lista válogatással
+for name in names:
+    if len(name) <= 4:
+        short_names.append(name)
+print(short_names)
+```
+
 ## Mit ír ki?
 
 Előbb írd le papírra, szerinted mi jelenik meg, utána futtasd le.
@@ -3864,6 +4310,48 @@ for value in [3, 5, 7]:
 print(total)
 ```
 
+## Kapott program: jelentkezés a kirándulásra
+
+A `class_trip.py` fájl a jegyzet `data` mappájában van. Másold a `ch06` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+
+```python
+# Kapott program a 06. fejezethez: jelentkezés a kirándulásra.
+names: list[str] = ["Dóra", "Bence", "Lili", "Máté", "Anna"]
+
+print(f"Jelentkezők száma: {len(names)}")
+print("Névsor:", ", ".join(names))
+
+new_name: str = input("Új jelentkező: ").strip()
+names.append(new_name)
+names.sort()
+
+for i in range(len(names)):
+    print(f"{i + 1}. {names[i]}")
+```
+
+**Előbb értsd meg:**
+
+1. Mit ír ki a `", ".join(names)` kifejezés? Cseréld ki a sort erre: `print(names)`. Miben más a kimenet?
+2. Jelentkezzen `Gergő`, majd egy másik futtatásban `Ádám`. Hányadik lesz a névsorban, és miért (6.3 feladat)?
+3. Mi történik, ha olyan valaki jelentkezik, aki már szerepel a listán?
+
+**Módosítsd:**
+
+1. Aki már szerepel a listán, azt a program ne vegye fel újra, hanem írja ki: `Ő már jelentkezett.`
+2. Egy név helyett akárhányat lehessen megadni, üres sorig (6.3 feladat).
+3. A kiránduláson 7 hely van; ez konstans. Aki ezután jelentkezik, várólistára kerül: ez egy második lista. A program a végén a várólistát is írja ki.
+4. A jelentkezés lezárása után a program kérdezze meg, ki mondja le a kirándulást, és törölje a névsorból (6.10 feladat). Ha nincs ilyen nevű jelentkező, közölje; üres sorra ne tegyen semmit.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| `Gergő`, `Lili`, `Zsófi`, `Ádám`, Enter; lemondja: `Bence` | `Lili` nevére `Ő már jelentkezett.`; `Ádám` várólistára kerül; a névsor: Anna, Dóra, Gergő, Lili, Máté, Zsófi; várólista: Ádám |
+| Enter; lemondja: `Peti` | `Nincs ilyen nevű jelentkező.`; a névsor az eredeti öt név |
+| Enter, Enter | az eredeti öt név, a várólista üres |
+| `Ádám`, `Ádám`, Enter, Enter | a második `Ádám` nevére `Ő már jelentkezett.`; a névsorban egyszer szerepel, a végén |
+
+
 ## Gyakorló feladatok
 
 1. **Évszakok.** Vedd fel listába a négy évszak nevét, és írd ki őket sorszámozva, majd fordított sorrendben is.
@@ -3888,6 +4376,7 @@ print(total)
 |---|---|
 | **Témakör** | saját függvény (`def`); paraméter és argumentum, alapértelmezett érték; visszatérési érték (`return`), `None`; logikai függvény; lokális változó; saját modul (`import`, `from … import`, `as`); kapott program kiegészítése; program felépítése függvényekből |
 | **Előfeltétel** | 06. fejezet: lista, `split()`, `choice()`; 05. fejezet: szövegek bejárása, szövegmetódusok; 04. fejezet: `while True` és `break` |
+| **Törzsfeladatok** | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
 
 Függvényeket az első programod óta használsz: a `print()`, az `input()`, a `len()` és a `randint()` mind az. Eddig mások által megírt függvényeket hívtál meg; ebben a fejezetben sajátokat írsz. A **függvény** (function) névvel ellátott programrészlet, amelyet annyiszor hívhatsz meg, ahányszor csak kell. Ettől a program rövidebb lesz, mert semmit nem kell kétszer leírni, és olvashatóbb, mert a részek neve elárulja, mit csinálnak. Aki a függvényt használja, annak nem kell tudnia, hogyan működik belül: elég a neve, a bemenete és az eredménye.
@@ -4172,6 +4661,12 @@ Osztályzat: «4»
 >
 > A függvény a külvilággal a paraméterein és a visszatérési értékén keresztül érintkezik. A program elején megadott konstansokat a függvények is olvashatják.
 
+> **Jó tudni: az `isdigit()` nem tökéletes szűrő**
+>
+> Az `isdigit()` néhány különleges karakterre is igazat ad, amelyből az `int()` nem tud számot készíteni. Ilyen a felső indexbe írt kettes: a `"²".isdigit()` értéke `True`, az `int("²")` mégis `ValueError` hibával leáll. Ritka eset, a vizsgán nem kell vele számolnod.
+>
+> A teljes megoldás a **kivételkezelés** (exception handling): a program megpróbálja az átalakítást, és ha nem sikerül, nem áll le, hanem azt teszi, amit előírsz neki. Ez a `try`–`except` szerkezet; a kiegészítők D.10 szakasza mutatja be, ugyanezen a függvényen.
+
 **Működés:**
 
 1. Új fájl: `safe_input.py`.
@@ -4228,6 +4723,8 @@ Hőmérséklet (°C): «20»
 > Az importáláskor a Python **lefuttatja a modul teljes tartalmát**. Ezért a modulba csak konstansok és függvénydefiníciók kerüljenek, bekérés és kiírás ne: az a főprogram dolga.
 >
 > A modul neve ne egyezzen a Python saját moduljainak nevével (lásd a 4.4 feladat figyelmeztetését).
+>
+> Több összetartozó modul egy mappába gyűjtve **csomagot** (package) alkot. A Pythonnal együtt települő modulok és csomagok neve együtt standard library. Mások csomagjait külön telepíteni is lehet, de ehhez a jegyzethez egyre sincs szükség; a kiegészítők D.14 szakasza szól róluk.
 
 **Működés:**
 
@@ -4381,6 +4878,22 @@ NYERTÉL! A szó: vonat
 >
 > Látod, hogy lista is lehet paraméter. A tervezés menete mindig ez: előbb a táblázat (mit, miből, mivé), utána a legegyszerűbb függvény törzse, a kipróbálása, és csak a végén a többit összefogó függvény.
 
+> **Jó tudni: a paraméterként kapott lista nem másolat**
+>
+> Ha a függvényben egy paraméternek új értéket adsz, a hívó változója nem változik meg. A lista **elemeinek** módosítása más: a függvény ugyanazt a listát kapja meg, amelyet a hívó átadott, nem egy másolatát. Amit a függvény beletesz vagy kivesz belőle, az a hívónál is látszik:
+>
+> ```python
+> def add_guess(guessed: list[str], letter: str) -> None:
+>     guessed.append(letter)
+>
+>
+> letters: list[str] = ["o"]
+> add_guess(letters, "t")
+> print(letters)      # ['o', 't']
+> ```
+>
+> Ezt ki lehet használni, de könnyű meglepődni rajta. Ebben a jegyzetben a függvények a kapott listát csak olvassák; ha új lista kell, a függvény újat készít, és azt adja vissza (8.8 feladat).
+
 **Működés:**
 
 1. Új fájl: `hangman.py`. A szavak konstans listában legyenek (legalább tíz szó), a megengedett hibák száma (6) szintén konstans.
@@ -4413,6 +4926,46 @@ A 4.7 feladat módszerével dolgozz: fejlesztés közben írasd ki a kisorsolt s
 - A három függvény kerüljön külön modulba, a főprogram pedig csak importálja és elindítja a játékot.
 
 ---
+
+## Összefoglalás
+
+- A `def` definiálja a függvényt; lefutni csak akkor fut le, amikor meghívod. A definíciók a fájl elején állnak, alattuk a főprogram.
+- A paraméter a definícióban szereplő név, az argumentum az az érték, amelyet híváskor átadsz. A paraméternek alapértelmezett értéke is lehet (`greeting: str = "Szia"`).
+- A `return` visszaadja az eredményt, és befejezi a függvényt. Ha a függvény nem ad vissza semmit, a típusjelölése `-> None`.
+- Kiírni vagy visszaadni? A számoló függvény adja vissza az eredményt; hogy mi lesz vele, azt a hívó dönti el.
+- A logikai függvény neve kérdés (`is_even`), az eredménye `bool`, és közvetlenül az `if` feltételébe írható.
+- A függvényben létrehozott változó és a paraméter lokális: csak a függvényen belül létezik.
+- Minden `.py` fájl modul: `from converter import miles_to_km`. A modulba csak konstans és definíció kerüljön.
+- A paraméterként kapott lista nem másolat: amit a függvény módosít rajta, az a hívónál is látszik.
+
+A fejezet mintái egy programban:
+
+```python
+VAT_PERCENT: int = 27
+EXPENSIVE_LIMIT: int = 10000
+
+
+def gross_price(net: int, vat_percent: int = VAT_PERCENT) -> int:
+    vat: float = net * vat_percent / 100     # lokális változó
+    return round(net + vat)                  # visszatérési érték
+
+
+def is_expensive(price: int) -> bool:        # logikai függvény
+    return price > EXPENSIVE_LIMIT
+
+
+def print_price(name: str, net: int) -> None:
+    gross: int = gross_price(net)            # függvény hív függvényt
+    mark: str = ""
+    if is_expensive(gross):
+        mark = " (drága)"
+    print(f"{name}: {gross} Ft{mark}")
+
+
+print_price("füzet", 450)                    # argumentumok sorrend szerint
+print_price(net=12000, name="táska")         # argumentumok név szerint
+print(gross_price(1000, 5))                  # az alapértelmezés felülírva
+```
 
 ## Mit ír ki?
 
@@ -4450,6 +5003,59 @@ print(price)
 print(show("x"))
 ```
 
+## Kapott program: belépőjegyek
+
+A `ticket_prices.py` fájl a jegyzet `data` mappájában van. Másold a `ch07` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+
+```python
+# Kapott program a 07. fejezethez: belépőjegyek ára.
+ADULT_PRICE: int = 2400
+
+
+def ticket_price(age: int) -> int:
+    if age < 6:
+        return 0
+    elif age < 18:
+        return ADULT_PRICE // 2
+    else:
+        return ADULT_PRICE
+
+
+def print_ticket(name: str, age: int) -> None:
+    print(f"{name} ({age} éves): {ticket_price(age)} Ft")
+
+
+print_ticket("Dóra", 16)
+print_ticket("Bence", 34)
+print_ticket("Lili", 4)
+```
+
+**Előbb értsd meg:**
+
+1. Melyik függvény hívja a másikat? Kövesd végig sorról sorra, mi történik a `print_ticket("Dóra", 16)` hívásnál.
+2. Mit ad vissza a `ticket_price()` függvény az 5, a 6, a 17 és a 18 éves látogatóra? Tippelj, utána írasd ki.
+3. Mit ír ki a `print(print_ticket("Lili", 4))` sor, és miért két sort (7.3 feladat)?
+
+**Módosítsd:**
+
+1. A 65 éves és idősebb látogatók jegye 1500 Ft. Az ár és a korhatár is konstans.
+2. Hétvégén minden fizetős jegy 300 Ft-tal drágább; az ingyenes jegy ingyenes marad. A `ticket_price()` függvény kapjon `is_weekend: bool` paramétert `False` alapértelmezett értékkel, így a meglévő hívások változatlanul működnek (7.2 feladat).
+3. Írj `family_total(ages: list[int], is_weekend: bool = False) -> int` függvényt, amely egy család jegyeinek összegét adja vissza. Próbáld ki a `[34, 36, 16, 4]` listával.
+4. A `ticket_price()` és a `family_total()` függvény a konstansokkal együtt kerüljön a `tickets.py` modulba; a főprogram importálja őket (7.6 feladat).
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| `print_ticket("Margit", 70)` | `Margit (70 éves): 1500 Ft` |
+| `ticket_price(64)`, `ticket_price(65)` | 2400 és 1500: a 65 éves már kedvezményes |
+| `ticket_price(34, True)` | 2700 |
+| `ticket_price(4, True)` | 0: az ingyenes jegyre nem kerül felár |
+| `family_total([34, 36, 16, 4])` | 6000 |
+| `family_total([34, 36, 16, 4], True)` | 6900: három fizetős jegy, háromszor 300 Ft felár |
+| A három eredeti `print_ticket()` hívás | ugyanazt írja ki, mint a módosítás előtt |
+
+
 ## Gyakorló feladatok
 
 1. **Keret.** Írj `print_boxed(text: str) -> None` függvényt, amely a szöveget csillagokból álló keretben írja ki. A keret szélessége igazodjon a szöveg hosszához.
@@ -4473,6 +5079,7 @@ print(show("x"))
 |---|---|
 | **Témakör** | az algoritmus fogalma; összegzés; átlag és az üres lista esete; megszámlálás; arány és százalék; kiválogatás új listába; több algoritmus egymás után; párhuzamos listák bejárása indexszel; algoritmus függvényként; nyomkövetés táblázattal |
 | **Előfeltétel** | 07. fejezet: függvény, paraméter, `return`, modul; 06. fejezet: lista, bejárás, `append()`; 05. fejezet: `for`, elágazás a ciklusmagban |
+| **Törzsfeladatok** | 8.1, 8.2, 8.3, 8.5, 8.7, 8.8 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
 
 Az **algoritmus** (algorithm) egy feladat megoldásának lépésekre bontott, pontos leírása. Vannak feladatok, amelyek minden programban újra és újra előkerülnek: mennyi az összeg, hány darab felel meg egy feltételnek, melyek azok. Ezek megoldását nem kell minden alkalommal kitalálni: a bevált, névvel ellátott megoldásokat **nevezetes algoritmusoknak** (a magyar szakirodalomban programozási tételeknek) hívjuk.
@@ -4970,6 +5577,52 @@ Hármasnál jobb jegyek száma: 4
 
 ---
 
+## Összefoglalás
+
+- Minden algoritmus ugyanarra a vázra épül: kezdőérték a ciklus előtt, a lista bejárása, frissítés a ciklusmagban, az eredmény felhasználása a ciklus után.
+- Összegzés: a gyűjtőváltozó 0-ról indul, a ciklusmag hozzáadja az elemet.
+- Átlag: az összeg osztva a darabszámmal. Üres listára nincs átlag, ezért előbb a `len()` értékét kell megvizsgálni.
+- Megszámlálás: a számláló 0-ról indul, és csak akkor nő, ha a feltétel teljesül.
+- Arány százalékban: a megszámolt darab osztva az összes elem számával, szorozva százzal.
+- Kiválogatás: üres listából indulunk, és a feltételnek megfelelő elemek `append()` hívással kerülnek bele.
+- Párhuzamos listákban ugyanaz az index ugyanahhoz a dologhoz tartozik, ezért indexszel járjuk be őket: `for i in range(len(…)):`.
+- Az algoritmus függvénybe tehető: a lista a paraméter, az eredmény a visszatérési érték.
+- Ha nem érted, mit csinál egy ciklus, vezess nyomkövetési táblázatot: körönként egy sor, változónként egy oszlop.
+
+A fejezet mintái egy programban:
+
+```python
+PASS_LIMIT: int = 40
+NAMES: list[str] = ["Dóra", "Bence", "Lili", "Máté", "Anna"]
+POINTS: list[int] = [72, 38, 91, 55, 40]
+
+
+def average_of(numbers: list[int]) -> float:     # algoritmus függvényben
+    total: int = 0                               # összegzés
+    for number in numbers:
+        total += number
+    return total / len(numbers)
+
+
+passed: int = 0                                  # megszámlálás
+for point in POINTS:
+    if point >= PASS_LIMIT:
+        passed += 1
+
+if len(POINTS) == 0:                             # az üres lista esete
+    print("Nincs adat.")
+else:
+    average: float = average_of(POINTS)
+    percent: float = passed / len(POINTS) * 100  # arány
+    print(f"Átlag: {average:.1f} pont, átment: {percent:.0f}%")
+
+    above: list[str] = []                        # kiválogatás
+    for i in range(len(POINTS)):                 # párhuzamos listák
+        if POINTS[i] > average:
+            above.append(NAMES[i])
+    print("Átlag felett:", ", ".join(above))
+```
+
 ## Mit ír ki?
 
 Előbb készíts nyomkövetési táblázatot papíron, utána futtasd le.
@@ -5014,6 +5667,54 @@ print("F:", total)
 print("G:", total / len(numbers))
 ```
 
+## Kapott program: egy év csapadéka
+
+A `rainfall.py` fájl a jegyzet `data` mappájában van. Másold a `ch08` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+
+```python
+# Kapott program a 08. fejezethez: egy év csapadéka.
+MONTHS: list[str] = [
+    "január", "február", "március", "április", "május", "június",
+    "július", "augusztus", "szeptember", "október", "november", "december",
+]
+RAINFALL: list[int] = [32, 28, 35, 47, 68, 71, 54, 49, 43, 39, 52, 41]
+
+total: int = 0
+for amount in RAINFALL:
+    total += amount
+print(f"Éves csapadék: {total} mm")
+
+wet_months: int = 0
+for amount in RAINFALL:
+    if amount >= 50:
+        wet_months += 1
+print(f"Csapadékos hónapok száma: {wet_months}")
+```
+
+**Előbb értsd meg:**
+
+1. Melyik két algoritmust látod a programban? Mi a kezdőértékük, és mi történik a ciklusmagban?
+2. Készíts nyomkövetési táblázatot (8.1 feladat) a megszámlálás első hat lépéséről.
+3. A két ciklus ugyanazt a listát járja be. Össze lehetne vonni őket egyetlen ciklusba? Mi szól mellette, és mi ellene?
+
+**Módosítsd:**
+
+1. Az 50 milliméteres határ legyen konstans.
+2. Írd ki a havi átlagot egy tizedesjegyre. Gondolj az üres listára is (8.2 feladat).
+3. Sorold fel név szerint az átlag feletti hónapokat. A két lista párhuzamos: indexszel járd be őket (8.7 feladat).
+4. Száraz az a hónap, amelyben 40 milliméternél kevesebb eső esett; ez a határ is konstans. A hónapok hány százaléka volt száraz (8.4 feladat)?
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Lefuttatod | éves csapadék 559 mm, csapadékos hónapok száma 4, havi átlag 46.6 mm |
+| Az átlag feletti hónapok | április, május, június, július, augusztus, november |
+| A száraz hónapok aránya | 33.3% (12 hónapból 4) |
+| A csapadékos határt 60-ra írod | a csapadékos hónapok száma 2 |
+| A `RAINFALL` listát kiüríted (`[]`) | éves csapadék 0 mm, 0 csapadékos hónap, utána `Nincs adat.`; a program nem áll le hibával |
+
+
 ## Gyakorló feladatok
 
 Az 1–6. feladat adatai: egy webáruház tíz rendelésének értéke forintban: `12990, 4500, 8900, 25990, 3200, 15400, 7990, 1990, 31500, 9900`.
@@ -5040,6 +5741,7 @@ Az 1–6. feladat adatai: egy webáruház tíz rendelésének értéke forintban
 |---|---|
 | **Témakör** | maximum- és minimumkiválasztás: az érték és a hely (index); holtverseny; eldöntés („van-e?”, „mind?”); lineáris keresés és a „nincs ilyen” eset; különböző értékek listája; a beépített megfelelők (`sum()`, `min()`, `max()`, `count()`, `index()`); feltételes szélsőérték két algoritmusból |
 | **Előfeltétel** | 08. fejezet: összegzés, megszámlálás, kiválogatás, párhuzamos listák, nyomkövetés; 07. fejezet: függvény, `return` a ciklusból; 06. fejezet: `in`, `not in`, `sort()`, `join()`; 04. fejezet: `break` |
+| **Törzsfeladatok** | 9.1, 9.2, 9.3, 9.4, 9.6, 9.7 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
 
 Az előző fejezet négy algoritmusa arra felelt, **mennyi** és **melyek**. Ebben a fejezetben négy újabb kérdés következik: **melyik a legnagyobb** vagy a legkisebb, **van-e** olyan, **hol van**, és **hányféle** érték fordul elő. A váz ugyanaz marad (kezdőérték, bejárás, frissítés, eredmény), de a kezdőérték már nem mindig 0: ezen múlik a legtöbb hiba, ezért minden feladatnál külön megnézzük.
@@ -5569,6 +6271,56 @@ Márka (üres: vége): «»
 
 ---
 
+## Összefoglalás
+
+- Maximum és minimum értéke: a kezdőérték az első elem (soha nem a 0), a ciklusmag akkor cseréli le, ha nagyobbat, illetve kisebbet talál.
+- A szélsőérték helye: az indexet jegyezzük meg (`max_index = 0`, a bejárás az 1 indextől indul). Az indexből az érték és párhuzamos listánál a hozzá tartozó másik adat is kiolvasható.
+- Holtversenynél a `>` jellel az első, a `>=` jellel az utolsó legnagyobb elem marad meg.
+- Eldöntés („van-e olyan?”): a jelzőváltozó `False`-ról indul, találatnál `True` lesz, és a `break` kilép.
+- „Mind olyan?”: ellenpéldát keresünk. Függvényben a ciklusmagban `return False`, a ciklus után `return True` áll.
+- Keresés („hol van?”): az index −1-ről indul, találatnál megkapja a helyet, és a `break` kilép. A „nincs ilyen” ágat mindig meg kell írni.
+- Különböző értékek: üres listából indulunk, és csak azt az elemet vesszük fel, amely még nincs benne (`not in`).
+- A beépített megfelelők (`sum()`, `min()`, `max()`, `count()`, `index()`) egyszerű kérdésre jók; feltételes kérdéshez a saját ciklus kell.
+
+A fejezet mintái egy programban:
+
+```python
+PASS_LIMIT: int = 40
+NAMES: list[str] = ["Dóra", "Bence", "Lili", "Máté", "Anna"]
+POINTS: list[int] = [72, 38, 91, 55, 91]
+
+max_index: int = 0                               # a legnagyobb elem helye
+for i in range(1, len(POINTS)):
+    if POINTS[i] > POINTS[max_index]:
+        max_index = i
+print(f"A legjobb: {NAMES[max_index]} ({POINTS[max_index]} pont)")
+
+has_failed: bool = False                         # eldöntés: van-e olyan?
+for point in POINTS:
+    if point < PASS_LIMIT:
+        has_failed = True
+        break
+print(f"Volt bukás: {has_failed}")
+
+name: str = input("Kit keresel? ")
+index: int = -1                                  # keresés: hol van?
+for i in range(len(NAMES)):
+    if NAMES[i] == name:
+        index = i
+        break
+
+if index == -1:                                  # a „nincs ilyen” ág
+    print("Nincs ilyen nevű tanuló.")
+else:
+    print(f"{name}: {POINTS[index]} pont")
+
+different: list[int] = []                        # különböző értékek
+for point in POINTS:
+    if point not in different:
+        different.append(point)
+print(f"{len(different)} különböző pontszám: {different}")
+```
+
 ## A nyolc algoritmus egy táblázatban
 
 A 08. és a 09. fejezet algoritmusai egymás mellett. A vizsgán a kérdés szövegéből indulj ki: az első oszlop megmutatja, melyik algoritmus kell.
@@ -5580,7 +6332,8 @@ A 08. és a 09. fejezet algoritmusai egymás mellett. A vizsgán a kérdés szö
 | Hány olyan van, amely…? | megszámlálás | `0` | feltétel esetén `+= 1` |
 | Melyek azok, amelyek…? | kiválogatás | `[]` | feltétel esetén `append()` |
 | Melyik a legnagyobb, a legkisebb? | maximum- és minimumkiválasztás | az első elem vagy a `0` index | ha az aktuális nagyobb (kisebb), azt jegyezzük meg |
-| Van-e olyan, amely…? Mind olyan? | eldöntés | `False` | találatnál `True` és kilépés |
+| Van-e olyan, amely…? | eldöntés | `False` | találatnál `True` és kilépés |
+| Mind olyan? | eldöntés ellenpéldával (9.5) | `True` | ha találsz olyat, amelyik nem olyan: `False` és kilépés |
 | Hol van? Hányadik? | keresés | `-1` | találatnál az index és kilépés |
 | Hányféle? Milyen értékek fordulnak elő? | különböző értékek | `[]` | `append()`, ha még nincs benne |
 
@@ -5639,6 +6392,46 @@ print("G:", different, len(different))
 print("H:", max(numbers) - min(numbers), numbers.count(3))
 ```
 
+## Kapott program: úszóverseny
+
+A `swim_race.py` fájl a jegyzet `data` mappájában van. Másold a `ch09` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+
+```python
+# Kapott program a 09. fejezethez: úszóverseny, 50 méter gyors.
+NAMES: list[str] = ["Dóra", "Bence", "Lili", "Máté", "Anna", "Gergő"]
+TIMES: list[float] = [31.4, 29.8, 33.1, 29.2, 30.5, 34.0]
+
+best_index: int = 0
+for i in range(1, len(TIMES)):
+    if TIMES[i] < TIMES[best_index]:
+        best_index = i
+
+print(f"A győztes: {NAMES[best_index]} ({TIMES[best_index]} mp)")
+```
+
+**Előbb értsd meg:**
+
+1. Miért az 1 indextől indul a `range()`? Mi változna, ha 0-tól indulna?
+2. Ki lenne a győztes, ha Bence ideje is 29.2 másodperc volna? Miért (9.2 feladat)?
+3. Miért indexet jegyez meg a program, és nem magát a legjobb időt?
+
+**Módosítsd:**
+
+1. Írd ki az utolsó helyezettet is, és azt, hány másodperc a különbség az első és az utolsó között, egy tizedesjegyre.
+2. Volt-e 29.5 másodpercnél jobb idő? A határ konstans; az eldöntés a találatnál lépjen ki a ciklusból (9.4 feladat).
+3. Kérj be egy nevet, és írd ki a versenyző idejét. Ha nincs ilyen nevű versenyző, a program ezt közölje (9.6 feladat).
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Lefuttatod; a bekért név `Anna` | a győztes Máté (29.2 mp), az utolsó Gergő (34.0 mp), a különbség 4.8 mp; volt 29.5 mp alatti idő; Anna ideje 30.5 mp |
+| A bekért név `Peti` | `Nincs ilyen nevű versenyző.` |
+| A bekért név `Dóra`, majd `Gergő` | 31.4 mp, illetve 34.0 mp: a lista két vége |
+| A határt 29.0-ra írod | nem volt ilyen idő |
+| Máté idejét 35.0-ra írod | a győztes Bence (29.8 mp), az utolsó Máté |
+
+
 ## Gyakorló feladatok
 
 Az 1–6. feladat adatai: egy futóverseny nyolc indulójának neve és ideje percben, két párhuzamos listában: `Anna, Bence, Csilla, Dávid, Emese, Ferenc, Gabi, Hanna`, illetve `52, 47, 61, 45, 58, 47, 66, 49`.
@@ -5663,8 +6456,9 @@ Az 1–6. feladat adatai: egy futóverseny nyolc indulójának neve és ideje pe
 
 | | |
 |---|---|
-| **Témakör** | osztály (`class`) és objektum; konstruktor (`__init__`), `self`, attribútum; példányosítás; objektumok listája (`list[Product]`); konstruktor, amely egy szöveges adatsort dolgoz fel; a nevezetes algoritmusok objektumlistán; metódus: számított adat |
+| **Témakör** | osztály (`class`) és objektum; konstruktor (`__init__`), `self`, attribútum; példányosítás; objektumok listája (`list[Product]`); konstruktor, amely egy szöveges adatsort dolgoz fel; a nevezetes algoritmusok objektumlistán; metódus: számított adat; készen kapott osztály használata modulból |
 | **Előfeltétel** | 09. és 08. fejezet: a nyolc nevezetes algoritmus, párhuzamos listák; 07. fejezet: függvény, paraméter, `return`; 06. fejezet: lista, `split(";")`, `strip()`; 02. fejezet: típuskonverzió |
+| **Törzsfeladatok** | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
 
 A 8.7 és a 9.3 feladatban az összetartozó adatokat párhuzamos listákban tartottad: az egyikben a neveket, a másikban az árakat. Ez két adatnál még kezelhető, ötnél már nem, és bármikor elcsúszhat. A megoldás az, hogy az összetartozó adatokat **egyetlen egységbe** fogod: egy termék neve, ára és készlete együtt egy *termék*.
@@ -5715,6 +6509,8 @@ Kiss Dóra új városa: Budapest
 > ```
 >
 > A változó típusa az osztály neve: a `Contact` mostantól ugyanolyan típus, mint az `int` vagy a `str`. Az attribútumokat **ponttal** éred el, és ugyanúgy olvashatod és módosíthatod őket, mint bármely változót. Minden objektumnak saját attribútumai vannak: az egyik módosítása a másikat nem érinti.
+
+<p class="figure diagram"><img src="img/figures/class_instances.svg" alt="A Contact osztály mint tervrajz, és két belőle készült példány, a first és a second, saját adatokkal" width="520"></p>
 
 **Működés:**
 
@@ -5843,6 +6639,8 @@ Varga Máté, 9.B, 2007
 > Három lépés, mindig ebben a sorrendben: a `strip()` levágja a sor végéről a sortörést és a fölösleges szóközöket; a `split(";")` darabokra bontja; az attribútumok pedig sorban megkapják a darabokat, a számok **átalakítva**. A darabok mind szövegek: ha az évszám szöveg marad, később nem lehet vele számolni, és a `"2008" < "300"` összehasonlítás is mást ad, mint várnád.
 >
 > A `parts` lokális változó: csak a szétszedéshez kell, ezért nincs előtte `self.`.
+>
+> Ez egyszerűsítés: az osztály így ahhoz az egy sorformátumhoz kötődik, és másból (például bekért adatokból) nem lehet vele objektumot készíteni. A vizsgafeladathoz ez a legrövidebb út, ezért használjuk. Más megoldást a kiegészítők D.11 szakasza mutat.
 
 > **Új elem: objektumlista felépítése sorokból**
 >
@@ -6069,7 +6867,79 @@ A legidősebb tag: Horváth Gergő (54 éves)
 
 ---
 
-## 10.7 Focicsapat
+## 10.7 Lejátszási lista
+
+**Cél:** az osztályt most nem te írod: készen kapod egy külön modulban, és csak használod. A program egy lejátszási lista dalaiból objektumlistát épít, kiírja a dalokat, majd megadja a teljes játékidőt, a négy percnél hosszabb dalok számát és a leghosszabb dalt.
+
+**Minta kimenet:**
+
+```text
+3:35  Hajnali vonat (Kék Lámpa)
+3:07  Esőnap (Kék Lámpa)
+4:14  Tizenhét (Zajszint)
+3:21  Papírhajó (Luca és a Szél)
+5:12  Nem alszom (Zajszint)
+2:58  Balaton, szia (Luca és a Szél)
+4:03  Utolsó busz (Kék Lámpa)
+3:16  Csendes zóna (Zajszint)
+Összesen: 29 perc 46 másodperc
+4 percnél hosszabb: 3 dal
+A leghosszabb: Nem alszom (5:12)
+```
+
+> **Új elem: készen kapott osztály használata**
+>
+> Az osztály ugyanúgy állhat külön modulban, mint a függvény (7.6 feladat), és ugyanúgy hozod be:
+>
+> ```python
+> from song import Song
+> ```
+>
+> A modul neve a fájlnév (`song.py`), kisbetűvel; az osztályé nagybetűvel kezdődik. A fájlnak a programod mappájában kell lennie.
+>
+> A kapott osztályt nem kell sorról sorra értened, és nem is szabad átírnod. Három dolgot olvass ki belőle, mielőtt használod:
+>
+> | Mit keresel? | Hol találod? | A `Song` osztályban |
+> |---|---|---|
+> | Mit vár a konstruktor? | az `__init__` paraméterei | egy adatsort: `cím;előadó;hossz másodpercben;megjelenés éve` |
+> | Milyen adatai vannak egy objektumnak? | a `self.` kezdetű sorok | `title: str`, `artist: str`, `seconds: int`, `year: int` |
+> | Mit tud az objektum? | a többi `def` sor | `length_text() -> str`: a hossz `perc:másodperc` alakban; `is_longer_than(minutes: int) -> bool` |
+>
+> A szerkesztő is segít: ha az objektum neve után pontot írsz (`song.`), a VS Code felsorolja az attribútumait és a metódusait.
+>
+> A vizsgán és a munkában is gyakori, hogy más által megírt osztállyal dolgozol. A dolgod ilyenkor ugyanaz, mint a `str` vagy a `list` esetében: tudnod kell, mit kínál, de azt nem, hogyan csinálja.
+
+**Működés:**
+
+1. Hozz létre egy új mappát `playlist` néven, nyisd meg a VS Code-ban, és másold bele a jegyzet `data` mappájából a `song.py` fájlt. Nyisd meg, és keresd meg benne a fenti táblázat három sorát.
+2. Új fájl ugyanebben a mappában: `playlist.py`. Az első sora az `import`. A „hosszú dal” határa (4 perc) legyen konstans.
+3. Az adatsorok: `Hajnali vonat;Kék Lámpa;215;2019`, `Esőnap;Kék Lámpa;187;2021`, `Tizenhét;Zajszint;254;2018`, `Papírhajó;Luca és a Szél;201;2022`, `Nem alszom;Zajszint;312;2020`, `Balaton, szia;Luca és a Szél;178;2023`, `Utolsó busz;Kék Lámpa;243;2024`, `Csendes zóna;Zajszint;196;2025`.
+4. Építsd fel az objektumlistát, és írd ki a dalokat: a hossz (a `length_text()` metódussal), a cím, zárójelben az előadó.
+5. Add össze a dalok hosszát, és írd ki percben és másodpercben.
+6. Számold meg a határnál hosszabb dalokat az `is_longer_than()` metódussal.
+7. Keresd meg a leghosszabb dalt.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Lefuttatod | a minta kimenet; fejben: 1786 másodperc = 29 perc 46 másodperc |
+| A határt 3 percre írod | 7 dal hosszabb: csak a „Balaton, szia” (2:58) nem |
+| Kitörlöd az `import` sort | a VS Code aláhúzza a `Song` nevet; futtatva `NameError` |
+| A `song.py` fájlt áthelyezed egy másik mappába | `ModuleNotFoundError`: a modult a program a saját mappájában keresi |
+| Az egyik adatsorból kitörlöd az évszámot | `IndexError`; a hibaüzenet utolsó előtti sorai a `song.py` fájlra mutatnak, a hiba mégis a te adatodban van |
+| `print(songs[0].length_text)` zárójelpár nélkül | `<bound method Song.length_text of …>`: a metódust megnevezted, de nem hívtad meg |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Kérj be egy előadót, és írd ki a dalait; ha nincs tőle dal a listán, azt közöld.
+- Melyik a legújabb dal? Használd a `year` attribútumot.
+- Hányféle előadó szerepel a listán (9.7 feladat)?
+- Írj saját modult `pet.py` néven egy `Pet` osztállyal, add oda a padtársadnak, és kérd el az övét: a másik osztályát csak a fenti három kérdés alapján használd.
+
+---
+
+## 10.8 Focicsapat
 
 **Cél:** a fejezet záró feladata. Egy futballcsapat keretének adatsorai: mezszám, név, poszt, születési év, szerzett gólok száma. A program öt kérdésre válaszol.
 
@@ -6122,6 +6992,55 @@ A legidősebb tag: Horváth Gergő (54 éves)
 
 ---
 
+## Összefoglalás
+
+- Az osztály saját típus, tervrajz; az objektum a tervrajz alapján elkészült példány. Az osztály neve nagybetűvel kezdődik (`Product`).
+- A konstruktor neve `__init__`, és a példányosításkor fut le. A `self` az éppen készülő objektum; a `self.name` az objektum attribútuma.
+- Példányosítás: `Product("füzet", 450, 120)`. Az attribútumot ponttal éred el: `product.price`.
+- A vizsgán a konstruktor egy adatsort kap: `strip()`, `split(";")`, majd az attribútumok sorban, a számok átalakítva.
+- Az objektumok listába kerülnek (`list[Product]`). Az algoritmusok ugyanazok, mint a 08. és a 09. fejezetben, csak a feltételben és a számításban attribútum áll.
+- Szélsőértéknél magát az objektumot jegyezzük meg, így minden adata kéznél van. A változó nem másolat: ugyanarra az objektumra mutat.
+- A metódus az osztályba írt függvény, az első paramétere a `self`; a hívása: `member.age()`. Amit a meglévő adatokból ki lehet számolni, azt ne tárold, hanem számold.
+- A készen kapott osztályt importálod (`from song import Song`). Elég tudnod, mit vár a konstruktor, és milyen attribútumai, metódusai vannak.
+- A program felépítése: konstansok, osztály, az objektumlista felépítése, majd a kérdések egyenként.
+
+A fejezet mintái egy programban:
+
+```python
+CURRENT_YEAR: int = 2026
+
+
+class Car:
+    def __init__(self, row: str) -> None:        # konstruktor
+        parts: list[str] = row.strip().split(";")
+        self.brand: str = parts[0]               # attribútumok
+        self.year: int = int(parts[1])
+        self.price: int = int(parts[2])
+
+    def age(self) -> int:                        # metódus
+        return CURRENT_YEAR - self.year
+
+
+ROWS: list[str] = [
+    "Opel;2014;2350",
+    "Suzuki;2019;3890",
+    "Ford;2011;1990",
+]
+
+cars: list[Car] = []                             # objektumlista
+for row in ROWS:
+    cars.append(Car(row))                        # példányosítás
+
+for car in cars:
+    print(f"{car.brand}: {car.age()} éves, {car.price} ezer Ft")
+
+cheapest: Car = cars[0]                          # a szélsőérték objektum
+for car in cars:
+    if car.price < cheapest.price:
+        cheapest = car
+print(f"A legolcsóbb: {cheapest.brand}")
+```
+
 ## Mit ír ki?
 
 Előbb írd fel papírra, milyen adatai vannak a négy objektumnak, utána válaszolj.
@@ -6173,6 +7092,67 @@ other.height = 1
 print("H:", boxes[3].area())
 ```
 
+## Kapott program: a panzió szobái
+
+A `rooms.py` fájl a jegyzet `data` mappájában van. Másold a `ch10` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+
+```python
+# Kapott program a 10. fejezethez: egy panzió szobái.
+class Room:
+    def __init__(self, row: str) -> None:
+        parts: list[str] = row.strip().split(";")
+        self.number: int = int(parts[0])
+        self.beds: int = int(parts[1])
+        self.price: int = int(parts[2])
+
+
+ROWS: list[str] = [
+    "101;2;18000",
+    "102;2;19500",
+    "103;4;29000",
+    "201;1;12000",
+    "202;3;24000",
+    "203;4;31000",
+]
+
+rooms: list[Room] = []
+for row in ROWS:
+    rooms.append(Room(row))
+
+for room in rooms:
+    print(f"{room.number}. szoba: {room.beds} ágy, {room.price} Ft/éj")
+
+total_beds: int = 0
+for room in rooms:
+    total_beds += room.beds
+print(f"Férőhelyek száma: {total_beds}")
+```
+
+**Előbb értsd meg:**
+
+1. Hány attribútuma van egy `Room` objektumnak, és melyik milyen típusú?
+2. Mit ír ki a `print(rooms[2].beds)` és a `print(rooms[-1].number)` sor? Tippelj, utána próbáld ki.
+3. Mi történik, ha az egyik adatsorból kitörlöd az árat?
+
+**Módosítsd:**
+
+1. Az adatsorok kapjanak negyedik mezőt: van-e a szobának erkélye (`igen` vagy `nem`). Erkélyes a 102-es, a 103-as és a 203-as szoba. Az osztályban ez `has_balcony: bool` attribútum legyen. Az erkélyes szobák sorának végén jelenjen meg: `, erkélyes`.
+2. Írj `price_per_bed() -> int` metódust egész osztással (10.6 feladat), és az eredményét írd ki a szobák mellé.
+3. Melyik szoba a legolcsóbb egy ágyra számítva (10.5 feladat)?
+4. Kérd be, hány fő érkezik, és sorold fel azokat a szobákat, amelyekben van legalább ennyi ágy. Ha nincs ilyen szoba, a program ezt közölje.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Lefuttatod | a 103-as szoba sora: `103. szoba: 4 ágy, 29000 Ft/éj (7250 Ft/ágy), erkélyes`; a 101-es sorában nincs erkély |
+| Az ágyanként legolcsóbb szoba | a 103-as (7250 Ft/ágy) |
+| `3` fő érkezik | megfelel a 103-as, a 202-es és a 203-as szoba |
+| `5` fő érkezik | `Nincs elég nagy szoba.` |
+| `1` fő érkezik | mind a hat szoba megfelel |
+| Az egyik sorban az erkély mezője `Igen` (nagy kezdőbetűvel) | a szoba nem számít erkélyesnek: a két szöveg nem egyezik. Hogyan tennéd érzéketlenné a nagybetűre (3.6 feladat)? |
+
+
 ## Gyakorló feladatok
 
 A feladatok egymásra épülnek: egy albérletkereső oldal hirdetéseivel dolgozol. Egy hirdetés adatai: kerület, alapterület négyzetméterben, szobák száma, havi bérleti díj ezer forintban.
@@ -6198,6 +7178,7 @@ A feladatok egymásra épülnek: egy albérletkereső oldal hirdetéseivel dolgo
 |---|---|
 | **Témakör** | szöveges fájl olvasása (`open()`, `with`, kódolás); beolvasás soronként, `readline()`, `readlines()`; fájlból objektumlista; mezők tisztítása a konstruktorban; lista egy mezőn belül; logikai adat a fájlban; írás fájlba (`"w"`, `write()`), hozzáfűzés (`"a"`); `FileNotFoundError` |
 | **Előfeltétel** | 10. fejezet: osztály, sort feldolgozó konstruktor, objektumlista, metódus; 08–09. fejezet: a nyolc algoritmus; 05–06. fejezet: `strip()`, `split()`, `replace()`, szeletelés |
+| **Törzsfeladatok** | 11.1, 11.2, 11.3, 11.4, 11.6, 11.8 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
 
 Eddig minden adat a programba volt írva, vagy a felhasználó gépelte be. A valódi programok adatai **fájlokban** élnek: a program futása előtt is megvannak, és utána is megmaradnak. Ebben a fejezetben megtanulod beolvasni egy szöveges fájl sorait, és az eredményeidet fájlba írni.
@@ -6398,6 +7379,8 @@ Az arany ember;Jókai Mór;5;31
 > A konstruktor ugyanaz, mint eddig: `strip()`, `split(";")`, átalakítás. A fájl minden sora egy objektum lesz, a `with` blokk végére a teljes fájl a memóriában van, a fájl pedig le van zárva. **Ez az öt sor a harmadik vizsgafeladat kezdete**, és a többi rész mind erre a listára épül.
 >
 > Beolvasás után rögtön ellenőrizz: a `len(books)` egyezzen a fájl sorainak számával (a VS Code a sorokat megszámozza), és az első objektum adatai az első sorral.
+
+<p class="figure diagram"><img src="img/figures/file_to_objects.svg" alt="A library.txt első sora a split után négy darab, ezekből Book objektum készül, az objektum a books lista első eleme lesz" width="540"></p>
 
 **Működés:**
 
@@ -6801,6 +7784,50 @@ tengerimalac;2
 
 ---
 
+## Összefoglalás
+
+- Olvasás: `with open(FILE_NAME, encoding="utf-8") as file:`. A `with` blokk végén a fájl magától bezárul. A fájl neve konstans, a kódolást mindig kiírjuk.
+- A `for line in file:` ciklus soronként olvas. A sor végén ott a sortörés: a `strip()` vágja le.
+- A `readline()` egyetlen sort olvas be, például a fejlécet, mielőtt a ciklus a többit feldolgozza.
+- Fájlból objektumlista: a ciklusmagban `append(Osztály(line))`. Az üres sort ki kell hagyni, különben a konstruktor hibával leáll.
+- A mezők tisztítása a konstruktor dolga: `replace()`, szeletelés, a mezőn belüli felsorolásra egy második `split()`; a logikai adat összehasonlításból lesz (`parts[4] == "igen"`).
+- Írás: `open(…, "w", …)` kérdés nélkül felülírja a fájlt, az `"a"` mód a végéhez fűz. A `write()` nem tesz sortörést a sor végére: neked kell (`"\n"`).
+- Az objektumokat ugyanabban a formában mentsd, ahogy beolvasnád őket: mezők pontosvesszővel, soronként egy adatsor.
+- `FileNotFoundError`: a fájl nincs a program mappájában, vagy elírtad a nevét.
+
+A fejezet mintái egy programban:
+
+```python
+SOURCE_FILE: str = "results.txt"
+TARGET_FILE: str = "best.txt"
+LOG_FILE: str = "log.txt"
+LIMIT: int = 80
+
+
+class Result:
+    def __init__(self, row: str) -> None:
+        parts: list[str] = row.strip().split(";")
+        self.name: str = parts[0]
+        self.points: int = int(parts[1])
+
+
+results: list[Result] = []
+with open(SOURCE_FILE, encoding="utf-8") as file:        # olvasás
+    for line in file:                                    # soronként
+        if line.strip() != "":                           # üres sor ki
+            results.append(Result(line))
+
+print(f"Beolvasott sorok: {len(results)}")
+
+with open(TARGET_FILE, "w", encoding="utf-8") as file:   # írás: felülír
+    for result in results:
+        if result.points >= LIMIT:
+            file.write(f"{result.name};{result.points}\n")
+
+with open(LOG_FILE, "a", encoding="utf-8") as file:      # hozzáfűzés
+    file.write(f"határ: {LIMIT} pont\n")
+```
+
 ## Mit ír ki?
 
 A `quiz.txt` fájl tartalma (az utolsó sor végén is van sortörés):
@@ -6836,6 +7863,58 @@ with open("quiz_out.txt", encoding="utf-8") as file:
     text: list[str] = file.readlines()
 print("F:", len(text), text[0][:9])
 ```
+
+## Kapott program: kirándulásajánlatok
+
+A `trips.py` fájl a jegyzet `data` mappájában van. Másold a `ch11` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz. A `trips.txt` adatfájl is ott van: azt is másold mellé.
+
+```python
+# Kapott program a 11. fejezethez: osztálykirándulás-ajánlatok.
+FILE_NAME: str = "trips.txt"
+
+
+class Trip:
+    def __init__(self, row: str) -> None:
+        parts: list[str] = row.strip().split(";")
+        self.destination: str = parts[0]
+        self.days: int = int(parts[1])
+        self.price: int = int(parts[2])
+
+
+trips: list[Trip] = []
+with open(FILE_NAME, encoding="utf-8") as file:
+    for line in file:
+        trips.append(Trip(line))
+
+print(f"Ajánlatok száma: {len(trips)}")
+for trip in trips:
+    print(f"{trip.destination}: {trip.days} nap, {trip.price} Ft")
+```
+
+**Előbb értsd meg:**
+
+1. Nyisd meg a `trips.txt` fájlt a VS Code-ban. Melyik mező mit jelent, és melyikből lesz szám?
+2. Mi történik, ha a programot olyan mappában futtatod, ahol nincs ott a `trips.txt`?
+3. Szúrj be egy üres sort a `trips.txt` végére, és mentsd el. Mi történik, és miért?
+
+**Módosítsd:**
+
+1. Védd ki az üres sorokat: a program csak abból a sorból készítsen objektumot, amely a `strip()` után nem üres (11.3 feladat).
+2. Írj `price_per_day() -> int` metódust egészre kerekítve, és az eredményét írd ki az ajánlatok mellé.
+3. Melyik a legdrágább ajánlat?
+4. A legfeljebb kétnapos utakat mentsd a `short_trips.txt` fájlba, ugyanabban a formában, ahogy a `trips.txt` tárolja őket (11.7 feladat). A határ és a fájlnév konstans.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Lefuttatod | 10 ajánlat; az első sor: `Eger: 2 nap, 38000 Ft (19000 Ft/nap)` |
+| A legdrágább ajánlat | Velence (134000 Ft) |
+| Megnyitod a `short_trips.txt` fájlt | öt sor: Eger, Bécs, Szeged, Sopron, Debrecen; az első: `Eger;2;38000` |
+| Kétszer egymás után futtatod | a `short_trips.txt` továbbra is öt soros: a `"w"` mód felülír |
+| Üres sorokat szúrsz a `trips.txt` végére | az eredmény nem változik |
+| A `short_trips.txt` fájlt adod meg bemenetnek (`FILE_NAME`) | a program ezt is beolvassa: 5 ajánlat. A saját kimenetedet akkor írtad jól, ha vissza tudod olvasni |
+
 
 ## Gyakorló feladatok
 
@@ -6927,6 +8006,8 @@ A fájl elejére kerülnek az `import` sorok, a konstansok és a harmadik részf
 | 4. | Megoldod a 2. részfeladatot | 17 perc |
 | 5. | Befejezed a 3. részfeladat kérdéseit | 15 perc |
 | 6. | Ellenőrzöl a 12.3 pont listája szerint | 5 perc |
+
+Ez a beosztás a begyakorlott tempó: a 12.6–12.8 feladatsorok megoldása után érdemes hozzá mérned magad. Ha az elején lassabban haladsz, az arányokat tartsd meg, ne a perceket.
 
 A 3. lépés azért kerül előre, mert a beolvasás és az első kérdés a legnagyobb részfeladat legbiztosabb pontjai: a 2026-os javítási útmutatóban ez 18 pontból 5 volt.
 
@@ -7138,6 +8219,8 @@ NYERTÉL!
 | | 3.5: minden korcsoport egyszer szerepel | 2 |
 | | 3.5: létszám és átlagidő korcsoportonként | 2 |
 
+*Megoldás: kiegészítők, E.1. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
 *Pythonosabban: kiegészítők, D.15 (ez a harmadik részfeladat kétféle megoldásban).*
 
 ---
@@ -7245,6 +8328,8 @@ R-1012;Budapest;41200
 | | 3.4: a „nincs ilyen” ág | 2 |
 | | 3.5: a kiválogatás helyes | 2 |
 | | 3.5: a fájl létrejön a kért formában | 2 |
+
+*Megoldás: kiegészítők, E.2. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -7359,11 +8444,13 @@ NYERTÉL!
 | | 3.6: bekérés és felsorolás | 3 |
 | | 3.6: a „nincs ilyen” ág | 2 |
 
+*Megoldás: kiegészítők, E.3. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
 ---
 
 ## 12.9 Hogyan gyakorolj tovább?
 
-**Értékeld magad.** Egy feladatsorra 60 percet szánj, óra mellett, segítség nélkül. Utána a pontozótábla minden sorára adj magadnak pontot: csak akkor, ha az a rész hibátlan. A 40 pontból elért eredményed megmutatja, hol tartasz; a 0 pontos sorok megmutatják, melyik fejezetet kell átnézned.
+**Értékeld magad.** Egy feladatsorra 60 percet szánj, óra mellett, segítség nélkül. Utána a pontozótábla minden sorára adj magadnak pontot: csak akkor, ha az a rész hibátlan. A 40 pontból elért eredményed megmutatja, hol tartasz; a 0 pontos sorok megmutatják, melyik fejezetet kell átnézned. A három feladatsor megoldását a kiegészítők E függelékében találod: akkor nézd meg, amikor a pontozással végeztél.
 
 **Oldd meg a korábbi vizsgafeladatsorokat.** Az iskola eddigi tizenkét feladatsora adatfájlokkal együtt elérhető: [github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls). Javasolt sorrend:
 
@@ -7376,6 +8463,97 @@ A repóban található régebbi mintamegoldások stílusa helyenként eltér a j
 
 **Írj saját feladatsort.** A 10. fejezet utolsó gyakorló feladata és a 11. fejezet adatfájljai jó kiindulópontok. Aki feladatot tud írni egy algoritmusra, az meg is tudja oldani.
 
-**Nézz bele a kiegészítőkbe.** A jegyzet párja, a *kiegészítők* füzete négy függelékből áll: A – kihívások (számolós és versenyjellegű feladatok pontgyűjtéssel), B – klasszikus programozási példák, C – teknőcgrafika, D – pythonosabban (ugyanaz rövidebben, a Python saját eszközeivel). A feladatok végén álló „Pythonosabban” sorok a D függelék megfelelő szakaszára mutatnak.
+**Nézz bele a kiegészítőkbe.** A jegyzet párja, a *kiegészítők* füzete öt függelékből áll: A – kihívások (számolós és versenyjellegű feladatok pontgyűjtéssel), B – klasszikus programozási példák, C – teknőcgrafika, D – pythonosabban (ugyanaz rövidebben, a Python saját eszközeivel), E – a 12.6–12.8 feladatsorok megoldása. A feladatok végén álló „Pythonosabban” sorok a D függelék megfelelő szakaszára mutatnak.
 
 > **Vizsgaszemmel.** A vizsga nem azt méri, tudsz-e valami újat kitalálni, hanem azt, hogy a begyakorolt mintákat hibátlanul le tudod-e írni idő alatt. A három részfeladat három minta: bekérés és számolás; ciklus, elágazás és véletlen; fájl, osztály, objektumlista, algoritmusok. Ha mindhármat megírtad néhányszor óra mellett, a vizsgán már csak az adatok lesznek mások.
+
+# Fogalomtár
+
+A jegyzet legfontosabb fogalmai betűrendben. Az utolsó oszlop azt a feladatot vagy fejezetet mutatja, ahol a fogalom először szerepel: ott találod a részletes magyarázatot és a példát.
+
+| Fogalom | Angolul | Mit jelent? | Hol? |
+|---|---|---|---|
+| **adatsor** | record | a fájl egy sora: egy dolog összetartozó adatai elválasztó karakterrel tagolva | 6.6, 10.3 |
+| **alapértelmezett érték** | default value | a paraméter értéke, ha a hívás nem ad meg hozzá argumentumot | 7.2 |
+| **algoritmus** | algorithm | egy feladat megoldásának lépései pontos sorrendben | 08 |
+| **argumentum** | argument | a függvény hívásakor a zárójelek közé írt érték | 1.2, 7.2 |
+| **attribútum** | attribute | az objektumhoz tartozó változó (adattag): `self.name` | 10.1 |
+| **behúzás** | indentation | a sor eleji négy szóköz, amely megmutatja, mely sorok tartoznak egy blokkba | 3.1 |
+| **bejárás** | traversal | a szöveg vagy a lista elemeinek sorra vétele ciklussal | 5.7, 6.1 |
+| **blokk** | block | együtt végrehajtott, azonos mértékben behúzott sorok | 3.1 |
+| **ciklus** | loop | utasítások ismétlése: `while` (amíg egy feltétel igaz) vagy `for` (egy sorozat elemeire) | 4.1, 5.1 |
+| **ciklusmag** | loop body | a ciklus behúzott blokkja: ez ismétlődik | 4.1 |
+| **ciklusváltozó** | loop variable | a ciklus menetét vezérlő változó | 4.1, 5.1 |
+| **csomag** | package | több összetartozó modul egy mappában | 7.6 |
+| **egész osztás** | floor division | `//`: az osztás eredményének egész része | 2.5 |
+| **egész szám** | integer | tizedesjegy nélküli szám, a típusa `int` | 1.6 |
+| **elágazás** | branch | a program a feltételtől függően más utasításokat hajt végre: `if`, `elif`, `else` | 3.1 |
+| **eldöntés** | existence check | algoritmus: van-e a listában adott tulajdonságú elem; az eredmény logikai érték | 9.4 |
+| **elem** | element | a lista egy tagja; indexszel érhető el | 6.1 |
+| **elválasztó** | separator | az adatokat tagoló karakter, például `;` az adatsorban | 1.4, 6.5 |
+| **értékadás** | assignment | `=`: a jobb oldal értéke a bal oldali változóba kerül | 2.1 |
+| **értelmező** | interpreter | a program, amely a `.py` fájlt sorról sorra végrehajtja | 1.1, 1.2 |
+| **escape karakter** | escape sequence | fordított perjellel kezdődő különleges jel a szövegben: `\n`, `\t` | 1.4 |
+| **fájl** | file | névvel ellátott adat a lemezen | 1.1 |
+| **feltétel** | condition | kifejezés, amelynek az értéke igaz vagy hamis | 3.1 |
+| **főprogram** | main program | a függvények és az osztályok alatt álló utasítások: itt indul a tényleges munka | 7.1 |
+| **f-string** | formatted string | `f"…{name}…"`: szöveg, amelybe a kapcsos zárójelek helyére érték kerül | 2.1 |
+| **függvény** | function | névvel ellátott, meghívható programrész | 1.2, 7.1 |
+| **gyűjtőváltozó** | accumulator | változó, amelyben a ciklus az eredményt gyűjti (összeg, darabszám) | 4.5 |
+| **hibakereső** | debugger | eszköz, amellyel a program megállítható és soronként léptethető | 4.5 |
+| **hibaüzenet** | error message | a Python jelzése arról, hogy melyik sorban milyen hiba miatt állt le a program | 1.5 |
+| **hívás** | call | a függvény elindítása a nevével és zárójelekkel: `greet("Anna")` | 7.1 |
+| **index** | index | az elem sorszáma a szövegben vagy a listában; 0-tól indul | 5.7, 6.1 |
+| **kifejezés** | expression | értékekből, változókból és műveletekből álló képlet, amelynek értéke van | 2.4 |
+| **kiterjesztés** | extension | a fájlnév pont utáni része: `.py`, `.txt` | 1.1 |
+| **kiválogatás** | filtering | algoritmus: a feltételnek megfelelő elemek új listába kerülnek | 5.5, 8.5 |
+| **kivételkezelés** | exception handling | a futás közbeni hiba elfogása, hogy a program ne álljon le (kiegészítők, D.10) | 7.5 |
+| **kódolás** | encoding | a szabály, amely szerint a karakterek a fájlban tárolódnak; a jegyzetben mindig UTF-8 | 11.1 |
+| **konstans** | constant | érték, amely a program futása alatt nem változik; a neve csupa nagybetű | 2.3 |
+| **konstruktor** | constructor | az `__init__` függvény: új objektum készítésekor fut le, és beállítja az attribútumokat | 10.1 |
+| **kulcsszó** | keyword | a Python saját szava (`if`, `for`, `class`); névnek nem használható | 2.1 |
+| **léptetés** | update | a ciklusváltozó módosítása a ciklusmagban | 4.1 |
+| **lineáris keresés** | linear search | algoritmus: hol van a listában a keresett elem; ha nincs, az eredmény −1 | 9.6 |
+| **lista** | list | több érték egy változóban, sorrendben, indexszel elérhetően | 6.1 |
+| **logikai érték** | Boolean | `True` vagy `False`; a típusa `bool` | 3.1 |
+| **logikai operátor** | logical operator | `and`, `or`, `not`: feltételek összekapcsolása és tagadása | 3.7 |
+| **lokális változó** | local variable | a függvényben létrehozott változó; csak ott létezik | 7.5 |
+| **mappa** | folder | fájlok és további mappák tárolója (könyvtár) | 1.1 |
+| **maradék** | remainder | `%`: az egész osztás maradéka | 2.5 |
+| **maximumkiválasztás** | finding the maximum | algoritmus: melyik a legnagyobb elem, és hol van | 9.1, 9.2 |
+| **megjegyzés** | comment | a `#` utáni szöveg: az embernek szól, a Python átugorja | 1.3 |
+| **megszámlálás** | counting | algoritmus: hány elem felel meg egy feltételnek | 5.5, 8.3 |
+| **metódus** | method | egy adathoz vagy objektumhoz tartozó függvény; ponttal hívható: `text.lower()` | 3.6, 10.6 |
+| **minimumkiválasztás** | finding the minimum | algoritmus: melyik a legkisebb elem, és hol van | 9.3 |
+| **mód** | mode | a fájl megnyitásának célja: olvasás (`"r"`), írás (`"w"`), hozzáfűzés (`"a"`) | 11.6 |
+| **modul** | module | egy `.py` fájl, amelynek a függvényei és osztályai `import` után használhatók | 3.9, 7.6 |
+| **nevezetes algoritmus** | – | gyakori feladattípus bevált megoldása (programozási tétel): összegzés, megszámlálás, keresés… | 08 |
+| **nyomkövetés** | tracing | a változók értékének követése lépésről lépésre, táblázatban | 8.1 |
+| **objektum** | object | egy osztály alapján készült, saját adatokkal rendelkező példány | 10.1 |
+| **objektumlista** | list of objects | lista, amelynek minden eleme ugyanannak az osztálynak egy objektuma | 10.2 |
+| **operátor** | operator | műveleti jel: `+`, `*`, `==`, `and` | 1.6 |
+| **osztály** | class | saját típus: megadja, milyen adatai és metódusai vannak az objektumainak | 10.1 |
+| **összegzés** | summation | algoritmus: az elemek összege gyűjtőváltozóban | 4.5, 8.1 |
+| **paraméter** | parameter | a függvény fejében megadott változó, amely híváskor megkapja az argumentum értékét | 7.2 |
+| **párhuzamos listák** | parallel lists | több lista, amelyekben az azonos indexű elemek tartoznak össze | 8.7 |
+| **példányosítás** | instantiation | objektum készítése az osztályból: `Contact(…)` | 10.1 |
+| **relációs operátor** | comparison operator | összehasonlító jel: `==`, `!=`, `<`, `<=`, `>`, `>=` | 3.1 |
+| **rövidített értékadás** | augmented assignment | `+=`, `-=`, `*=`…: a változó új értéke a régiből számolódik | 2.6 |
+| **string** | string | szöveg (karakterlánc); a típusa `str` | 1.2 |
+| **számláló** | counter | változó, amely azt számolja, hányszor történt meg valami | 4.3 |
+| **szelet** | slice | a szöveg vagy a lista egy darabja: `word[1:4]` | 5.8 |
+| **szignatúra** | signature | a függvény neve, paraméterei és visszatérési típusa együtt | 7.7 |
+| **szöveges fájl** | text file | olvasható karaktereket tartalmazó fájl; a jegyzet adatfájljai ilyenek | 11.1 |
+| **terminál** | terminal | ablak, amelybe a program ír, és amelyben a bemenetet várja | 1.1 |
+| **típus** | type | megmondja, milyen adat van a változóban, és mit lehet vele csinálni: `int`, `float`, `str`, `bool` | 1.6, 2.2 |
+| **típuskonverzió** | type conversion | átalakítás egyik típusból a másikba: `int("12")`, `str(12)` | 2.2 |
+| **töréspont** | breakpoint | megjelölt sor, amelynél a hibakereső megállítja a programot | 4.5 |
+| **type hint** | type hint | típusjelölés: a változó neve után kettősponttal megadott típus (`age: int`) | 2.2 |
+| **utasítás** | statement | a program egy lépése; általában egy sor | 01 |
+| **útvonal** | path | megadja, melyik mappában van a fájl | 1.1 |
+| **valós szám** | floating-point number | tizedesjegyeket is tartalmazó szám, a típusa `float` | 1.6 |
+| **változó** | variable | névvel ellátott tároló a memóriában | 2.1 |
+| **végjel** | sentinel value | megbeszélt érték, amely a bevitel végét jelzi | 4.5 |
+| **végtelen ciklus** | infinite loop | ciklus, amelynek a feltétele soha nem válik hamissá | 4.1 |
+| **véletlenszám** | random number | előre nem ismert szám a `random` modulból | 4.4 |
+| **visszatérési érték** | return value | az eredmény, amelyet a függvény a `return` utasítással a hívónak átad | 7.3 |

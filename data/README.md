@@ -1,11 +1,22 @@
 # Adatfájlok
 
-A jegyzet és a kiegészítők feladataihoz tartozó adatfájlok és kapott kódok. A tanuló a megfelelő fájlt a saját munkamappájába másolja (`ch11`, `ch12`).
+A jegyzet és a kiegészítők feladataihoz tartozó adatfájlok és kapott kódok. A tanuló a megfelelő fájlt a saját munkamappájába másolja (például `ch11`, `ch12`).
 
 Minden adatfájl **kitalált** adatokat tartalmaz. A formátum az ágazati alapvizsga adatfájljait követi: UTF-8 kódolás (BOM nélkül), a mezők között pontosvessző, fejléc nincs, a sorvég LF.
 
 | Fájl | Feladat | Sorok | Mezők | Mire jó? |
 |---|---|---|---|---|
+| `cinema.py` | 02. fejezet, Kapott program | | kapott kód | bekérés, számolás, konstans |
+| `delivery.py` | 03. fejezet, Kapott program | | kapott kód | többágú elágazás, konstansok |
+| `savings.py` | 04. fejezet, Kapott program | | kapott kód | `while`, gyűjtőváltozó, számláló |
+| `banner.py` | 05. fejezet, Kapott program | | kapott kód | `for`, `range()`, szövegműveletek |
+| `class_trip.py` | 06. fejezet, Kapott program | | kapott kód | lista, `append()`, `sort()`, `join()` |
+| `ticket_prices.py` | 07. fejezet, Kapott program | | kapott kód | függvények, paraméter, visszatérési érték |
+| `rainfall.py` | 08. fejezet, Kapott program | | kapott kód | összegzés, megszámlálás, párhuzamos listák |
+| `swim_race.py` | 09. fejezet, Kapott program | | kapott kód | minimumkiválasztás párhuzamos listákon |
+| `rooms.py` | 10. fejezet, Kapott program | | kapott kód | osztály, objektumlista, algoritmusok |
+| `song.py` | 10.7 | | kapott modul | készen kapott osztály: importálás, példányosítás, metódusok hívása |
+| `trips.py`, `trips.txt` | 11. fejezet, Kapott program | 10 | úti cél; napok száma; ár | fájlból objektumlista; a módosítás fájlba is ír |
 | `names.txt` | 11.1, 11.6 | 8 | név | első beolvasás; a sorvégi `\n` levágása; fájlba írás |
 | `measurements.txt` | 11.2 | 15 | az első sor cím, utána soronként egy hőmérséklet | fejlécsor külön beolvasása (`readline()`), számmá alakítás |
 | `library.txt` | 11.3 | 18 | cím; szerző; példányszám; kölcsönzések száma | sorból objektum, objektumlista, algoritmusok |
@@ -20,4 +31,4 @@ Minden adatfájl **kitalált** adatokat tartalmaz. A formátum az ágazati alapv
 | `word_list.py` | 12.8 („C” feladatsor) | | kapott modul | importálandó szólista a 2. részfeladathoz |
 | `votes.txt` | A.33 (kiegészítők) | 23 | évfolyam; szavazatok száma; név; szervezet | holtverseny a legtöbb szavazatnál; csoportonkénti összegzés és szélsőérték |
 
-A programok kimenetei (`names_upper.txt`, `qualified.txt`, `log.txt`, `big_orders.txt`, `representatives.txt`) nem részei a mappának: a feladat megoldása hozza létre őket.
+A programok kimenetei (`names_upper.txt`, `qualified.txt`, `log.txt`, `short_trips.txt`, `big_orders.txt`, `representatives.txt`) nem részei a mappának: a feladat megoldása hozza létre őket.

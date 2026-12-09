@@ -6,6 +6,7 @@
 - <!-- pdf-cover-begin --> ... <!-- pdf-cover-end -->  → fedőlap (::: {.cover}, külön oldalon)
 - a "**Szint:**" vagy "**Megoldható:**" kezdetű sor (a kiegészítők feladatfeje) .meta jelölést kap
 - a "| **Becsült idő** |" táblázatsort elhagyja: az időbecslés a tanárnak szól, a .md-ben marad, a diák-PDF-be nem kerül
+- az "## Összefoglalás" és a "## Mit ír ki?" blokk .summary jelölést kap: a kódblokkjuk két oldalra törhet
 - az első "# " sort (a dokumentum címe) elhagyja, mert a PDF-ben a címblokk váltja ki
 - logikai blokkokra bont, és mindegyiket ::: {.keep} divbe teszi (CSS: break-inside: avoid),
   hogy táblázat, lista vagy összetartozó szöveg ne törjön két oldalra.
@@ -50,6 +51,9 @@ def keep_blocks(text):
         elif "<!-- pdf-breakable -->" in body:
             # hosszú, táblázatos referencia-blokk: a táblázat sorai között törhet (a fejléc ismétlődik)
             out.append("::: {.flow}\n" + body.replace("<!-- pdf-breakable -->\n", "") + "\n:::")
+        elif body.startswith(("## Összefoglalás", "## Mit ír ki?")):
+            # fejezetvégi összefoglaló és kódolvasás: a kódblokkjuk törhet (notes.css, .summary)
+            out.append("::: {.keep .summary}\n" + body + "\n:::")
         else:
             out.append("::: {.keep}\n" + body + "\n:::")
     # a fejezetcím úgyis új oldalon kezdődik: az előtte álló elválasztó csak zavarná a tördelést
@@ -58,7 +62,9 @@ def keep_blocks(text):
     # címsoros blokk (.head): ne maradjon egyedül az oldal alján, ha utána még tartalmi blokk jön
     for i in range(len(out) - 1):
         # csak rövid feladatfej (## cím + Cél): hosszú blokknál a tiltás a következő blokk belsejébe tolná a törést
-        if out[i].startswith("::: {.keep}\n## ") and len(out[i]) < 700 and out[i + 1].startswith("::: {.keep}"):
+        # kódblokkot tartalmazó blokk nem fej: a tiltás a következő blokkal együtt új oldalra vinné
+        if (out[i].startswith("::: {.keep}\n## ") and len(out[i]) < 700 and "```" not in out[i]
+                and out[i + 1].startswith("::: {.keep}")):
             out[i] = out[i].replace("::: {.keep}", "::: {.keep .head}", 1)
     return "\n\n".join(out) + "\n"
 

@@ -2,7 +2,7 @@
 
 Jegyzet és feladatgyűjtemény az ágazati alapvizsga „Programozás Pythonban” feladatához. Teljesen kezdőknek szól: az első fejezet a fájlokkal, a mappákkal és a munkakörnyezettel indul, a tizenkettedik teljes vizsgafeladatsorokkal zár. Egy fejezet egy alkalom anyaga.
 
-**Verzió:** [0.1](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.1) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
+**Verzió:** [0.2](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.2) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
 
 Legfrissebb verzió: https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest
 
@@ -27,6 +27,8 @@ Legfrissebb verzió: https://github.com/JuhaszZoltan/PythonBasics2026/releases/l
 
 A célokat és az alapelveket (típusjelölés mindenhol, kézzel megírt algoritmusok, kevés matematika, miért nincs mintamegoldás) a jegyzet elején „A jegyzetről: célok és elvek” rész foglalja össze.
 
+A 01–11. fejezet fejlécében a **Törzsfeladatok** sor mutatja, mely feladatok kellenek feltétlenül a továbbhaladáshoz. Minden fejezet végén összefoglalás, „Mit ír ki?” kérdések, egy módosítandó kapott program és gyakorló feladatok állnak; a jegyzetet fogalomtár zárja.
+
 ## Kiegészítők
 
 [python-appendices.md](python-appendices.md)
@@ -37,22 +39,26 @@ A célokat és az alapelveket (típusjelölés mindenhol, kézzel megírt algori
 | B – Klasszikus programozási példák | 11 feladat a FizzBuzztól Hanoi tornyaiig | lektorálásra vár |
 | C – Teknőcgrafika | 13 rajzoló program a `turtle` modullal | lektorálásra vár |
 | D – Pythonosabban | 15 szakasz: amit a jegyzet kézzel írat meg, az hogyan írható rövidebben | lektorálásra vár |
+| E – A vizsgafeladatsorok megoldása | a 12.6–12.8 feladatsorok teljes megoldása részfeladatonként, megjegyzésekkel | lektorálásra vár |
 
-A kiegészítők nem kellenek a vizsgához: gyakorlás, játék és kitekintés. A jegyzet feladatai végén „Pythonosabban” kezdetű sor mutat a D függelék megfelelő szakaszára.
+Az A–D függelék nem kell a vizsgához: gyakorlás, játék és kitekintés. A jegyzet feladatai végén „Pythonosabban” kezdetű sor mutat a D függelék megfelelő szakaszára. Az E függelék megoldásai futtatható fájlként a `solutions` mappában is megvannak.
 
 ## Mappaszerkezet
 
 ```text
 PythonBasics2026/
 ├── python-notes.md           a jegyzet (a forrás, ebből készül a PDF)
-├── python-appendices.md      a kiegészítők (A–D függelék)
+├── python-appendices.md      a kiegészítők (A–E függelék)
 ├── img/
 │   ├── school_crest.png      iskolai címer a fedőlaphoz
+│   ├── figures/              a jegyzet magyarázó ábrái (generált SVG)
 │   └── turtle/               a C függelék rajzai (generált képek)
 ├── data/                     adatfájlok és kapott kódok (UTF-8, kitalált adatok)
 │   └── README.md             melyik fájl melyik feladathoz kell, és mire jó
+├── solutions/                a 12.6–12.8 feladatsorok megoldása (E függelék)
 ├── tools/
 │   ├── build.sh              mindkét PDF újraépítése egy lépésben
+│   ├── figures.py            a jegyzet ábráinak elkészítése
 │   ├── turtle_shot.py        a teknőcgrafikás programok képének elkészítése
 │   └── pdf/
 │       ├── build_collection.sh       Markdown → HTML (pandoc) → PDF (Chromium)
@@ -82,13 +88,13 @@ sh tools/build.sh
 
 Az eredmény a `python-notes.pdf` és a `python-appendices.pdf`, amelyeket a `.gitignore` kihagy a repóból.
 
-A C függelék képei a feladatok programjaiból készültek a `tools/turtle_shot.py` szkripttel (Linux, képernyő nélkül: `python3-tk`, `xvfb` és Pillow kell hozzá). A használata a fájl elején olvasható.
+A jegyzet ábráit a `tools/figures.py` állítja elő (`python tools/figures.py`, csak a standard library kell hozzá). A C függelék képei a feladatok programjaiból készültek a `tools/turtle_shot.py` szkripttel (Linux, képernyő nélkül: `python3-tk`, `xvfb` és Pillow kell hozzá). A használata a fájl elején olvasható.
 
 ## Verziószámozás
 
 A verziószám a [Semantic Versioning](https://semver.org/lang/hu/) szerkezetét követi (MAJOR.MINOR.PATCH), egy jegyzetre alkalmazva:
 
-- **MAJOR:** az 1.0 akkor jelenik meg, amikor mind a tizenkét fejezet és a négy függelék lektorált. Utána akkor nő, ha a jegyzet felépítése alapjaiban változik (például a fejezetek sorrendje vagy beosztása).
+- **MAJOR:** az 1.0 akkor jelenik meg, amikor mind a tizenkét fejezet és az öt függelék lektorált. Utána akkor nő, ha a jegyzet felépítése alapjaiban változik (például a fejezetek sorrendje vagy beosztása).
 - **MINOR:** új fejezet, függelék vagy feladat, illetve olyan átrendezés, amely megváltoztatja a feladatok számozását.
 - **PATCH:** javítás, pontosítás, tördelés, illetve a meglévő feladatok módszerének igazítása, új feladat és átszámozás nélkül.
 

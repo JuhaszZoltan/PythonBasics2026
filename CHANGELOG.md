@@ -2,12 +2,28 @@
 
 A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi, a verziószámok a [Semantic Versioning](https://semver.org/lang/hu/) szerint változnak.
 
-## [Unreleased]
+## [0.2] – 2026-12-09
+
+Összefoglalók, kapott programok, ábrák, fogalomtár és a vizsgafeladatsorok megoldása.
+
+### Hozzáadva
+
+- **Összefoglalás** a 01–11. fejezet végén: a fejezet lényege néhány pontban és egy rövid programban.
+- **Kapott program** rész a 02–11. fejezet végén: egy kész program megértése, majd módosítása ellenőrzőtáblázattal. A programok a `data` mappában vannak.
+- **Törzsfeladatok** sor a 01–11. fejezet fejlécében: az az öt-hat feladat, amely a továbbhaladáshoz feltétlenül kell.
+- 10.7 Lejátszási lista: készen kapott osztály használata modulból (`data/song.py`).
+- Hat magyarázó ábra: változó (2.1), `while` ciklus (4.1), index (5.7), szeletelés (5.8), osztály és példány (10.1), fájlsorból objektum (11.3). Az ábrákat a `tools/figures.py` állítja elő.
+- A hibakereső (debugger) használata a 4.5 feladatnál.
+- Fogalomtár a jegyzet végén: 84 fogalom magyarul és angolul, rövid magyarázattal és az első előfordulás helyével.
+- Kiegészítők, E függelék: a 12.6–12.8 feladatsorok megoldása részfeladatonként, megjegyzésekkel. A teljes fájlok a `solutions` mappában vannak.
+- „Jó tudni” megjegyzések: az `isdigit()` korlátja (7.5), a paraméterként kapott lista nem másolat (7.8).
 
 ### Módosítva
 
-- README: a verziószám az aktuális kiadás (release) oldalára mutat.
-- README: állandó link a legfrissebb kiadásra (`/releases/latest`).
+- A 10. fejezet záró feladata (Focicsapat) új száma 10.8.
+- 3.3: a születési év ellenőrzése az idei évet már nem fogadja el; az ellenőrzőtáblázat határesetekkel bővült.
+- Pontosítások: típusjelölés a máshol talált kódban (2.2), a `**=` operátor (2.6, 2.8), a csomag fogalma (7.6), a sort feldolgozó konstruktor mint egyszerűsítés (10.3), a „mind olyan?” kérdés a nevezetes algoritmusok táblázatában (09. fejezet), a vizsga időbeosztása (12.2).
+- README: a verziószám az aktuális kiadás (release) oldalára mutat; állandó link a legfrissebb kiadásra (`/releases/latest`).
 - CHANGELOG: a verziók címsora a kiadás oldalára mutat.
 
 ## [0.1] – 2026-12-07
@@ -22,4 +38,5 @@ Az első változat.
 - Adatfájlok és kapott kódok a `data` mappában (UTF-8, pontosvesszővel tagolt, fejléc nélküli, kitalált adatok), leírásuk a `data/README.md` fájlban.
 - PDF-építés: `tools/build.sh` (pandoc és Chromium), a teknőcgrafikás képekhez `tools/turtle_shot.py`.
 
+[0.2]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.2
 [0.1]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.1

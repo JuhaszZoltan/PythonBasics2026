@@ -1,0 +1,10 @@
+Eger;2;38000
+Pécs;3;54000
+Bécs;2;61000
+Krakkó;4;89000
+Szeged;1;17500
+Prága;4;96000
+Sopron;2;41000
+Zágráb;3;72000
+Debrecen;1;16000
+Velence;5;134000

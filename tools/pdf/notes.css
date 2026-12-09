@@ -33,3 +33,10 @@ p.figure img { border: 1px solid #c8c8c8; max-width: 60%; height: auto; }
    bekezdés ne maradjon egyedül az oldal alján. */
 p:has(> span.meta) { break-after: avoid; }
 p:has(+ p.figure) { break-after: avoid; }
+
+/* magyarázó ábrák a jegyzetben (SVG): keret nélkül, a saját méretükben */
+p.figure.diagram img { border: none; max-width: 100%; }
+
+/* A fejezetvégi összefoglaló és a „Mit ír ki?” kódblokkja két oldalra törhet: így nem
+   marad fél oldal üresen előtte. Legalább öt sor marad együtt a törés két oldalán. */
+.summary pre, .summary div.sourceCode { break-inside: auto; orphans: 5; widows: 5; }
