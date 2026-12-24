@@ -1,6 +1,27 @@
 # Változásnapló
 
-A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi, a verziószámok a [Semantic Versioning](https://semver.org/lang/hu/) szerint változnak.
+A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi; a verziószám az elkészült fejezetek számát mutatja (lásd a README „Verziószámozás” részét).
+
+## [0.12] – 2026-12-24
+
+Javítások egy teljes átnézés után, és új verziószámozás: a 0.12 azt jelenti, hogy mind a tizenkét fejezet kész.
+
+### Hozzáadva
+
+- 2.5: a `//` és a `%` viselkedése negatív számnál, és az eltérés a C#-tól.
+
+### Módosítva
+
+- 12.7 („B” feladatsor), 1. feladat: a teljesítéshez legalább 2,50-os átlag kell (eddig 2,00). Így a feltétel mindkét fele számít. A megoldás (E.2, `solutions/exam_b.py`) is ezt követi, és egy új próbaesettel bővült.
+- 1.5: az ellenőrzőtáblázatban a teljes hibaüzenet áll, megjegyzéssel, hogy a Python tippje nem mindig talál.
+- 2.3, D.14: pontosabb megfogalmazás a lebegőpontos számokról és a vizsgán használt eszközökről.
+- A verziószámozás szabálya (README).
+
+### Javítva
+
+- 11. fejezet, 5. gyakorló feladat (selejtezés): a második feltételre eddig egyetlen könyv sem illett. A határ most húsz kölcsönzés, és három könyv kerül a fájlba.
+- A jegyzet elején a kiegészítők felsorolásából hiányzott az E függelék.
+- PDF: a táblázatok fejsorába írt kód (például `max_index`) nem alakul nagybetűssé.
 
 ## [0.2] – 2026-12-09
 
@@ -38,5 +59,6 @@ Az első változat.
 - Adatfájlok és kapott kódok a `data` mappában (UTF-8, pontosvesszővel tagolt, fejléc nélküli, kitalált adatok), leírásuk a `data/README.md` fájlban.
 - PDF-építés: `tools/build.sh` (pandoc és Chromium), a teknőcgrafikás képekhez `tools/turtle_shot.py`.
 
+[0.12]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12
 [0.2]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.2
 [0.1]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.1

@@ -2,7 +2,7 @@
 
 Jegyzet és feladatgyűjtemény az ágazati alapvizsga „Programozás Pythonban” feladatához. Teljesen kezdőknek szól: az első fejezet a fájlokkal, a mappákkal és a munkakörnyezettel indul, a tizenkettedik teljes vizsgafeladatsorokkal zár. Egy fejezet egy alkalom anyaga.
 
-**Verzió:** [0.2](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.2) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
+**Verzió:** [0.12](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
 
 Legfrissebb verzió: https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest
 
@@ -92,11 +92,11 @@ A jegyzet ábráit a `tools/figures.py` állítja elő (`python tools/figures.py
 
 ## Verziószámozás
 
-A verziószám a [Semantic Versioning](https://semver.org/lang/hu/) szerkezetét követi (MAJOR.MINOR.PATCH), egy jegyzetre alkalmazva:
+A verziószám az elkészült fejezetek számát mutatja:
 
-- **MAJOR:** az 1.0 akkor jelenik meg, amikor mind a tizenkét fejezet és az öt függelék lektorált. Utána akkor nő, ha a jegyzet felépítése alapjaiban változik (például a fejezetek sorrendje vagy beosztása).
-- **MINOR:** új fejezet, függelék vagy feladat, illetve olyan átrendezés, amely megváltoztatja a feladatok számozását.
-- **PATCH:** javítás, pontosítás, tördelés, illetve a meglévő feladatok módszerének igazítása, új feladat és átszámozás nélkül.
+- **0.N:** N fejezet kész. A 0.12 tehát mind a tizenkét fejezetet tartalmazza. (Az első két kiadás, a 0.1 és a 0.2 még más szabály szerint kapott számot.)
+- **0.N.P:** javítás vagy bővítés ugyanennyi fejezettel (például 0.12.1).
+- **1.0:** mind a tizenkét fejezet és az öt függelék kész és lektorált.
 
 A változások részletei a [CHANGELOG.md](CHANGELOG.md) fájlban vannak.
 
