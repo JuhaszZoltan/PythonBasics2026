@@ -102,7 +102,7 @@ A változások részletei a [CHANGELOG.md](CHANGELOG.md) fájlban vannak.
 
 ## Közreműködők
 
-Összeállította: [Juhász Zoltán](https://www.linkedin.com/in/juhaszzoltan/). **Molnár Judit Zita** feladatai és gyűjtései alapján.
+Összeállította: [Juhász Zoltán](https://www.linkedin.com/in/juhaszzoltan/). Ahol egy feladat más szerző feladatából indult ki, azt a fejezet jelzi.
 
 Készült a [BMSZC Verebélÿ László Technikum](https://www.verebelyszki.hu/) számára.
 

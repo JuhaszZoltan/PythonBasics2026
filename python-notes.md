@@ -14,8 +14,6 @@
 
 Összeállította: [Juhász Zoltán](https://www.linkedin.com/in/juhaszzoltan/)
 
-**Molnár Judit Zita** feladatai és gyűjtései alapján.
-
 Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.hu)
 
 </div>
@@ -609,6 +607,7 @@ print(9 / 3)
 | **Előfeltétel** | 01. fejezet: `print()`, szöveg és szám, a program futtatása |
 | **Törzsfeladatok** | 2.1, 2.2, 2.3, 2.5, 2.6, 2.9 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+| **Forrás** | a 2.2, 2.3 és 2.6–2.9 feladat, valamint az 1. és az 5–8. gyakorló feladat Molnár Judit Zita feladatai alapján készült |
 
 Az előző fejezet programjai mindig ugyanazt írták ki. Egy igazi program adatot kér a felhasználótól, megjegyzi, számol vele, és az eredményt írja ki. Ehhez kell a **változó**. A fejezet végére meg tudod oldani az alapvizsga első, legkönnyebb részfeladatának több korábbi változatát.
 
@@ -1278,6 +1277,7 @@ print(f"{'Összesen':<16}{total:>8} Ft")
 | **Előfeltétel** | 02. fejezet: változó, bekérés, típuskonverzió, f-string, aritmetikai operátorok (`%`, `**`), konstans |
 | **Törzsfeladatok** | 3.1, 3.2, 3.3, 3.4, 3.6, 3.7 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+| **Forrás** | a 3.1, 3.2, 3.5, 3.7 és 3.8 feladat, valamint az 1., 3., 4., 6. és 7. gyakorló feladat Molnár Judit Zita feladatai alapján készült |
 
 Az eddigi programjaid minden futáskor ugyanazokat az utasításokat hajtották végre, ugyanabban a sorrendben. A legtöbb programnak azonban döntenie kell: más történik, ha a jelszó helyes, és más, ha hibás. Ebben a fejezetben megtanulod, hogyan válasszon a program két vagy több lehetőség közül. Ez az **elágazás** (branch).
 
@@ -2086,6 +2086,7 @@ print(f"Fizetendő: {order_value + fee} Ft")
 | **Előfeltétel** | 03. fejezet: feltétel, `if`, `elif`, `else`, logikai operátorok (`and`, `or`); 02. fejezet: összevont értékadás (`+=`, `-=`) |
 | **Törzsfeladatok** | 4.1, 4.2, 4.4, 4.5, 4.6, 4.8 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+| **Forrás** | a 4.1–4.3, 4.6 és 4.9 feladat, valamint a 3. és a 7. gyakorló feladat Molnár Judit Zita feladatai alapján készült |
 
 A számítógép abban a legjobb, amit az ember a leghamarabb megun: ugyanazt a lépést akárhányszor megismétli, hiba nélkül. Az ismétlést **ciklusnak** (loop) hívjuk. Ebben a fejezetben a ciklus addig fut, amíg egy feltétel igaz. A fejezet második felében a programjaid véletlen számokat is használnak, ettől lesznek belőlük játékok.
 
@@ -2840,6 +2841,7 @@ print(f"Megvan! {weeks} hét alatt {saved} Ft-ot gyűjtöttél.")
 | **Előfeltétel** | 04. fejezet: `while`, számláló, gyűjtőváltozó; 03. fejezet: elágazás, `lower()`; 02. fejezet: igazítás az f-stringben |
 | **Törzsfeladatok** | 5.1, 5.2, 5.5, 5.7, 5.8, 5.10 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+| **Forrás** | az 5.1, 5.2 és 5.6–5.10 feladat, valamint a 3. és a 7. gyakorló feladat Molnár Judit Zita feladatai alapján készült |
 
 Az előző fejezet 4.6 feladatában pontosan ötször kellett ismételni, és ehhez három sor kellett: kezdőérték, feltétel, léptetés. Ha a három közül egy kimarad, kész a végtelen ciklus. Az előre ismert számú ismétlésre a `for` ciklus való, amely mindhármat egyetlen sorba sűríti. A fejezet második felében kiderül, hogy a `for` a szöveg betűin is végig tud menni, és megtanulod darabokra szedni a szövegeket.
 
@@ -3627,6 +3629,7 @@ print(f"Szóközök száma: {spaces}")
 | **Előfeltétel** | 05. fejezet: `for`, `range()`, `len()`, index, bejárás, `in`; 04. fejezet: `while`, végjel, `randint()` |
 | **Törzsfeladatok** | 6.1, 6.3, 6.4, 6.5, 6.6, 6.8 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+| **Forrás** | a 6.2, 6.3, 6.5 és 6.7 feladat, valamint a 2. és a 11. gyakorló feladat Molnár Judit Zita feladatai alapján készült |
 
 Eddig minden adatnak külön változó kellett. Három vendég nevéhez három változó még elmegy, de harminchoz vagy előre nem ismert számúhoz már nem. A **lista** (list) egyetlen változó, amelyben akárhány adat elfér, sorszámozva. Amit az előző fejezetben a szövegről tanultál (index, hossz, bejárás, `in`), szinte változtatás nélkül működik a listán is. Az alapvizsga legnagyobb feladata listával dolgozik, ezért ez a fejezet a jegyzet egyik legfontosabb része.
 
@@ -4380,6 +4383,7 @@ for i in range(len(names)):
 | **Előfeltétel** | 06. fejezet: lista, `split()`, `choice()`; 05. fejezet: szövegek bejárása, szövegmetódusok; 04. fejezet: `while True` és `break` |
 | **Törzsfeladatok** | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+| **Forrás** | a 7.3 és a 7.4 feladat Molnár Judit Zita feladatai alapján készült |
 
 Függvényeket az első programod óta használsz: a `print()`, az `input()`, a `len()` és a `randint()` mind az. Eddig mások által megírt függvényeket hívtál meg; ebben a fejezetben sajátokat írsz. A **függvény** (function) névvel ellátott programrészlet, amelyet annyiszor hívhatsz meg, ahányszor csak kell. Ettől a program rövidebb lesz, mert semmit nem kell kétszer leírni, és olvashatóbb, mert a részek neve elárulja, mit csinálnak. Aki a függvényt használja, annak nem kell tudnia, hogyan működik belül: elég a neve, a bemenete és az eredménye.
 
@@ -5083,6 +5087,7 @@ print_ticket("Lili", 4)
 | **Előfeltétel** | 07. fejezet: függvény, paraméter, `return`, modul; 06. fejezet: lista, bejárás, `append()`; 05. fejezet: `for`, elágazás a ciklusmagban |
 | **Törzsfeladatok** | 8.1, 8.2, 8.3, 8.5, 8.7, 8.8 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+| **Forrás** | a 8.2, 8.4, 8.6 és 8.7 feladat Molnár Judit Zita feladatai alapján készült |
 
 Az **algoritmus** (algorithm) egy feladat megoldásának lépésekre bontott, pontos leírása. Vannak feladatok, amelyek minden programban újra és újra előkerülnek: mennyi az összeg, hány darab felel meg egy feltételnek, melyek azok. Ezek megoldását nem kell minden alkalommal kitalálni: a bevált, névvel ellátott megoldásokat **nevezetes algoritmusoknak** (a magyar szakirodalomban programozási tételeknek) hívjuk.
 
@@ -5745,6 +5750,7 @@ Az 1–6. feladat adatai: egy webáruház tíz rendelésének értéke forintban
 | **Előfeltétel** | 08. fejezet: összegzés, megszámlálás, kiválogatás, párhuzamos listák, nyomkövetés; 07. fejezet: függvény, `return` a ciklusból; 06. fejezet: `in`, `not in`, `sort()`, `join()`; 04. fejezet: `break` |
 | **Törzsfeladatok** | 9.1, 9.2, 9.3, 9.4, 9.6, 9.7 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+| **Forrás** | a 9.4–9.6 és a 9.9 feladat, valamint a 8. gyakorló feladat Molnár Judit Zita feladatai alapján készült |
 
 Az előző fejezet négy algoritmusa arra felelt, **mennyi** és **melyek**. Ebben a fejezetben négy újabb kérdés következik: **melyik a legnagyobb** vagy a legkisebb, **van-e** olyan, **hol van**, és **hányféle** érték fordul elő. A váz ugyanaz marad (kezdőérték, bejárás, frissítés, eredmény), de a kezdőérték már nem mindig 0: ezen múlik a legtöbb hiba, ezért minden feladatnál külön megnézzük.
 
@@ -7182,6 +7188,7 @@ A feladatok egymásra épülnek: egy albérletkereső oldal hirdetéseivel dolgo
 | **Előfeltétel** | 10. fejezet: osztály, sort feldolgozó konstruktor, objektumlista, metódus; 08–09. fejezet: a nyolc algoritmus; 05–06. fejezet: `strip()`, `split()`, `replace()`, szeletelés |
 | **Törzsfeladatok** | 11.1, 11.2, 11.3, 11.4, 11.6, 11.8 |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+| **Forrás** | a 11.1, 11.6 és 11.7 feladat Molnár Judit Zita feladatai alapján készült |
 
 Eddig minden adat a programba volt írva, vagy a felhasználó gépelte be. A valódi programok adatai **fájlokban** élnek: a program futása előtt is megvannak, és utána is megmaradnak. Ebben a fejezetben megtanulod beolvasni egy szöveges fájl sorait, és az eredményeidet fájlba írni.
 

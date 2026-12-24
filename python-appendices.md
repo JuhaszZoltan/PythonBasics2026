@@ -14,8 +14,6 @@
 
 Összeállította: [Juhász Zoltán](https://www.linkedin.com/in/juhaszzoltan/)
 
-**Molnár Judit Zita** feladatai és gyűjtései alapján.
-
 Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.hu)
 
 </div>
@@ -63,6 +61,7 @@ Ez a füzet a *Python programozási alapok* jegyzet párja. A jegyzet tizenkét 
 |---|---|
 | **Témakör** | matekos és versenyjellegű feladatok: számjegyek, osztók, prímek, sorozatok, számrendszerek, szimulációk, listás fejtörők; három nehézségi szint, pontgyűjtés, jelvények |
 | **Előfeltétel** | feladatonként más: a feladat fejében ott van, melyik fejezet után oldható meg |
+| **Forrás** | az A.5, A.8–A.13, A.15, A.16, A.18, A.20–A.23, A.25 és A.31–A.33 feladat Molnár Judit Zita feladatai és gyűjtései alapján készült |
 
 A jegyzet feladatai hétköznapi helyzetekről szólnak, és kevés bennük a matematika. Ebben a függelékben fordítva van: itt gyűltek össze a **számolós, gondolkodtató, versenyfeladat jellegű** kihívások. Egyik sem kér új nyelvi elemet (egyetlen kivétellel: A.19), csak azt, hogy a már ismert eszközöket ügyesen rakd össze.
 
@@ -603,6 +602,8 @@ hulapeysféró
 
 ## A.21 A szultán börtöne
 
+*(a 2006. májusi emelt szintű informatikai alapismeretek érettségi feladata alapján)*
+
 **Szint:** ★★ (25 pont) · **Megoldható:** a 06. fejezet után · **Jelvény:** Listaszelídítő
 
 A szultán börtönében 100 cella van, mindegyik zárva. A szultán születésnapján 100 őr megy végig a folyosón. Az első őr minden cella zárján fordít egyet (vagyis kinyitja), a második minden másodikén (2., 4., 6., …), a harmadik minden harmadikén, és így tovább: a századik őr csak a 100. cella zárján fordít. Egy fordítás a zárt cellát kinyitja, a nyitottat bezárja. Akinek a cellája a végén nyitva marad, szabadon távozhat. Melyik cellák maradnak nyitva, és hány rab szabadul?
@@ -888,6 +889,8 @@ A legtöbb magasabb ember Emma előtt áll: 7
 ---
 
 ## A.33 Diákparlamenti választás
+
+*(a 2013. májusi emelt szintű informatikaérettségi „Választások” feladata alapján, új adatokkal)*
 
 **Szint:** ★★★ (50 pont) · **Megoldható:** a 11. fejezet után
 
