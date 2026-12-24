@@ -3176,7 +3176,7 @@ python -m venv .venv
 python -m pip install csomagnév
 ```
 
-Ez már túlmutat az alapvizsgán: ott csak a Python és a standard library használható, és a jegyzet is ezért maradt ezeknél. Ha a vizsga után is Pythonnal dolgozol, ez lesz a következő lépés.
+Ez már túlmutat az alapvizsgán: ott a Python és a standard library elég, ezért a jegyzet is ezeknél maradt. Ha a vizsga után is Pythonnal dolgozol, ez lesz a következő lépés.
 
 ---
 
@@ -3588,13 +3588,13 @@ def task_1() -> None:
     third: int = int(input("3. jegy: "))
     average: float = (first + second + third) / 3
     print(f"{name} átlaga: {average:.2f}")
-    if average >= 2 and first > 1 and second > 1 and third > 1:
+    if average >= 2.5 and first > 1 and second > 1 and third > 1:
         print("A tantárgyat teljesítette.")
     else:
         print("A tantárgyat nem teljesítette.")
 ```
 
-- A feltétel a feladat szövegének mindkét felét tartalmazza: az átlag legalább 2, **és** egyik jegy sem elégtelen. Az `5`, `5`, `1` jegyek átlaga 3,67, a tanuló mégsem teljesített: ezt az esetet mindenképp próbáld ki.
+- A feltétel a feladat szövegének mindkét felét tartalmazza: az átlag legalább 2,50, **és** egyik jegy sem elégtelen. Két esetet mindenképp próbálj ki: az `5`, `5`, `1` jegyek átlaga 3,67, de az egyik elégtelen; a `2`, `2`, `3` jegyek között nincs elégtelen, de az átlaguk csak 2,33. A tanuló egyik esetben sem teljesített.
 - Az összehasonlítás a pontos átlaggal történik, a két tizedesjegy csak a kiírás formája.
 
 **2. feladat:**

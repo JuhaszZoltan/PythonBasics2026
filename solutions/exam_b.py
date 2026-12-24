@@ -28,7 +28,7 @@ def task_1() -> None:
     third: int = int(input("3. jegy: "))
     average: float = (first + second + third) / 3
     print(f"{name} átlaga: {average:.2f}")
-    if average >= 2 and first > 1 and second > 1 and third > 1:
+    if average >= 2.5 and first > 1 and second > 1 and third > 1:
         print("A tantárgyat teljesítette.")
     else:
         print("A tantárgyat nem teljesítette.")

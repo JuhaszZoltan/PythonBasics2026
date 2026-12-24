@@ -63,7 +63,7 @@ Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed
 | 11 | Fájlkezelés | lektorálásra vár |
 | 12 | Vizsgafelkészítés: teljes feladatsorok | lektorálásra vár |
 
-Kiegészítők (külön dokumentum): A – Kihívások, B – Klasszikus programozási példák, C – Teknőcgrafika (`turtle`), D – Pythonosabban.
+Kiegészítők (külön dokumentum): A – Kihívások, B – Klasszikus programozási példák, C – Teknőcgrafika (`turtle`), D – Pythonosabban, E – A vizsgafeladatsorok megoldása.
 
 ## Hogyan használd?
 
@@ -451,7 +451,7 @@ print(5. vaj)
 | Futtatod az eredeti programot | `SyntaxError: unterminated string literal`, 3. sor (lezáratlan szöveg) |
 | Kijavítod a 3. sort, futtatod | `SyntaxError: '(' was never closed`, 5. sor (hiányzó záró zárójel) |
 | Kijavítod az 5. sort, futtatod | `IndentationError: unexpected indent`, 6. sor (szóközök a sor elején) |
-| Kijavítod a 6. sort, futtatod | `SyntaxError: invalid syntax`, 7. sor (a szöveg nincs idézőjelben) |
+| Kijavítod a 6. sort, futtatod | `SyntaxError: invalid syntax. Perhaps you forgot a comma?`, 7. sor (a szöveg nincs idézőjelben; a Python vesszőt javasol, de ez csak tipp, és nem mindig talál) |
 | Kijavítod a 7. sort, futtatod | az első három sor megjelenik, utána `NameError: name 'Print' is not defined`, 4. sor |
 | Kijavítod a 4. sort, futtatod | a teljes lista megjelenik, hibaüzenet nincs |
 
@@ -786,7 +786,7 @@ Hány eurót váltasz? «120.5»
 >
 > A formázás csak a kiírást változtatja meg, a változóban a pontos érték marad.
 >
-> **Miért kell kerekíteni?** A gép a valós számokat kettes számrendszerben tárolja, ezért némelyik számítás eredménye a sokadik tizedesjegyben pontatlan: `print(0.1 + 0.2)` eredménye `0.30000000000000004`. Ez nem hiba, minden programnyelvben így van. Pénzt és mért adatot ezért mindig formázva írunk ki.
+> **Miért kell kerekíteni?** A gép a valós számokat kettes számrendszerben tárolja, ezért némelyik számítás eredménye a sokadik tizedesjegyben pontatlan: `print(0.1 + 0.2)` eredménye `0.30000000000000004`. Ez nem hiba, a lebegőpontos számokkal minden nyelvben így van. Pénzt és mért adatot ezért mindig formázva írunk ki.
 
 > **Új elem: konstans**
 >
@@ -905,6 +905,8 @@ Időtartam percben: «135»
 > A kettő együtt adja ki az eredeti számot: 2 · 60 + 15 = 135.
 >
 > A maradék sok mindenre jó: átváltásra (perc, óra, nap), oszthatóság vizsgálatára (ha `n % 2` értéke `0`, a szám páros), az utolsó számjegy leválasztására (`n % 10`).
+>
+> Negatív számnál a `//` lefelé kerekít, és pozitív osztónál a maradék sem lesz negatív: `-7 // 2` értéke `-4`, `-7 % 2` értéke `1`. Más nyelvekben ez eltérhet: C#-ban ugyanez `-3` és `-1`.
 
 **Működés:**
 
@@ -7922,7 +7924,7 @@ for trip in trips:
 2. **Mérések.** A `measurements.txt` adataiból írd ki a leghidegebb nap sorszámát, és azt, hány nap volt az átlagnál melegebb.
 3. **Vendégkönyv.** A program kérjen be neveket üres sorig, és mentse őket a `guests.txt` fájlba. Egy második program olvassa be a fájlt, és írja ki a neveket ábécérendben.
 4. **Könyvtár: szerzők.** A `library.txt` alapján írd ki a szerzőket, mindegyiket egyszer, a könyveik számával.
-5. **Könyvtár: selejtezés.** Mentsd a `rare.txt` fájlba azokat a könyveket, amelyeket ötnél kevesebbszer kölcsönöztek, és azokat is, amelyekből kettőnél több példány van, de tíznél kevesebbszer kölcsönözték őket.
+5. **Könyvtár: selejtezés.** Mentsd a `rare.txt` fájlba azokat a könyveket, amelyeket ötnél kevesebbszer kölcsönöztek, és azokat is, amelyekből kettőnél több példány van, de húsznál kevesebbszer kölcsönözték őket. (Három könyvnek kell a fájlba kerülnie.)
 6. **Bérlista: telephelyek.** A `payroll.txt` alapján készítsd el a `sites.txt` fájlt: telephelyenként egy sor a létszámmal és az átlagbérrel.
 7. **Bérlista: béremelés.** Mindenki 8 százalék emelést kap. Mentsd az új bérlistát a `payroll_new.txt` fájlba az eredetivel azonos formában (a bér egész forint, a pénznemmel együtt).
 8. **Receptek: gyors ételek.** Mentsd a `quick.txt` fájlba a legfeljebb 30 perces recepteket az eredeti formában. Ellenőrizd úgy, hogy a programodat az új fájlra is lefuttatod.
@@ -8231,7 +8233,7 @@ A megoldást az `exam_b.py` fájlba készítse el.
 
 ### 1. feladat (8 pont)
 
-Kérje be egy tanuló nevét és három dolgozatjegyét. Írja ki a nevét és a jegyek átlagát két tizedesjegyre. A tanuló akkor teljesítette a tantárgyat, ha az átlaga legalább 2,00, **és** egyik dolgozata sem elégtelen. Írja ki: `A tantárgyat teljesítette.` vagy `A tantárgyat nem teljesítette.`
+Kérje be egy tanuló nevét és három dolgozatjegyét. Írja ki a nevét és a jegyek átlagát két tizedesjegyre. A tanuló akkor teljesítette a tantárgyat, ha az átlaga legalább 2,50, **és** egyik dolgozata sem elégtelen. Írja ki: `A tantárgyat teljesítette.` vagy `A tantárgyat nem teljesítette.`
 
 ### 2. feladat (14 pont)
 
