@@ -1547,7 +1547,7 @@ Elért pontszám (0-100): «73»
 Érdemjegy: 4 (jó)
 ```
 
-A ponthatárok: 40 pont alatt elégtelen (1), 40-től elégséges (2), 55-től közepes (3), 70-től jó (4), 85-től jeles (5).
+A ponthatárok: 40 pont alatt elégtelen (1), 40-től elégséges (2), 50-től közepes (3), 60-tól jó (4), 80-tól jeles (5).
 
 > **Új elem: értékadás az ágakban, kiírás a végén**
 >
@@ -1560,7 +1560,7 @@ A ponthatárok: 40 pont alatt elégtelen (1), 40-től elégséges (2), 55-től k
 > if points < 40:
 >     grade = 1
 >     text = "elégtelen"
-> elif points < 55:
+> elif points < 50:
 >     grade = 2
 >     text = "elégséges"
 >
@@ -1585,7 +1585,7 @@ A ponthatárok: 40 pont alatt elégtelen (1), 40-től elégséges (2), 55-től k
 |---|---|
 | `73` | `Érdemjegy: 4 (jó)` |
 | `39`, majd `40` | elégtelen, majd elégséges |
-| `54`, `55`, `69`, `70`, `84`, `85` | a jegy mindig a második számnál vált |
+| `49`, `50`, `59`, `60`, `79`, `80` | a jegy mindig a második számnál vált |
 | `0` és `100` | elégtelen és jeles |
 | `120` vagy `-5` | jeles, illetve elégtelen: a program még nem veszi észre a lehetetlen pontszámot |
 

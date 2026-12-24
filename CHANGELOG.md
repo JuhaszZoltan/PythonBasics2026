@@ -14,6 +14,7 @@ Javítások egy teljes átnézés után, és új verziószámozás: a 0.12 azt j
 
 - 12.7 („B” feladatsor), 1. feladat: a teljesítéshez legalább 2,50-os átlag kell (eddig 2,00). Így a feltétel mindkét fele számít. A megoldás (E.2, `solutions/exam_b.py`) is ezt követi, és egy új próbaesettel bővült.
 - 1.5: az ellenőrzőtáblázatban a teljes hibaüzenet áll, megjegyzéssel, hogy a Python tippje nem mindig talál.
+- 3.5: a ponthatárok a szakmai vizsga skáláját követik (40, 50, 60 és 80 pont).
 - 2.3, D.14: pontosabb megfogalmazás a lebegőpontos számokról és a vizsgán használt eszközökről.
 - A forrásmegjelölés a fejezetek fejtáblájában áll, feladatszámokkal (**Forrás** sor); a borítóról lekerült.
 - A verziószámozás szabálya (README).
