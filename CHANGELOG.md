@@ -2,11 +2,19 @@
 
 A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi; a verziószám az elkészült fejezetek számát mutatja (lásd a README „Verziószámozás” részét).
 
-## [Kiadatlan]
+## [0.12.1] – 2026-12-25
+
+Javítások a gyakorló feladatok szövegében, és új nevek a letölthető fájloknak.
+
+### Hozzáadva
+
+- A feladatok adatfájljai és a kapott programok egyetlen zip fájlban is letölthetők a [kiadás oldaláról](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12.1). A jegyzet eleje megmondja, hol találod.
 
 ### Módosítva
 
 - 1., 3–7., 9. és 11. fejezet: tizenhárom gyakorló feladat pontosabb szöveggel, a megoldásukkor előkerült buktatókkal (azonos nevű résztvevők a tombolában, ismeretlen műveleti jel, ezres tagolású szám és logikai adat visszaírása fájlba).
+- A letölthető fájlok neve a verziószámot is tartalmazza (például `PythonBasicsNotes2026ByJZv0.12.1.pdf`), és a `tools/release.sh` állítja elő őket.
+- A GitHub által készített forráskód-csomagban csak a README, a licenc, a változásnapló és a `data` mappa van; a jegyzet forrása a repóban olvasható.
 
 ### Javítva
 
@@ -71,6 +79,7 @@ Az első változat.
 - Adatfájlok és kapott kódok a `data` mappában (UTF-8, pontosvesszővel tagolt, fejléc nélküli, kitalált adatok), leírásuk a `data/README.md` fájlban.
 - PDF-építés: `tools/build.sh` (pandoc és Chromium), a teknőcgrafikás képekhez `tools/turtle_shot.py`.
 
+[0.12.1]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12.1
 [0.12]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12
 [0.2]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.2
 [0.1]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.1

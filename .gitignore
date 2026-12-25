@@ -1,6 +1,8 @@
 # A PDF-ek a .md fájlokból készülnek (sh tools/build.sh), nem verziózzuk őket
 python-notes.pdf
 python-appendices.pdf
+# A kiadás letölthető fájljai (sh tools/release.sh)
+release/
 # Tanári véleményezés, nem része a publikus anyagnak
 review-and-learning-path.md
 # A build ideiglenes fájljai

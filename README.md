@@ -2,9 +2,15 @@
 
 Jegyzet és feladatgyűjtemény az ágazati alapvizsga „Programozás Pythonban” feladatához. Teljesen kezdőknek szól: az első fejezet a fájlokkal, a mappákkal és a munkakörnyezettel indul, a tizenkettedik teljes vizsgafeladatsorokkal zár. Egy fejezet egy alkalom anyaga.
 
-**Verzió:** [0.12](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
+**Verzió:** [0.12.1](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12.1) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
 
 Legfrissebb verzió: https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest
+
+A kiadás oldaláról három fájl tölthető le (a név végén a verziószám áll):
+
+- `PythonBasicsNotes2026ByJZv….pdf`: a jegyzet.
+- `PythonBasicsExtras2026ByJZv….pdf`: a kiegészítők (A–E függelék).
+- `PythonBasicsFiles2026ByJZv….zip`: a feladatok fájljai, vagyis a `data` mappa az adatfájlokkal és a kapott programokkal.
 
 ## Jegyzet
 
@@ -58,6 +64,7 @@ PythonBasics2026/
 ├── solutions/                a 12.6–12.8 feladatsorok megoldása (E függelék)
 ├── tools/
 │   ├── build.sh              mindkét PDF újraépítése egy lépésben
+│   ├── release.sh            a kiadás három letölthető fájlja a release mappába (két PDF, egy zip)
 │   ├── figures.py            a jegyzet ábráinak elkészítése
 │   ├── turtle_shot.py        a teknőcgrafikás programok képének elkészítése
 │   └── pdf/
@@ -86,7 +93,7 @@ Kell hozzá: Python 3, [pandoc](https://pandoc.org/), Node.js és [Playwright](h
 sh tools/build.sh
 ```
 
-Az eredmény a `python-notes.pdf` és a `python-appendices.pdf`, amelyeket a `.gitignore` kihagy a repóból.
+Az eredmény a `python-notes.pdf` és a `python-appendices.pdf`, amelyeket a `.gitignore` kihagy a repóból. A kiadás letölthető fájljait a `sh tools/release.sh 0.12.1` parancs készíti el a `release` mappába.
 
 A jegyzet ábráit a `tools/figures.py` állítja elő (`python tools/figures.py`, csak a standard library kell hozzá). A C függelék képei a feladatok programjaiból készültek a `tools/turtle_shot.py` szkripttel (Linux, képernyő nélkül: `python3-tk`, `xvfb` és Pillow kell hozzá). A használata a fájl elején olvasható.
 

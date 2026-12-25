@@ -35,6 +35,7 @@ Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed
 - Minden feladat **egy-két új elemet** hoz, minden más már ismert.
 - A feladatok hétköznapi helyzetekről szólnak, és **kevés bennük a matematika**. A matekos és a versenyjellegű feladatok a kiegészítők A függelékében vannak.
 - A feladatokhoz nincs mintamegoldás: a leírás, a minta kimenet és az **Ellenőrizd** táblázat együtt megmutatja, mikor jó a program. Kivétel a 12. fejezet három vizsgafeladatsora: ezek megoldása a kiegészítők E függelékében van.
+- **Honnan töltöd le az adatfájlokat és a kapott programokat?** A jegyzet [kiadási oldaláról](https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest): a PDF mellett ott van a `PythonBasicsFiles2026ByJZ` kezdetű zip fájl. Kicsomagolva a `data` mappát találod benne: a feladatok erre hivatkoznak.
 
 **Milyen eszközökkel?** Python, Visual Studio Code, és semmi más. A programok a terminálba írnak és onnan olvasnak. Külön telepítendő csomag (package) egyik feladathoz sem kell.
 
