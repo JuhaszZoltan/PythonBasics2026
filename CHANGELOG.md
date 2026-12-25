@@ -2,6 +2,16 @@
 
 A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi; a verziószám az elkészült fejezetek számát mutatja (lásd a README „Verziószámozás” részét).
 
+## [Kiadatlan]
+
+### Módosítva
+
+- 1., 3–7., 9. és 11. fejezet: tizenhárom gyakorló feladat pontosabb szöveggel, a megoldásukkor előkerült buktatókkal (azonos nevű résztvevők a tombolában, ismeretlen műveleti jel, ezres tagolású szám és logikai adat visszaírása fájlba).
+
+### Javítva
+
+- 1. fejezet, 5. gyakorló feladat: a kiírandó két sor a PDF-ben és a GitHubon egy sorba folyt össze; most kódblokkban áll.
+
 ## [0.12] – 2026-12-24
 
 Javítások egy teljes átnézés után, és új verziószámozás: a 0.12 azt jelenti, hogy mind a tizenkét fejezet kész.

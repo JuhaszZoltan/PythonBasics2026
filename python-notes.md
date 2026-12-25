@@ -586,8 +586,13 @@ print(9 / 3)
 3. **Órarend.** Írd ki egy napod beosztását két oszlopban (időpont és tevékenység), tabulátorral igazítva.
 4. **Mennyi az annyi?** Számoltasd ki a Pythonnal, és írd ki mondatba foglalva: hány perc egy hét, és hány másodperc egy nap.
 5. **Idézet.** Írd ki pontosan ezt a két sort:
-   `Azt mondta: "szia"`
-   `C:\python\ch01`
+
+   ```text
+   Azt mondta: "szia"
+   C:\python\ch01
+   ```
+
+   Ha a két sor jól jelenik meg, de mellettük egy `SyntaxWarning: invalid escape sequence` figyelmeztetést is látsz, akkor a `\` jelet csak egyszer írtad le. Ez itt véletlenül működik; egy `C:\new` nevű mappánál a `\n` már új sort kezdene.
 6. **Javítsd ki!** Az alábbi program négy hibát tartalmaz. Javítás után az első sora ez legyen: `Összesen: 12 alma`
 
    ```python
@@ -2067,7 +2072,7 @@ print(f"Fizetendő: {order_value + fee} Ft")
 3. **Hőmérő.** Egy kültéri hőmérő mérése akkor hihető, ha −30 és 40 °C közé esik (a határokat is beleértve). Kérd be a mért értéket, és írd ki, hihető-e.
 4. **Osztható-e?** Kérj be két egész számot, és írd ki, osztható-e az első a másodikkal. Ha a második szám 0, a program hibaüzenetet adjon.
 5. **Webáruház.** Kérd be egy termék egységárát és a rendelt darabszámot. Tíz darabtól 10% kedvezmény jár. A szállítás 1490 Ft, de 20 000 Ft-os (kedvezménnyel csökkentett) rendelési értéktől ingyenes. Írd ki a rendelés értékét, a szállítási díjat és a végösszeget.
-6. **Település.** Kérd be egy település lakosainak számát, és sorold be: 5000 fő alatt falu, 100 000 fő alatt város, afölött nagyváros. (A határok a feladat kedvéért kitaláltak.)
+6. **Település.** Kérd be egy település lakosainak számát, és sorold be: 5000 fő alatt falu, 100 000 fő alatt város, 100 000 főtől nagyváros. (A határok a feladat kedvéért kitaláltak.)
 7. **Osztályzat szövegesen.** Kérj be egy osztályzatot (1–5), és írd ki szöveggel: elégtelen, elégséges, közepes, jó, jeles. Más számra a válasz: `Nincs ilyen osztályzat.`
 8. **A legnagyobb.** Kérj be három egész számot, és írd ki közülük a legnagyobbat. Próbáld ki úgy is, hogy két vagy három szám egyenlő.
 9. **Tört.** Kérj be két valós számot (`a` és `b`), és számold ki az `(a + b) / (a * b)` kifejezés értékét. Ha a nevező 0 volna, a program számolás helyett hibaüzenetet írjon ki.
@@ -2820,12 +2825,12 @@ print(f"Megvan! {weeks} hét alatt {saved} Ft-ot gyűjtöttél.")
 
 1. **Páros számok.** Írd ki a páros számokat 2-től 20-ig, mindegyiket külön sorba.
 2. **Összeg 1-től n-ig.** Kérj be egy pozitív egész számot (`n`), és számold ki az 1 + 2 + … + n összeget ciklussal.
-3. **Osztályzat.** Kérj be egy osztályzatot, és ismételd a kérdést, amíg a válasz nem 1 és 5 közötti egész szám. A végén írd ki szöveggel is (3.5 feladat).
+3. **Osztályzat.** Kérj be egy osztályzatot egész számként, és ismételd a kérdést, amíg az érték nem esik 1 és 5 közé. (A betűt még nem tudod kivédeni, lásd a 4.2 feladatot.) A végén írd ki szöveggel is (3.5 feladat).
 4. **Jelszó kétszer.** Kérj be egy új jelszót kétszer egymás után. Ha a kettő nem egyezik, kezdd elölről mindkét bekérést. A végén írd ki: `A jelszó beállítva.`
 5. **Fej vagy írás.** Dobj fel egy érmét tízszer (sorsolj 0 és 1 között), írd ki minden dobás eredményét szöveggel, a végén pedig azt, hány fej és hány írás volt.
 6. **Dupla.** Dobj két kockával, amíg mindkettő hatos nem lesz. Hány dobás kellett? Futtasd le többször: nagyjából mennyi szokott kelleni?
 7. **Jegyek átlaga.** Kérj be osztályzatokat 0 végjelig, és írd ki az átlagukat két tizedesjegyre. Ha egyetlen jegy sem érkezett, az átlag helyett ezt írd ki: `Nincs adat.`
-8. **Megtakarítás.** Kérd be, mennyit tudsz félretenni havonta, és mennyi a cél. Írd ki hónapról hónapra a megtakarítás összegét, a végén pedig azt, hány hónap alatt gyűlik össze a cél.
+8. **Megtakarítás.** Kérd be, mennyit tudsz félretenni havonta, és mennyi a cél. Nulla vagy negatív havi összeget ne fogadjon el a program: abból sosem gyűlne össze a cél, és a ciklus végtelen lenne. Írd ki hónapról hónapra a megtakarítás összegét, a végén pedig azt, hány hónap alatt gyűlik össze a cél.
 9. **Felezés.** Egy 1024 lapos papírköteget addig felezel, amíg egyetlen lap nem marad. Írd ki minden felezés után a lapok számát, a végén a felezések számát. Használj egész osztást.
 10. **Kő, papír, olló a gép ellen.** A gép véletlenül választ (sorsolj 1 és 3 között, és elágazással rendelj hozzá szöveget), te begépeled a választásod. A játék addig tart, amíg valaki három kört meg nem nyer.
 
@@ -3611,7 +3616,7 @@ print(f"Szóközök száma: {spaces}")
 4. **Edzésterv.** Az első napon 5 fekvőtámaszt csinálsz, minden nap kettővel többet. Írd ki a 14 nap adatait napról napra, a végén az összes fekvőtámasz számát.
 5. **Téglalap csillagokból.** Kérd be a téglalap szélességét és magasságát, és rajzold ki csillagokból.
 6. **Monogram.** Kérd be a vezeték- és a keresztnevet, és írd ki a monogramot nagybetűkkel, pontokkal: `K. B.`
-7. **Szóközök.** Kérj be egy mondatot, és számold meg, hány szóköz van benne. Ha a szavak között mindig egy szóköz áll, hány szóból áll a mondat?
+7. **Szóközök.** Kérj be egy mondatot, és számold meg, hány szóköz van benne. Ha a szavak között mindig egy szóköz áll, hány szóból áll a mondat? Próbáld ki üres sorral is: ott nulla szó van, nem egy.
 8. **Titkosírás.** Kérj be egy szót, és írd ki úgy, hogy minden betűje után egy `p` betű és ugyanaz a betű áll még egyszer: az `alma` szóból `apalplmpmapa` lesz. (Ez a madárnyelv egyszerűsített változata.)
 9. **Rendszám.** Egy régi típusú rendszám három betűből, kötőjelből és három számjegyből áll: `ABC-123`. Kérj be egy szöveget, és döntsd el, megfelel-e ennek a formának.
 10. **Fájlnevek.** Kérj be egy fájlnevet, és írd ki, kép-e (`.png` vagy `.jpg` a vége), Python-program-e (`.py`), vagy egyéb. A kis- és nagybetű ne számítson.
@@ -4368,7 +4373,7 @@ for i in range(len(names)):
 7. **Monogram.** Kérj be egy teljes nevet (akárhány tagból állhat), és írd ki a monogramját: minden tag első betűje, ponttal. Például: `Kis Nagy Anna` → `K. N. A.`
 8. **Bevásárlás két boltban.** Adott két lista: mit lehet kapni az egyik, illetve a másik boltban. Kérd be, mit keresel, és írd ki, melyik boltban kapható: csak az elsőben, csak a másodikban, mindkettőben vagy egyikben sem.
 9. **Kártyahúzás.** Egy 32 lapos magyar kártyából (számozd a lapokat 1-től 32-ig) húzz öt különböző lapot, és írd ki őket növekvő sorrendben.
-10. **Tombola.** Kérd be a résztvevők nevét üres sorig, majd sorsolj ki közülük három különböző nyertest. Ha háromnál kevesebb a résztvevő, mindenki nyer.
+10. **Tombola.** Kérd be a résztvevők nevét üres sorig, majd sorsolj ki közülük három nyertest úgy, hogy egy ember csak egyszer nyerhessen: a kihúzott nevet vedd ki a listából (`remove()`). A 6.7 feladat `not in` módszere itt végtelen ciklus lehet, ha két résztvevőnek ugyanaz a neve. Ha háromnál kevesebb a résztvevő, mindenki nyer.
 11. **Jegyek.** Kérj be osztályzatokat 0 végjelig egy listába. Írd ki a jegyek számát, az átlagukat két tizedesjegyre, és azt, hány ötös van köztük.
 
 > **Vizsgaszemmel.** Az alapvizsga harmadik, legtöbb pontot érő részfeladata (18 pont) elejétől a végéig listával dolgozik: a fájl sorait szét kell darabolni (6.6 feladat), listába kell gyűjteni (6.3), és a kérdésekre a lista bejárásával kell válaszolni (6.4, 6.8). A második részfeladatban is gyakran van a programban előre megadott lista, amelyből véletlenül kell választani: a 2025-ös feladatsorban például szavak listájából (6.9). Ha ennek a fejezetnek a feladatai mennek, a vizsga nagyobbik fele már ismerős terep.
@@ -5072,8 +5077,8 @@ print_ticket("Lili", 4)
 6. **Számlálás.** Írj `count_long_words(sentence: str, min_length: int) -> int` függvényt, amely megszámolja, hány szó legalább adott hosszúságú egy mondatban.
 7. **Jelszó.** Az 5.11 feladat alapján írj `is_valid_password(password: str) -> bool` függvényt, és egy főprogramot, amely addig kér jelszót, amíg megfelelőt nem kap.
 8. **Menü.** Írj `choose(options: list[str]) -> str` függvényt: sorszámozva kiírja a lehetőségeket, bekéri a választott sorszámot (hibás válasznál újra), és a választott elemet adja vissza.
-9. **Saját eszköztár.** Gyűjtsd egy `my_tools.py` modulba a fejezetben megírt, máskor is használható függvényeidet (`read_int`, `read_yes_no`, `print_line`), és írj egy rövid programot, amely importálja őket.
-10. **Számológép függvényekkel.** A 3.8 feladatot írd át úgy, hogy a négy műveletet egy `calculate(a: float, b: float, operation: str) -> float` függvény végzi. A nullával osztást a főprogram ellenőrizze a hívás előtt.
+9. **Saját eszköztár.** Gyűjtsd egy `my_tools.py` modulba a fejezetben megírt, máskor is használható függvényeidet (`read_int`, `print_line`), írd meg hozzájuk a 7.5 feladat végén ajánlott `read_yes_no()` függvényt, és készíts egy rövid programot, amely importálja őket.
+10. **Számológép függvényekkel.** A 3.8 feladatot írd át úgy, hogy a négy műveletet egy `calculate(a: float, b: float, operation: str) -> float` függvény végzi. A nullával osztást és az ismeretlen műveleti jelet a főprogram ellenőrizze a hívás előtt: ha a függvény egyik ága sem fut le, `None` lesz az eredmény.
 
 > **Vizsgaszemmel.** A vizsgakövetelmények között szerepel a saját függvény és a modul használata, és az is előfordulhat, hogy kapott programot kell kiegészíteni (7.7 feladat). A korábbi évek mintamegoldásaiban a három részfeladat egy-egy függvény (`f1()`, `f2()`, `f3()`), a 2023-as feladatsorban pedig a függvények külön modulban állnak, és a főprogram csak meghívja őket ([github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls)). A 2025-ös második feladat akasztófajáték volt: a 7.8 után meg tudod oldani. A vizsgán is az a jó sorrend, amit itt tanultál: előbb a függvény első sora a típusokkal, utána a törzse, és minden függvényt próbálj ki, mielőtt a következőbe kezdesz.
 
@@ -6451,9 +6456,9 @@ Az 1–6. feladat adatai: egy futóverseny nyolc indulójának neve és ideje pe
 5. **Holtverseny.** Hány különböző időeredmény született? Ha ez kevesebb az indulók számánál, volt holtverseny: írd ki ezt is.
 6. **Átlagnál jobbak.** Mennyi az átlagos idő egy tizedesjegyre, és kik futottak ennél jobbat?
 7. **Dobókocka.** Dobj hússzor. Mi volt a legnagyobb dobás? Hányadik dobás volt az első hatos, vagy nem volt hatos? Hányféle érték fordult elő?
-8. **A leghosszabb szó.** Kérj be egy mondatot, és írd ki a leghosszabb szavát. Egyforma hosszúak közül az első számít.
+8. **A leghosszabb szó.** Kérj be egy mondatot, és írd ki a leghosszabb szavát. Egyforma hosszúak közül az első számít. Az írásjel ne számítson bele a szó hosszába: `strip(".,!?")`.
 9. **Számjegy a jelszóban.** Írj `has_digit(text: str) -> bool` függvényt, amely eldönti, van-e a szövegben számjegy, és próbáld ki három jelszóval.
-10. **Bővülő modul.** Egészítsd ki a 8.8 feladat `list_tools` modulját: `max_index_of(numbers: list[int]) -> int`, `min_index_of(numbers: list[int]) -> int`, `index_of(numbers: list[int], value: int) -> int` (−1, ha nincs ilyen elem). Próbáld ki őket a futóverseny idejein.
+10. **Bővülő modul.** Egészítsd ki a 8.8 feladat `list_tools` modulját: `max_index_of(numbers: list[int]) -> int`, `min_index_of(numbers: list[int]) -> int`, `index_of(numbers: list[int], value: int) -> int` (−1, ha nincs ilyen elem). Az első kettő feltételezi, hogy a lista nem üres. Próbáld ki őket a futóverseny idejein.
 11. **Ellenőrzés.** Az 1., a 2. és a 4. feladat eredményét ellenőrizd a beépített megfelelőkkel (`min()`, `max()`, `index()`, `in`).
 
 > **Vizsgaszemmel.** A 2026-os feladatsor harmadik részfeladatának 18 pontjából 7 ennek a fejezetnek az anyagára járt: a legtöbb oldalszámú könyv megkeresése 2 pont, a címének és az oldalszámának kiírása 1 pont; a bekért szerző könyveinek megszámlálásánál a „nincs ilyen szerző” ág 2 pont; az ismétlődések kiszűrése („minden név csak egyszer szerepeljen”) 2 pont ([github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls)). A 2025-ös feladatsorban ugyanez a három kérdéstípus szerepelt. Három dologra figyelj: a szélsőérték kezdőértéke az első elem legyen, ne 0; a keresésnél írd meg a „nincs ilyen” ágat, és próbáld is ki; a kiírásban az ember számára érthető sorszám kell (index + 1), ha a feladat sorszámot kér.
@@ -7932,10 +7937,10 @@ for trip in trips:
 3. **Vendégkönyv.** A program kérjen be neveket üres sorig, és mentse őket a `guests.txt` fájlba. Egy második program olvassa be a fájlt, és írja ki a neveket ábécérendben.
 4. **Könyvtár: szerzők.** A `library.txt` alapján írd ki a szerzőket, mindegyiket egyszer, a könyveik számával.
 5. **Könyvtár: selejtezés.** Mentsd a `rare.txt` fájlba azokat a könyveket, amelyeket ötnél kevesebbszer kölcsönöztek, és azokat is, amelyekből kettőnél több példány van, de húsznál kevesebbszer kölcsönözték őket. (Három könyvnek kell a fájlba kerülnie.)
-6. **Bérlista: telephelyek.** A `payroll.txt` alapján készítsd el a `sites.txt` fájlt: telephelyenként egy sor a létszámmal és az átlagbérrel.
-7. **Bérlista: béremelés.** Mindenki 8 százalék emelést kap. Mentsd az új bérlistát a `payroll_new.txt` fájlba az eredetivel azonos formában (a bér egész forint, a pénznemmel együtt).
+6. **Bérlista: telephelyek.** A `payroll.txt` alapján készítsd el a `sites.txt` fájlt: telephelyenként egy sor a létszámmal és az egész forintra kerekített átlagbérrel, pontosvesszővel elválasztva (például `Győr;4;500000`).
+7. **Bérlista: béremelés.** Mindenki 8 százalék emelést kap. Mentsd az új bérlistát a `payroll_new.txt` fájlba az eredetivel azonos formában (a bér egész forint, a pénznemmel együtt: `523 800 Ft`). A szóközhöz alakítsd a számot szöveggé egy f-stringgel, és vágd ketté szeleteléssel: `text[:-3]` és `text[-3:]`.
 8. **Receptek: gyors ételek.** Mentsd a `quick.txt` fájlba a legfeljebb 30 perces recepteket az eredeti formában. Ellenőrizd úgy, hogy a programodat az új fájlra is lefuttatod.
-9. **Menhely: örökbefogadás.** Kérj be egy nevet. Ha van ilyen nevű állat, írd ki az adatait, és mentsd az `animals_new.txt` fájlba a többi állatot; ha nincs, közöld.
+9. **Menhely: örökbefogadás.** Kérj be egy nevet. Ha van ilyen nevű állat, írd ki az adatait, és mentsd az `animals_new.txt` fájlba a többi állatot az eredeti formában; ha nincs, közöld. Vigyázz az oltásra: a logikai értékből újra `igen` vagy `nem` legyen. Ha `True` kerül a fájlba, a következő beolvasás minden állatot oltatlannak lát.
 10. **Saját téma fájlból.** A 10. fejezet utolsó gyakorló feladatának adatsorait mentsd szöveges fájlba, és írd át a programodat úgy, hogy onnan olvasson. Az egyik kérdés válasza kerüljön fájlba.
 
 > **Vizsgaszemmel.** A 2026-os feladatsor javítási útmutatójában a fájl megnyitása és soronkénti beolvasása 1 pontot ért, de e nélkül a harmadik részfeladat többi kérdésére sem lehet válaszolni ([github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls)). Ezért a vizsgán ezzel kezdd: nyisd meg a VS Code-ban azt a mappát, amelyben az adatfájl van, oda mentsd a programodat, olvasd be a fájlt, és írd ki az objektumlista hosszát. Ha ez egyezik a fájl sorainak számával, mehetsz tovább. Az adatfájlt ne módosítsd, és ne nyisd meg írásra. A fájlnevet és a mezők sorrendjét a feladatlapról másold, ne emlékezetből írd. A követelmények között a szöveges fájl írása is szerepel: ha a feladat kimeneti fájlt kér, a neve és a sorok formája pontosan egyezzen a feladatlapéval.
