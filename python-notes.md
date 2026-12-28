@@ -65,7 +65,7 @@ Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed
 | 13 | Ráadás: szótár (`dict`) | lektorálásra vár |
 | 14 | Ráadás: kivételkezelés (`try`–`except`) | lektorálásra vár |
 
-Kiegészítők (külön dokumentum): A – Kihívások, B – Klasszikus programozási példák, C – Teknőcgrafika (`turtle`), D – Pythonosabban, E – A vizsgafeladatsorok megoldása, F – Vizsgafeladat-gyűjtemény.
+Kiegészítők (külön dokumentum): A – Kihívások, B – Klasszikus programozási példák, C – Teknőcgrafika (`turtle`), D – Pythonosabban, E – Vizsgafeladat-gyűjtemény, F – A vizsgafeladatsorok megoldása.
 
 ## Hogyan használd?
 
