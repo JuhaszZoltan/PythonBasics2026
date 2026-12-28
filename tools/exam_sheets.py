@@ -1,4 +1,4 @@
-"""A vizsgafeladatsorok nyomtatható lapjai: az F függelék minden feladatsorából külön PDF készül.
+"""A vizsgafeladatsorok nyomtatható lapjai: az E függelék minden feladatsorából külön PDF készül.
 A lapokon nincs utalás a megoldásra; a fejlécben hely van a névnek, a dátumnak és a pontszámnak.
 használat: python3 tools/exam_sheets.py <célmappa> [--zip <zipfájl>]
 A --zip kapcsolóval a lapok és a hozzájuk tartozó adatfájlok egyetlen zipbe is bekerülnek.
@@ -23,9 +23,9 @@ INTRO = (
 
 
 def read_sheets(text: str) -> list[tuple[int, str, str]]:
-    """A feladatsorok sorszáma, címe és szövege az F függelékből."""
-    appendix = text[text.index("\n# F – "):]
-    parts = re.split(r"(?m)^## F\.(\d+) (.+)$", appendix)
+    """A feladatsorok sorszáma, címe és szövege az E függelékből."""
+    appendix = text[text.index("\n# E – "):text.index("\n# F – ")]
+    parts = re.split(r"(?m)^## E\.(\d+) (.+)$", appendix)
     return [(int(parts[i]), parts[i + 1].strip(), parts[i + 2]) for i in range(1, len(parts), 3)]
 
 

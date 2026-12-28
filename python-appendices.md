@@ -33,27 +33,27 @@ Ez a füzet a *Python programozási alapok* jegyzet párja. A jegyzet első tize
 | **B – Klasszikus programozási példák** | 11 feladat, amelyet „minden programozó megírt egyszer”: a FizzBuzztól Hanoi tornyaiig | a 04. fejezettől |
 | **C – Teknőcgrafika** | 13 rajzoló program a `turtle` modullal: sokszögek, csillagok, spirálok, mandalák, rekurzív fa | a 05. fejezettől |
 | **D – Pythonosabban** | ugyanaz rövidebben: amit a jegyzet kézzel írat meg, azt egy gyakorlott Python-fejlesztő hogyan írná | a 09. fejezettől, a java a 11. után |
-| **E – A vizsgafeladatsorok megoldása** | az F függelék tizenöt feladatsorának teljes megoldása részfeladatonként, megjegyzésekkel | miután a feladatsort önállóan megoldottad |
-| **F – Vizsgafeladat-gyűjtemény** | tizenöt teljes feladatsor pontozással; tizenkettő a 2021–2026-os vizsgák nyomán | a 12. fejezettől |
+| **E – Vizsgafeladat-gyűjtemény** | tizenöt teljes feladatsor pontozással; tizenkettő a 2021–2026-os vizsgák nyomán | a 12. fejezettől |
+| **F – A vizsgafeladatsorok megoldása** | az E függelék tizenöt feladatsorának teljes megoldása részfeladatonként, megjegyzésekkel | miután a feladatsort önállóan megoldottad |
 
 **Mi kell a vizsgához ebből?** Az E és az F függelék a vizsgára készülést segíti; a többiből közvetlenül semmi nem kell. Az A és a B függelék feladatai viszont ugyanazokat az algoritmusokat gyakoroltatják, amelyeket a vizsga kér, a D függelék megoldásai pedig a vizsgán is elfogadhatók, ha a feladat szövege nem írja elő, hogy az algoritmust neked kell megírnod.
 
-**Jelölések.** Ugyanazok, mint a jegyzetben: a minta kimenetben a `«…»` jelek közötti részt a felhasználó gépeli be, az **Ellenőrizd** táblázat pedig megmutatja, mikor jó a program. A feladatokra és a szakaszokra a betűjelükkel hivatkozunk (például A.14, D.4, F.1), a jegyzet feladataira a számukkal (például 9.4).
+**Jelölések.** Ugyanazok, mint a jegyzetben: a minta kimenetben a `«…»` jelek közötti részt a felhasználó gépeli be, az **Ellenőrizd** táblázat pedig megmutatja, mikor jó a program. A feladatokra és a szakaszokra a betűjelükkel hivatkozunk (például A.14, D.4, E.1), a jegyzet feladataira a számukkal (például 9.4).
 
 **Eszközök.** Itt sem kell semmit telepíteni: minden program a Python és a vele együtt települő standard library (benne a `turtle`, a `random`, a `csv`, a `collections`) eszközeivel készül.
 
-**Mintamegoldás.** Az A függelék feladataihoz nincs: a minta kimenet és az ellenőrző értékek alapján eldönthető, jó-e a program. A B és a C függelék az új elem lényegét megmutatja, a többit neked kell köré építened. A D függelék kódjai teljesek, mert ott éppen a megoldás formája a téma. Az F függelék feladatsorainak teljes megoldása az E függelékben van.
+**Mintamegoldás.** Az A függelék feladataihoz nincs: a minta kimenet és az ellenőrző értékek alapján eldönthető, jó-e a program. A B és a C függelék az új elem lényegét megmutatja, a többit neked kell köré építened. A D függelék kódjai teljesek, mert ott éppen a megoldás formája a téma. Az E függelék feladatsorainak teljes megoldása az F függelékben van.
 
 ## Függelékek
 
 | Függelék | Téma | Állapot |
 |---|---|---|
-| A | Kihívások: matekos és versenyjellegű feladatok | lektorálásra vár |
-| B | Klasszikus programozási példák | lektorálásra vár |
-| C | Teknőcgrafika (`turtle`) | lektorálásra vár |
-| D | Pythonosabban | lektorálásra vár |
-| E | A vizsgafeladatsorok megoldása | lektorálásra vár |
-| F | Vizsgafeladat-gyűjtemény | lektorálásra vár |
+| A | Kihívások: matekos és versenyjellegű feladatok | lektorálva |
+| B | Klasszikus programozási példák | lektorálva |
+| C | Teknőcgrafika (`turtle`) | lektorálva |
+| D | Pythonosabban | lektorálva |
+| E | Vizsgafeladat-gyűjtemény | lektorálva |
+| F | A vizsgafeladatsorok megoldása | lektorálva |
 
 ---
 
@@ -1156,7 +1156,7 @@ Buzz
 
 **Megoldható:** a 06. fejezet után
 
-**Miért klasszikus?** A játékot mindenki ismeri, és az F.1 feladatsorban meg is írhatod: három feltétel dönti el, ki nyert. A klasszikus változat azt mutatja meg, hogy ha az adatokat **ügyes sorrendbe** teszed, a három feltétel helyett egyetlen számolás is elég.
+**Miért klasszikus?** A játékot mindenki ismeri, és az E.1 feladatsorban meg is írhatod: három feltétel dönti el, ki nyert. A klasszikus változat azt mutatja meg, hogy ha az adatokat **ügyes sorrendbe** teszed, a három feltétel helyett egyetlen számolás is elég.
 
 **Cél:** egy kör kő–papír–olló a gép ellen; a nyertest egyetlen maradékos osztás dönti el.
 
@@ -2762,7 +2762,7 @@ A halmazoknak saját műveleteik vannak: `&` (közös elemek, metszet), `|` (bá
 
 **Mikor melyik?** Ha csak az kell, hányféle érték van, vagy közös elemeket keresel, a halmaz a legrövidebb. Két dologra figyelj: a halmaz **nem őrzi meg a sorrendet**, ezért kiírás előtt rendezni szokás (a `sorted()` listát ad vissza); és nem indexelhető. Ha az értékek az első előfordulásuk sorrendjében kellenek, ahogy a vizsgafeladatok mintakimenetében gyakran, a jegyzet listás megoldása a jó.
 
-**Próbáld ki:** hányféle korcsoport van az F.1 feladatsor `race.txt` fájljában? `len(set(runner.category for runner in runners))`
+**Próbáld ki:** hányféle korcsoport van az E.1 feladatsor `race.txt` fájljában? `len(set(runner.category for runner in runners))`
 
 ---
 
@@ -3117,7 +3117,7 @@ Ez már túlmutat az alapvizsgán: ott a Python és a standard library elég, ez
 
 ## D.15 Ugyanaz a feladat kétszer
 
-Zárásként az F.1 feladatsor harmadik részfeladata két változatban. A feladat: a `race.txt` fájl egy futóverseny eredményeit tartalmazza (rajtszám; név; korcsoport; idő percben); a program megszámolja a futókat, megkeresi a győztest, kilistázza az ifjúsági indulókat, megkeres egy futót a rajtszáma alapján, és kiírja a korcsoportok létszámát és átlagidejét. A két program **kimenete betűre azonos**.
+Zárásként az E.1 feladatsor harmadik részfeladata két változatban. A feladat: a `race.txt` fájl egy futóverseny eredményeit tartalmazza (rajtszám; név; korcsoport; idő percben); a program megszámolja a futókat, megkeresi a győztest, kilistázza az ifjúsági indulókat, megkeres egy futót a rajtszáma alapján, és kiírja a korcsoportok létszámát és átlagidejét. A két program **kimenete betűre azonos**.
 
 **Vizsgaszinten**, a jegyzet eszközeivel:
 
@@ -3303,14 +3303,1759 @@ Egyik sem „a jó megoldás”. Aki mindkettőt meg tudja írni, és meg tudja 
 
 ---
 
-# E – A vizsgafeladatsorok megoldása
+# E – Vizsgafeladat-gyűjtemény
 
 | | |
 |---|---|
-| **Témakör** | az F függelék tizenöt feladatsorának egy-egy teljes megoldása részfeladatonként, megjegyzésekkel |
+| **Témakör** | tizenöt teljes feladatsor az ágazati alapvizsga „Programozás Pythonban” feladatához, pontozással |
+| **Előfeltétel** | a jegyzet 12. fejezete |
+
+Minden feladatsor három részfeladatból áll, 8 + 14 + 18 ponttal, ahogy a vizsgán. Az **E.1–E.3** a jegyzet saját feladatsora. Az **E.4–E.15** az iskola 2021–2026-os vizsgáinak, próba- és pótvizsgáinak átdolgozott változata: a témák és a feladattípusok az eredeti lapokat követik, a szöveg, az adatok és a megoldások újak. Az ismétlődő feladatok helyén rokon témájú új feladat áll, így a tizenöt feladatsorban nincs két egyforma.
+
+**Hogyan használd?**
+
+1. Egy feladatsorra 60 percet szánj, óra mellett, segítség nélkül, a jegyzet 12.2 szakaszának munkamódszerével.
+2. Az adatfájlt (az E.3-hoz a `word_list.py`, az E.12-höz a `dishes.py` modult is) a `data` mappából másold a saját mappádba.
+3. Futtasd a programodat a minta kimenet bemeneteivel, utána a szövegben szereplő hibás esetekkel is. A véletlent használó feladatoknál a te számaid mások lesznek.
+4. Pontozd magad a táblázat szerint: egy sor pontja csak akkor jár, ha az a rész hibátlan. Ha a feladatlap nem kéri, hogy a kis- és nagybetű ne számítson, a pontos egyezést váró keresés is teljes értékű.
+5. Csak ezután nézd meg a megoldást az F függelékben. A számok párban járnak: az E.4 megoldása az F.4.
+
+**Milyen sorrendben?** Kezdd az egycsillagos feladatsorokkal (E.1, E.8, E.15), folytasd a kétcsillagosokkal, és hagyd a végére a háromcsillagosokat (E.9, E.13, E.14). A csillagok a tizenöt feladatsort egymáshoz mérik; a pontszám mindegyiknél 40.
+
+<!-- pdf-breakable -->
+| | 1. feladat | 2. feladat | 3. feladat | Nehézség | Eredete |
+|---|---|---|---|---|---|
+| **E.1** | egy autóút költsége | kő–papír–olló | egy futóverseny | ★ | a jegyzet feladatsora |
+| **E.2** | tanuló átlaga | jelszógeneráló | egy webáruház rendelései | ★★ | a jegyzet feladatsora |
+| **E.3** | egy mondat betűi | szókitaláló kapott modullal | egy repülőtér járatai | ★★ | a jegyzet feladatsora |
+| **E.4** | szöveg ismétlése | lottószelvény ellenőrzése | egy cég alkalmazottai | ★★ | 2021, próbavizsga |
+| **E.5** | papírhajtogatás | parkolóautomata | egy ital- és snackautomata készlete | ★★ | 2022. április, felmérés |
+| **E.6** | szöveg visszafelé | pizzarendelés | egy stúdió videojátékai | ★★ | 2022, alapvizsga (az A és a B lap összevonva) |
+| **E.7** | címke mondatból | tört egyszerűsítése | a Naprendszer holdjai | ★★ | 2022, pótvizsga |
+| **E.8** | hét többszörösei | csomag mérete és díja | egy kézilabdacsapat | ★ | 2023, próbavizsga |
+| **E.9** | betű keresése | véletlen háromszög | egy csillagvizsgáló naplója | ★★★ | 2023, alapvizsga |
+| **E.10** | testvérek kora | egy taxis napi elszámolása | társasjátékok | ★★ | 2023, pótvizsga |
+| **E.11** | a vagy az? | osztók és relatív prímek | egy gokartverseny | ★★ | 2023, második pótvizsga |
+| **E.12** | osztás maradékkal | vacsorasorsoló kapott modullal | a nyári paralimpiák | ★★ | 2024, alapvizsga |
+| **E.13** | ellenállások eredője | huszonegy kockával | filmek és műfajok | ★★★ | 2024, pótvizsga |
+| **E.14** | mérföld és sebességhatár | kódfejtő játék | egy autóverseny-sorozat bajnokai | ★★★ | 2025, alapvizsga |
+| **E.15** | busz érkezése | páros vagy páratlan? | könyvek | ★ | 2026, alapvizsga |
+
+A feladatsorok magázó szövegűek, ahogy a vizsgán. Ha a feladat egész számot kér, a jegyzet 7.5 feladatának `read_int()` függvényével a betűt is kivédheted, de csak akkor kötelező, ha a szöveg kéri.
+
+---
+
+<!-- pdf-page-break -->
+
+## E.1 Kő–papír–olló, futóverseny
+
+*Eredete: a jegyzet saját feladatsora. Nehézség: ★*
+
+A megoldást az `exam_01.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Kérje be egy autóút hosszát kilométerben és az autó fogyasztását (liter/100 km); mindkét adat lehet tört szám. Írja ki, hány liter üzemanyag kell az úthoz (egy tizedesjegyre), és mennyibe kerül ez, ha egy liter üzemanyag ára 615 Ft (egész forintra).
+
+### 2. feladat (14 pont)
+
+Készítsen kő–papír–olló játékot, amelyben a felhasználó a gép ellen játszik.
+
+- A játékos minden körben beírja a választását: `kő`, `papír` vagy `olló`. Más választ a program nem fogad el, és újra kéri.
+- A gép véletlenszerűen választ a három lehetőség közül; a program kiírja a gép választását.
+- A kő üti az ollót, az olló a papírt, a papír a követ. Egyforma választásnál a kör döntetlen.
+- A program minden kör után kiírja a kör eredményét és az állást.
+- A játék addig tart, amíg valamelyik fél **három** kört meg nem nyer. A végén a program kiírja: `NYERTÉL!` vagy `VESZTETTÉL!`
+
+### 3. feladat (18 pont)
+
+Adott a `race.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy futóverseny eredményeit tartalmazza. Egy sor például:
+
+```text
+101;Kiss Dóra;ifjúsági;27.4
+```
+
+Az adatok jelentése: rajtszám; név; korcsoport; időeredmény percben.
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány futó indult a versenyen?
+2. Ki nyerte a versenyt? Írja ki a nevét és az idejét.
+3. Írja ki az ifjúsági korcsoport indulóinak nevét.
+4. Kérjen be egy rajtszámot, és írja ki a versenyző nevét, korcsoportját és idejét. Ha nincs ilyen rajtszám, írja ki: `Nincs ilyen rajtszámú versenyző.`
+5. Írja ki korcsoportonként az indulók számát és az átlagidőt egy tizedesjegyre. Minden korcsoport egyszer szerepeljen.
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Távolság (km): «185»
+Fogyasztás (liter/100 km): «6.4»
+Szükséges üzemanyag: 11.8 liter
+Az út költsége: 7282 Ft
+--- 2. feladat ---
+Kő, papír vagy olló? «kő»
+A gép választása: papír
+Ezt a kört a gép nyerte.
+Állás: te 0, a gép 1
+Kő, papír vagy olló? «papír»
+A gép választása: kő
+Ezt a kört te nyerted.
+Állás: te 1, a gép 1
+Kő, papír vagy olló? «olló»
+A gép választása: papír
+Ezt a kört te nyerted.
+Állás: te 2, a gép 1
+Kő, papír vagy olló? «kő»
+A gép választása: olló
+Ezt a kört te nyerted.
+Állás: te 3, a gép 1
+NYERTÉL!
+--- 3. feladat ---
+#3.1: A versenyen 15 futó indult.
+#3.2: A győztes: Molnár Zsófia (21.9 perc)
+#3.3: Az ifjúsági korcsoport indulói:
+    - Kiss Dóra
+    - Tóth Lili
+    - Balogh Ádám
+    - Papp Zalán
+    - Hegedűs Noel
+#3.4: Rajtszám: «112»
+    Vincze Olivér, felnőtt, 23.0 perc
+#3.5: Korcsoportok és átlagidők:
+    - ifjúsági: 5 fő, 26.4 perc
+    - felnőtt: 6 fő, 24.5 perc
+    - szenior: 4 fő, 30.6 perc
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a két adat bekérése | 1 |
+| | átalakítás valós számmá | 1 |
+| | az üzemanyag mennyiségének helyes kiszámítása | 2 |
+| | a költség helyes kiszámítása | 2 |
+| | kiírás a kért kerekítéssel | 2 |
+| 2. | a gép véletlenszerű választása | 2 |
+| | a játékos választásának bekérése a cikluson belül | 1 |
+| | az érvénytelen választás elutasítása és újrakérése | 2 |
+| | a kör nyertesének helyes megállapítása, a döntetlennel együtt | 3 |
+| | a pontszámok nyilvántartása és kiírása körönként | 2 |
+| | a játék a harmadik megnyert körig tart | 2 |
+| | a `NYERTÉL!` vagy a `VESZTETTÉL!` felirat a megfelelő esetben | 2 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
+| | 3.1: az indulók száma | 1 |
+| | 3.2: a minimumkiválasztás logikája | 2 |
+| | 3.2: a név és az idő kiírása | 1 |
+| | 3.3: kiválogatás és felsorolás | 2 |
+| | 3.4: bekérés és keresés | 2 |
+| | 3.4: a „nincs ilyen” ág | 2 |
+| | 3.5: minden korcsoport egyszer szerepel | 2 |
+| | 3.5: létszám és átlagidő korcsoportonként | 2 |
+
+*Megoldás: F.1. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+*Pythonosabban: D.15 (ez a harmadik részfeladat kétféle megoldásban).*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.2 Jelszógeneráló, webáruház
+
+*Eredete: a jegyzet saját feladatsora. Nehézség: ★★*
+
+A megoldást az `exam_02.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Kérje be egy tanuló nevét és három dolgozatjegyét. Írja ki a nevét és a jegyek átlagát két tizedesjegyre. A tanuló akkor teljesítette a tantárgyat, ha az átlaga legalább 2,50, **és** egyik dolgozata sem elégtelen. Írja ki: `A tantárgyat teljesítette.` vagy `A tantárgyat nem teljesítette.`
+
+### 2. feladat (14 pont)
+
+Készítsen jelszógeneráló programot.
+
+- A program kérje be a jelszó hosszát, amely 6 és 12 közötti egész szám lehet. Ha a felhasználó nem számot ír be, a program írja ki: `Számot adjon meg!`; ha a szám nem megfelelő: `A megadott hossz nem megfelelő!` A program mindkét esetben kérje újra a hosszt.
+- A jelszó az angol ábécé kisbetűiből és számjegyekből áll, véletlenszerűen választva. A jelszót saját függvény állítsa elő, amely a hosszt paraméterként kapja, és a jelszót adja vissza.
+- A jelszóban legalább egy számjegynek lennie kell. Ezt saját, logikai értéket visszaadó függvény ellenőrizze. Ha az elkészült jelszóban nincs számjegy, a program készítsen újat, amíg megfelelőt nem kap.
+- A program három jelszót írjon ki sorszámozva, mindegyik mellé azt is, hányadik próbálkozásra sikerült előállítani.
+
+### 3. feladat (18 pont)
+
+Adott az `orders.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy webáruház rendeléseit tartalmazza. Egy sor például:
+
+```text
+R-1001;2026-11-02;Győr;12 990 Ft;kártya
+```
+
+Az adatok jelentése: rendelésazonosító; a rendelés dátuma; a szállítás városa; a rendelés értéke; fizetési mód.
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány rendelés szerepel az állományban?
+2. Mennyi a rendelések összértéke, és mennyi egy rendelés átlagos értéke egész forintra?
+3. Melyik a legnagyobb értékű rendelés? Írja ki az azonosítóját, a dátumát, a városát és az értékét.
+4. Kérjen be egy várost, és írja ki, hány rendelés érkezett onnan, és mennyi ezek összértéke. Ha a városból nem érkezett rendelés, írja ki: `Ebből a városból nem érkezett rendelés.`
+5. Írja a `big_orders.txt` fájlba a legalább 20 000 Ft értékű rendeléseket soronként `azonosító;város;érték` formában (az érték egész szám, pénznem nélkül), és írja ki a képernyőre, hány rendelés került a fájlba.
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+A tanuló neve: «Kiss Dóra»
+1. jegy: «4»
+2. jegy: «3»
+3. jegy: «2»
+Kiss Dóra átlaga: 3.00
+A tantárgyat teljesítette.
+--- 2. feladat ---
+A jelszó hossza (6-12): «hat»
+Számot adjon meg!
+A jelszó hossza (6-12): «5»
+A megadott hossz nem megfelelő!
+A jelszó hossza (6-12): «6»
+1. jelszó: qnck1z (próbálkozások: 2)
+2. jelszó: 6x826r (próbálkozások: 1)
+3. jelszó: cbx3uy (próbálkozások: 1)
+--- 3. feladat ---
+#3.1: A rendelések száma: 14
+#3.2: A bevétel összesen: 211060 Ft
+      Az átlagos rendelés: 15076 Ft
+#3.3: A legnagyobb rendelés: R-1012
+      2026-11-09, Budapest, 41200 Ft
+#3.4: Város: «Budapest»
+      6 rendelés, összesen 111050 Ft
+#3.5: 4 rendelés került a big_orders.txt fájlba.
+```
+
+A létrejött `big_orders.txt` tartalma:
+
+```text
+R-1003;Szeged;25990
+R-1005;Pécs;31500
+R-1010;Budapest;22750
+R-1012;Budapest;41200
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a név és a három jegy bekérése | 1 |
+| | a jegyek átalakítása egész számmá | 1 |
+| | az átlag helyes kiszámítása | 2 |
+| | az átlag kiírása két tizedesjegyre | 1 |
+| | az összetett feltétel helyes (átlag, és egyik jegy sem elégtelen) | 2 |
+| | a megfelelő szöveg kiírása | 1 |
+| 2. | a hossz bekérése | 1 |
+| | a nem szám bevitel elutasítása a kért üzenettel | 2 |
+| | a határon kívüli szám elutasítása, újrakérés | 2 |
+| | a jelszó előállítása saját függvénnyel, véletlen karakterekből | 3 |
+| | a számjegy meglétének ellenőrzése saját függvénnyel | 2 |
+| | újabb jelszó készítése, amíg nincs benne számjegy; a próbálkozások számolása | 2 |
+| | három jelszó kiírása sorszámozva | 2 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben; az érték számként | 2 |
+| | 3.1: a rendelések száma | 1 |
+| | 3.2: az összérték | 1 |
+| | 3.2: az átlag | 1 |
+| | 3.3: a maximumkiválasztás logikája | 2 |
+| | 3.3: a kért adatok kiírása | 1 |
+| | 3.4: bekérés, megszámlálás és összegzés | 2 |
+| | 3.4: a „nincs ilyen” ág | 2 |
+| | 3.5: a kiválogatás helyes | 2 |
+| | 3.5: a fájl létrejön a kért formában | 2 |
+
+*Megoldás: F.2. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.3 Szókitaláló, repülőjáratok
+
+*Eredete: a jegyzet saját feladatsora. Nehézség: ★★*
+
+A megoldást az `exam_03.py` fájlba készítse el. A 2. feladathoz a `word_list.py` modult készen kapja; a modult nem módosíthatja.
+
+### 1. feladat (8 pont)
+
+Kérjen be egy mondatot. Írja ki csupa nagybetűvel, majd írja ki, hány karakterből áll szóközök nélkül, és hány magánhangzó van benne (a kis- és a nagybetűs, az ékezetes és az ékezet nélküli magánhangzók egyaránt számítanak).
+
+### 2. feladat (14 pont)
+
+Készítsen szókitaláló játékot. A `word_list.py` modul `WORDS` listája tartalmazza a feladványokat; a listát importálással vegye át.
+
+- A játék három fordulóból áll. A program minden fordulóban véletlenszerűen választ egy szót.
+- A program a szóból először csak az első betűt mutatja, a többi helyén aláhúzásjel áll (például `v______`), és kiírja a szó hosszát. A szó megjelenítését saját függvény végezze.
+- A játékos fordulónként legfeljebb háromszor tippelhet. Minden hibás tipp után eggyel több betű látszik a szó elejéből.
+- Ha a játékos eltalálja a szót, a forduló véget ér, és pontot kap. Ha háromszor téved, a program kiírja a megfejtést.
+- A végén a program kiírja az eredményt (például `2 / 3`), és azt, hogy `NYERTÉL!` (legalább két pont) vagy `VESZTETTÉL!`
+
+### 3. feladat (18 pont)
+
+Adott a `flights.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy repülőtér egy napi induló járatait tartalmazza. Egy sor például:
+
+```text
+BP 2201;London;06:15;178;0
+```
+
+Az adatok jelentése: járatszám; célállomás; menetrend szerinti indulás (óra:perc); utasok száma; késés percben.
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány járat indult a nap folyamán?
+2. Hány utas utazott összesen?
+3. Melyik járat késett a legtöbbet? Írja ki a járatszámát, a célállomását és a késését.
+4. A járatok hány százaléka indult pontosan (késés nélkül)? Az eredményt egy tizedesjegyre írja ki.
+5. Hány járat indult dél előtt (12:00 előtt)?
+6. Kérjen be egy célállomást, és írja ki az oda induló járatok indulási idejét és járatszámát. Ha oda nem indult járat, írja ki: `Erre a célállomásra nem indult járat.`
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Írjon be egy mondatot: «A programozás türelmet kíván.»
+A PROGRAMOZÁS TÜRELMET KÍVÁN.
+Karakterek száma szóközök nélkül: 26
+Magánhangzók száma: 10
+--- 2. feladat ---
+1. forduló
+A szó: v______ (7 betű)
+1. tipp: «vonat»
+A szó: vá_____ (7 betű)
+2. tipp: «változó»
+Talált!
+2. forduló
+A szó: f___ (4 betű)
+1. tipp: «film»
+A szó: fá__ (4 betű)
+2. tipp: «fájl»
+Talált!
+3. forduló
+A szó: t_______ (8 betű)
+1. tipp: «telefon»
+A szó: te______ (8 betű)
+2. tipp: «televízió»
+A szó: ter_____ (8 betű)
+3. tipp: «termosz»
+Nem sikerült. A szó: terminál
+Eredmény: 2 / 3
+NYERTÉL!
+--- 3. feladat ---
+#3.1: A járatok száma: 16
+#3.2: Az utasok száma összesen: 2701
+#3.3: A legtöbbet késő járat: BP 3214
+      Dublin, 65 perc
+#3.4: A járatok 50.0%-a indult pontosan.
+#3.5: Dél előtt 7 járat indult.
+#3.6: Célállomás: «London»
+      06:15 BP 2201
+      10:25 BP 4517
+      15:30 BP 2209
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a mondat bekérése | 1 |
+| | kiírás csupa nagybetűvel | 1 |
+| | a karakterek száma szóközök nélkül | 2 |
+| | a magánhangzók megszámlálása (kis- és nagybetű, ékezetes is) | 3 |
+| | a két szám kiírása | 1 |
+| 2. | a kapott modul importálása | 1 |
+| | véletlenszerű szóválasztás fordulónként | 1 |
+| | a szó rejtett megjelenítése saját függvénnyel | 3 |
+| | tipp bekérése, fordulónként legfeljebb három | 2 |
+| | hibás tipp után eggyel több betű látszik | 2 |
+| | találat esetén a forduló véget ér | 1 |
+| | a pontszám számolása három fordulón át | 2 |
+| | az eredmény és a `NYERTÉL!` vagy a `VESZTETTÉL!` felirat | 2 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben; az indulás órája számként is elérhető | 2 |
+| | 3.1: a járatok száma | 1 |
+| | 3.2: az utasok száma | 1 |
+| | 3.3: a maximumkiválasztás logikája | 2 |
+| | 3.3: a kért adatok kiírása | 1 |
+| | 3.4: a pontos járatok megszámlálása | 1 |
+| | 3.4: a százalék kiszámítása és kiírása | 1 |
+| | 3.5: megszámlálás az indulás órája alapján | 2 |
+| | 3.6: bekérés és felsorolás | 3 |
+| | 3.6: a „nincs ilyen” ág | 2 |
+
+*Megoldás: F.3. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.4 Lottószelvény, alkalmazottak
+
+*Eredete: 2021, próbavizsga. Nehézség: ★★*
+
+A megoldást az `exam_04.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Kérjen be egy szöveget és egy egész számot. Írja ki a szöveget csupa nagybetűvel, egy sorban, szóközzel elválasztva annyiszor, amennyi a megadott szám, majd írja ki azt is, hány karakterből áll az eredeti szöveg. Ha a szám nem pozitív, a program csak ennyit írjon ki: `A szám legyen pozitív!`
+
+### 2. feladat (14 pont)
+
+Készítsen programot, amely egy lottószelvényt ellenőriz. A játékos öt különböző számot jelöl meg 1 és 90 között.
+
+- A program kérje be az öt tippet. Ha a szám nem 1 és 90 közé esik, vagy már szerepelt a tippek között, írjon ki hibaüzenetet, és kérje be újra ugyanazt a tippet. (Feltételezheti, hogy a felhasználó mindig egész számot ír be.)
+- A bekérést saját függvény végezze, amely a tippek listáját adja vissza.
+- Egy másik függvény sorsoljon ki öt különböző számot 1 és 90 között, és növekvő sorrendben adja vissza őket.
+- Írjon függvényt, amely két listát kap, és a közös elemeik listáját adja vissza.
+- A program írja ki a nyerőszámokat, a találatok számát és az eltalált számokat. Ha nincs találat, az utóbbi helyett ezt írja ki: `Most nem nyert.`
+
+### 3. feladat (18 pont)
+
+Adott az `employees.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy nemzetközi cég alkalmazottainak adatait tartalmazza. Egy sor például:
+
+```text
+Lakatos Péter;$61200;1991;Hungary
+```
+
+Az adatok jelentése: név; éves jövedelem dollárban, előtte a pénznem jele; születési év; az ország, ahol dolgozik (angolul).
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre. Az életkort 2026-ra számolja, egy dollárt 340 forintnak vegyen.
+
+1. Hány alkalmazott adatai szerepelnek az állományban?
+2. Mennyi az alkalmazottak átlagos **havi** jövedelme egész dollárra?
+3. Hányan dolgoznak Magyarországon (`Hungary`)?
+4. Ki a legfiatalabb alkalmazott? Írja ki a nevét és a születési évét.
+5. Kérjen be egy nevet, és írja ki az alkalmazott életkorát, országát és havi jövedelmét egész forintra. Ha nincs ilyen nevű alkalmazott, írja ki: `Nincs ilyen nevű alkalmazott.`
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Szöveg: «Hajrá»
+Hányszor írja ki a program? «3»
+HAJRÁ HAJRÁ HAJRÁ
+A szöveg hossza: 5 karakter
+--- 2. feladat ---
+1. tipp: «33»
+2. tipp: «95»
+A szám 1 és 90 közé essen!
+2. tipp: «33»
+Ezt a számot már megadta!
+2. tipp: «84»
+3. tipp: «12»
+4. tipp: «48»
+5. tipp: «90»
+A nyerőszámok:
+    33
+    46
+    80
+    84
+    89
+Találatok száma: 2
+Az eltalált számok:
+    33
+    84
+--- 3. feladat ---
+#3.1: Az alkalmazottak száma: 18
+#3.2: Az átlagos havi jövedelem: $6111
+#3.3: Magyarországon dolgozik: 7 fő
+#3.4: A legfiatalabb: Luca Moretti (2002)
+#3.5: Név: «Hajdu Eszter»
+      37 éves, Hungary, havonta 2094400 Ft
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a szöveg és a szám bekérése, a szám átalakítása | 2 |
+| | a nem pozitív szám kezelése | 2 |
+| | kiírás a megadott számszor, egy sorban, nagybetűvel | 3 |
+| | a szöveg hossza | 1 |
+| 2. | öt tipp bekérése saját függvénnyel, listába | 2 |
+| | a határon kívüli szám elutasítása, újrakérés | 2 |
+| | az ismétlődő szám elutasítása, újrakérés | 2 |
+| | öt különböző szám sorsolása saját függvénnyel | 3 |
+| | a nyerőszámok növekvő sorrendben | 1 |
+| | a közös elemek listája saját függvénnyel | 2 |
+| | a találatok kiírása, a „nem nyert” ággal együtt | 2 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben; a jövedelem számként | 2 |
+| | 3.1: az alkalmazottak száma | 1 |
+| | 3.2: az összegzés és az átlag | 2 |
+| | 3.2: átszámítás hónapra, kerekítés | 1 |
+| | 3.3: megszámlálás | 2 |
+| | 3.4: a legfiatalabb megkeresése | 2 |
+| | 3.4: a név és az év kiírása | 1 |
+| | 3.5: bekérés és keresés | 2 |
+| | 3.5: életkor, ország, jövedelem forintban | 1 |
+| | 3.5: a „nincs ilyen” ág | 2 |
+
+*Megoldás: F.4. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.5 Parkolóautomata, snackautomata
+
+*Eredete: 2022. április, felmérés. Nehézség: ★★*
+
+A megoldást az `exam_05.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Egy 0,1 mm vastag papírlapot többször félbehajtunk; minden hajtás megduplázza a vastagságát. Kérje be a hajtások számát, és írja ki minden hajtás után a vastagságot milliméterben egy tizedesjegyre, a végén pedig a végső vastagságot centiméterben két tizedesjegyre. (Feltételezheti, hogy a felhasználó pozitív egész számot ír be.)
+
+### 2. feladat (14 pont)
+
+Készítsen programot, amely egy parkolóautomatát utánoz.
+
+- A program kérje be a parkolás idejét percben. Ha a szám nem pozitív, írja ki: `Pozitív számot adjon meg!`, és kérje be újra.
+- A parkolás díja **minden megkezdett óráért** 450 Ft: 60 percig 450 Ft, 61 perctől 900 Ft. A díjat saját függvény számolja ki, amely a perceket kapja paraméterként.
+- Ezután a felhasználó egyenként dobja be az érméket. Az automata 10, 20, 50, 100 és 200 forintos érmét fogad el; más értéknél írja ki: `Ilyen érmét az automata nem fogad el.`
+- Minden elfogadott érme után írja ki, mennyi van még hátra, amíg az összeg el nem éri a díjat.
+- A végén írja ki az elfogadott érmék számát és a visszajárót. Ha nincs visszajáró, ezt írja ki: `Nincs visszajáró.`
+
+### 3. feladat (18 pont)
+
+Adott a `vending.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy ital- és snackautomata kínálatát tartalmazza. Egy sor például:
+
+```text
+A1;ásványvíz;500 ml;290;7
+```
+
+Az adatok jelentése: a termék kódja; neve; kiszerelése (szám, szóköz, mértékegység: `ml` vagy `g`); ára forintban; hány darab van még belőle az automatában.
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány féle termék szerepel a kínálatban?
+2. Melyik a legolcsóbb termék? Írja ki a nevét és az árát.
+3. Összesen hány liter ital van még az automatában? Italnak az számít, amelynek a kiszerelését ml-ben adják meg. Az eredményt két tizedesjegyre írja ki.
+4. Feltöltéskor minden termékből 12 darab volt az automatában, és a pénztárolót kiürítették. Mennyi pénz gyűlt össze azóta?
+5. Kérjen be egy kódot, és írja ki a termék nevét és árát. Ha a termékből már nincs, az ár helyett az `elfogyott` szó álljon; ha nincs ilyen kód, írja ki: `Nincs ilyen kódú termék.`
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Hajtások száma: «5»
+1. hajtás: 0.2 mm
+2. hajtás: 0.4 mm
+3. hajtás: 0.8 mm
+4. hajtás: 1.6 mm
+5. hajtás: 3.2 mm
+A végső vastagság: 0.32 cm
+--- 2. feladat ---
+Parkolás (perc): «0»
+Pozitív számot adjon meg!
+Parkolás (perc): «95»
+Fizetendő: 900 Ft
+Érme: «200»
+Hátravan: 700 Ft
+Érme: «5»
+Ilyen érmét az automata nem fogad el.
+Érme: «200»
+Hátravan: 500 Ft
+Érme: «200»
+Hátravan: 300 Ft
+Érme: «200»
+Hátravan: 100 Ft
+Érme: «200»
+Bedobott érmék száma: 5
+Visszajáró: 100 Ft
+--- 3. feladat ---
+#3.1: Az automatában 14 féle termék kapható.
+#3.2: A legolcsóbb: müzliszelet (240 Ft)
+#3.3: Az italok mennyisége: 10.22 liter
+#3.4: A bevétel a feltöltés óta: 42640 Ft
+#3.5: Kód: «C2»
+      mogyorós keksz: elfogyott
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a hajtások számának bekérése, átalakítása | 1 |
+| | ismétlés a megadott számszor | 2 |
+| | a vastagság helyes kiszámítása hajtásonként | 2 |
+| | a hajtások sorszámozott kiírása egy tizedesjegyre | 2 |
+| | a végső vastagság centiméterben | 1 |
+| 2. | az idő bekérése, a nem pozitív szám elutasítása | 2 |
+| | a díj kiszámítása saját függvénnyel | 1 |
+| | a megkezdett óra helyes kezelése (60 és 61 perc) | 2 |
+| | az érmék bekérése, amíg az összeg el nem éri a díjat | 2 |
+| | az ismeretlen érme elutasítása | 2 |
+| | a hátralévő összeg kiírása | 1 |
+| | az elfogadott érmék számlálása | 1 |
+| | a visszajáró, illetve a „nincs visszajáró” ág | 3 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben | 1 |
+| | a kiszerelés szétbontása számra és mértékegységre | 2 |
+| | 3.1: a termékek száma | 1 |
+| | 3.2: a minimumkiválasztás | 2 |
+| | 3.2: a név és az ár kiírása | 1 |
+| | 3.3: feltételes összegzés (csak az italok) | 2 |
+| | 3.3: átváltás literre | 1 |
+| | 3.4: az eladott darabok és a bevétel | 2 |
+| | 3.5: bekérés és keresés | 2 |
+| | 3.5: az „elfogyott” ág | 1 |
+| | 3.5: a „nincs ilyen” ág | 1 |
+
+*Megoldás: F.5. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.6 Pizzarendelés, videojátékok
+
+*Eredete: 2022, alapvizsga (az A és a B lap összevonva). Nehézség: ★★*
+
+A megoldást az `exam_06.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Kérjen be egy legalább 9 karakterből álló szöveget. Ha a szöveg elég hosszú, írja ki visszafelé, csupa kisbetűvel. Ha rövidebb, a program írja ki, hány karakter hiányzik.
+
+### 2. feladat (14 pont)
+
+Készítsen programot, amely egy pizzéria rendelésfelvevőjét utánozza. A kínálat: margherita 2390 Ft, sonkás 2790 Ft, négysajtos 3190 Ft, vegetáriánus 2890 Ft.
+
+- A program először írja ki az étlapot. A neveket és az árakat listákban tárolja, és az étlapot ciklussal írja ki.
+- Kérje be, melyik pizzát kéri a vevő. A kis- és a nagybetű ne számítson. Ha nincs ilyen pizza, írja ki: `Ilyen pizzánk nincs.` Az árat saját függvény keresse meg a név alapján.
+- Ha van ilyen pizza, kérje be a darabszámot is. Nem pozitív darabszámot ne fogadjon el. Írja ki az eddigi végösszeget.
+- Minden tétel után kérdezze meg: `Kér még valamit?` Csak az `igen` és a `nem` választ fogadja el, másra kérdezzen újra.
+- A végén írja ki a kiszállítás díját és a fizetendő összeget. A kiszállítás 690 Ft, 8000 Ft-os rendeléstől ingyenes. Ha a vevő semmit sem rendelt, csak ezt írja ki: `Nem rendelt semmit.`
+
+### 3. feladat (18 pont)
+
+Adott a `video_games.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy kitalált stúdió játékainak adatait tartalmazza. Egy sor például:
+
+```text
+Csillagőrség;1;2012-05-18;12;31
+```
+
+Az adatok jelentése: cím; a stúdió hányadik korszakában készült (1–3); a megjelenés dátuma; a fejlesztés költsége millió dollárban; a bevétel millió dollárban.
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány játékot adott ki a stúdió?
+2. Mennyi egy játék átlagos költsége? Az eredményt millió dollárban, két tizedesjegyre írja ki.
+3. Melyik játék térült meg a legjobban, vagyis melyiknél a legnagyobb a bevétel és a költség hányadosa? Írja ki a címét és a hányadost egy tizedesjegyre.
+4. Hány játék volt veszteséges (a bevétele kisebb volt a költségénél)?
+5. Kérjen be egy évszámot, és írja ki az abban az évben megjelent játékok címét és dátumát. Ha nem volt ilyen, írja ki: `Ebben az évben nem jelent meg játék.`
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Legalább 9 karakteres szöveg: «Programozás»
+Visszafelé: sázomargorp
+--- 2. feladat ---
+Étlap:
+    margherita: 2390 Ft
+    sonkás: 2790 Ft
+    négysajtos: 3190 Ft
+    vegetáriánus: 2890 Ft
+Melyik pizzát kéri? «margherita»
+Hány darabot? «0»
+Pozitív számot adjon meg!
+Hány darabot? «1»
+Eddig összesen: 2390 Ft
+Kér még valamit? «talán»
+Igennel vagy nemmel válaszoljon!
+Kér még valamit? «igen»
+Melyik pizzát kéri? «hawaii»
+Ilyen pizzánk nincs.
+Kér még valamit? «igen»
+Melyik pizzát kéri? «sonkás»
+Hány darabot? «2»
+Eddig összesen: 7970 Ft
+Kér még valamit? «nem»
+Kiszállítás: 690 Ft
+Fizetendő: 8660 Ft
+--- 3. feladat ---
+#3.1: A stúdió játékainak száma: 15
+#3.2: Az átlagos költség: 13.40 millió dollár
+#3.3: A legjobban megtérülő játék: A lámpagyújtó
+      A bevétel és a költség aránya: 9.0
+#3.4: Veszteséges játékok száma: 4
+#3.5: Év: «2021»
+      - Kertvárosi legendák (2021-05-07)
+      - A lámpagyújtó 2 (2021-11-19)
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a szöveg bekérése | 1 |
+| | a hossz vizsgálata, a 9 karakteres határ helyes | 2 |
+| | megfordítás | 2 |
+| | kisbetűssé alakítás | 1 |
+| | rövid szövegnél a hiányzó karakterek száma | 2 |
+| 2. | az étlap kiírása listákból, ciklussal | 2 |
+| | a pizza bekérése, a kis- és nagybetű nem számít | 1 |
+| | az ár megkeresése saját függvénnyel | 2 |
+| | az ismeretlen pizza kezelése | 1 |
+| | a darabszám bekérése, a nem pozitív elutasítása | 2 |
+| | a végösszeg gyűjtése és kiírása | 1 |
+| | ismétlés a „nem” válaszig, más válasz elutasítása | 2 |
+| | a kiszállítás díja és a fizetendő összeg | 2 |
+| | az üres rendelés kezelése | 1 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
+| | 3.1: a játékok száma | 1 |
+| | 3.2: az összegzés és az átlag | 2 |
+| | 3.2: kiírás két tizedesjegyre | 1 |
+| | 3.3: a hányados kiszámítása és a legnagyobb megkeresése | 2 |
+| | 3.3: a cím és a hányados kiírása | 1 |
+| | 3.4: megszámlálás | 2 |
+| | 3.5: az év kinyerése a dátumból | 1 |
+| | 3.5: bekérés és kiválogatás | 2 |
+| | 3.5: a „nincs ilyen” ág | 2 |
+
+*Megoldás: F.6. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.7 Törtek egyszerűsítése, a Naprendszer holdjai
+
+*Eredete: 2022, pótvizsga. Nehézség: ★★*
+
+A megoldást az `exam_07.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Kérjen be egy rövid mondatot, és készítsen belőle címkét (hashtaget): a szövegből hagyja el a szóközöket, alakítsa csupa kisbetűssé, és tegyen elé `#` jelet. Írja ki a címkét és a hosszát (a `#` jel is számít). Ha a címke 20 karakternél hosszabb, írja ki: `Túl hosszú!`, különben: `Megfelelő hosszúságú.`
+
+### 2. feladat (14 pont)
+
+Készítsen programot, amely egy törtet egyszerűsít.
+
+- A program kérje be a számlálót és a nevezőt. Mindkettő csak pozitív egész szám lehet: ha a szám nem pozitív, írja ki: `Pozitív egész számot adjon meg!`, és kérje be újra. A bekérést saját függvény végezze, amelyet mindkét számhoz használ.
+- Írjon függvényt, amely két pozitív egész szám legnagyobb közös osztóját adja vissza.
+- A program írja ki a legnagyobb közös osztót és az egyszerűsített törtet. Ha a legnagyobb közös osztó 1, ezt írja ki: `A tört nem egyszerűsíthető.`
+- Végül írja ki a tört értékét a három eset szerint: ha egész szám, magát a számot; ha 1-nél nagyobb, vegyes számként (például `3 egész 1/2`); ha 1-nél kisebb, ezt: `A tört értéke kisebb 1-nél.`
+
+### 3. feladat (18 pont)
+
+Adott a `moons.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely a Naprendszer néhány holdjának adatait tartalmazza. Egy sor például:
+
+```text
+Titan;Szaturnusz;1655;5150
+```
+
+Az adatok jelentése: a hold neve; a bolygó, amely körül kering; a felfedezés éve; az átmérő kilométerben (kerekített érték).
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány hold adatai szerepelnek az állományban?
+2. Melyik a legkisebb hold? Írja ki a nevét és az átmérőjét.
+3. Hány holdat fedeztek fel a 19. században (1801 és 1900 között, a határokat is beleértve)?
+4. Kérje be egy hold nevét, és írja ki a bolygóját, a felfedezése évét és az átmérőjét. Ha nincs ilyen nevű hold a fájlban, írja ki: `Nincs ilyen nevű hold a fájlban.`
+5. Írja ki bolygónként a fájlban szereplő holdak számát. Minden bolygó egyszer szerepeljen.
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Írjon be egy rövid mondatot: «Süt a nap»
+A címke: #sütanap
+A hossza: 8 karakter
+Megfelelő hosszúságú.
+--- 2. feladat ---
+Számláló: «0»
+Pozitív egész számot adjon meg!
+Számláló: «42»
+Nevező: «12»
+Legnagyobb közös osztó: 6
+Egyszerűsítve: 7/2
+Vegyes számként: 3 egész 1/2
+--- 3. feladat ---
+#3.1: A fájlban 22 hold adatai szerepelnek.
+#3.2: A legkisebb: Deimos (13 km)
+#3.3: A 19. században felfedezett holdak száma: 6
+#3.4: A hold neve: «Titan»
+      Bolygó: Szaturnusz
+      Felfedezés: 1655
+      Átmérő: 5150 km
+#3.5: Holdak bolygónként:
+      - Mars: 2
+      - Jupiter: 5
+      - Szaturnusz: 7
+      - Uránusz: 5
+      - Neptunusz: 3
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a mondat bekérése | 1 |
+| | a szóközök elhagyása | 2 |
+| | kisbetűssé alakítás, a # jel elé fűzése | 2 |
+| | a hossz kiírása | 1 |
+| | a 20 karakteres határ helyes vizsgálata, a két üzenet | 2 |
+| 2. | a két szám bekérése saját függvénnyel | 2 |
+| | a nem pozitív szám elutasítása, újrakérés | 2 |
+| | a legnagyobb közös osztó saját függvénnyel | 3 |
+| | az egyszerűsített tört | 2 |
+| | a „nem egyszerűsíthető” ág | 1 |
+| | az egész érték felismerése | 1 |
+| | a vegyes szám helyes kiszámítása és kiírása | 2 |
+| | az 1-nél kisebb tört ága | 1 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
+| | 3.1: a holdak száma | 1 |
+| | 3.2: a minimumkiválasztás | 2 |
+| | 3.2: a név és az átmérő kiírása | 1 |
+| | 3.3: megszámlálás összetett feltétellel | 2 |
+| | 3.4: bekérés és keresés | 2 |
+| | 3.4: a három adat kiírása | 1 |
+| | 3.4: a „nincs ilyen” ág | 1 |
+| | 3.5: minden bolygó egyszer szerepel | 2 |
+| | 3.5: a holdak száma bolygónként | 2 |
+
+*Megoldás: F.7. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.8 Csomagautomata, kézilabdacsapat
+
+*Eredete: 2023, próbavizsga. Nehézség: ★*
+
+A megoldást az `exam_08.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Kérjen be két egész számot. Írja ki külön sorokba növekvő sorrendben a két szám közötti összes 7-tel osztható számot (a két határ is beletartozik), majd írja ki, hány ilyen szám van. A program akkor is működjön, ha a felhasználó a nagyobb számot adja meg előbb.
+
+### 2. feladat (14 pont)
+
+Készítsen programot, amely egy téglatest alakú csomag adatait számolja ki, mielőtt a csomagot automatában feladják.
+
+- A program kérje be a csomag hosszúságát, szélességét és magasságát centiméterben; mindhárom lehet tört szám is. Ha a megadott szám nem pozitív, írja ki: `Pozitív számot adjon meg!`, és kérje be újra.
+- Írja ki a csomag térfogatát literben, egy tizedesjegyre (1 liter = 1000 cm³), és a felszínét négyzetméterben, két tizedesjegyre (1 m² = 10 000 cm²).
+- Írjon függvényt, amely a három él közül a leghosszabbat adja vissza.
+- A méretet és a díjat a leghosszabb él dönti el az alábbi táblázat szerint. 100 cm felett a program ezt írja ki: `A csomag túl nagy, automatában nem adható fel.`
+
+| A leghosszabb él | Méret | Díj |
+|---|---|---|
+| legfeljebb 35 cm | S | 1290 Ft |
+| legfeljebb 60 cm | M | 1690 Ft |
+| legfeljebb 100 cm | L | 2290 Ft |
+
+### 3. feladat (18 pont)
+
+Adott a `handball_team.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy kitalált kézilabdacsapat játékosainak adatait tartalmazza. Egy sor például:
+
+```text
+3;Bíró Marcell;szélső;2001;48
+```
+
+Az adatok jelentése: mezszám; név; poszt; születési év; a szezonban dobott gólok száma.
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre. Az életkort 2026-ra számolja.
+
+1. Hány játékosa van a csapatnak?
+2. Mennyi a játékosok átlagéletkora egy tizedesjegyre?
+3. Ki a legidősebb játékos? Írja ki a nevét és az életkorát.
+4. A játékosok hány százaléka átlövő? Az eredményt egy tizedesjegyre írja ki.
+5. Kérjen be egy posztot, és írja ki az ott játszók mezszámát, nevét és góljainak számát. Ha ilyen poszton senki sem játszik, írja ki: `Ezen a poszton nem játszik senki.`
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Első szám: «40»
+Második szám: «15»
+21
+28
+35
+A 7 többszöröseinek száma: 3
+--- 2. feladat ---
+Hosszúság (cm): «42»
+Szélesség (cm): «0»
+Pozitív számot adjon meg!
+Szélesség (cm): «30»
+Magasság (cm): «25»
+Térfogat: 31.5 liter
+Felszín: 0.61 négyzetméter
+Méret: M, díj: 1690 Ft
+--- 3. feladat ---
+#3.1: A csapat létszáma: 14 fő
+#3.2: Az átlagéletkor: 27.7 év
+#3.3: A legidősebb játékos: Bakos Gergő (37 éves)
+#3.4: A játékosok 28.6%-a átlövő.
+#3.5: Poszt: «szélső»
+      3. Bíró Marcell, 48 gól
+      11. Szűcs Márton, 71 gól
+      17. Dudás Levente, 23 gól
+      27. Gál Nándor, 52 gól
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a két szám bekérése, átalakítása | 1 |
+| | a fordított sorrend kezelése | 2 |
+| | a tartomány bejárása, mindkét határ beletartozik | 2 |
+| | az oszthatóság vizsgálata, kiírás | 2 |
+| | a darabszám | 1 |
+| 2. | a három él bekérése valós számként | 1 |
+| | a nem pozitív szám elutasítása, újrakérés | 2 |
+| | a térfogat helyes kiszámítása | 1 |
+| | a felszín helyes kiszámítása | 2 |
+| | a mértékegységek átváltása, kerekítés | 2 |
+| | a leghosszabb él saját függvénnyel | 2 |
+| | a méret és a díj helyes, a határokon is | 3 |
+| | a túl nagy csomag ága | 1 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
+| | 3.1: a játékosok száma | 1 |
+| | 3.2: az életkorok összegzése és az átlag | 2 |
+| | 3.2: kiírás egy tizedesjegyre | 1 |
+| | 3.3: a legidősebb megkeresése | 2 |
+| | 3.3: a név és az életkor kiírása | 1 |
+| | 3.4: megszámlálás | 1 |
+| | 3.4: a százalék kiszámítása és kiírása | 2 |
+| | 3.5: bekérés és kiválogatás | 2 |
+| | 3.5: a „nincs ilyen” ág | 2 |
+
+*Megoldás: F.8. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.9 Véletlen háromszög, csillagászati napló
+
+*Eredete: 2023, alapvizsga. Nehézség: ★★★*
+
+A megoldást az `exam_09.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Kérjen be egy szöveget és egy betűt. Írja ki, hányszor szerepel a betű a szövegben, és hányadik karakter az első előfordulása (a szöveg első karaktere az 1.). A kis- és a nagybetű ne számítson, az `a` és az `á` viszont két külön betű. Ha a betű nem szerepel a szövegben, a program ezt írja ki: `Ez a betű nem szerepel a szövegben.`
+
+### 2. feladat (14 pont)
+
+Készítsen programot, amely véletlen oldalhosszakból próbál háromszöget összeállítani.
+
+- A program sorsoljon három egész számot 1 és 10 között: ezek a háromszög oldalai. Három szakaszból akkor lesz háromszög, ha bármelyik kettő összege nagyobb a harmadiknál. Ezt saját, logikai értéket visszaadó függvény döntse el.
+- Ha a három szakaszból nem lesz háromszög, a program írja ki a három számot azzal, hogy ebből nem lesz háromszög, és sorsoljon újakat, amíg háromszöget nem kap. A végén írja ki, hányadik próbálkozásra sikerült.
+- Írja ki, milyen a háromszög: `Egyenlő oldalú.`, `Egyenlő szárú.` (pontosan két oldala egyenlő) vagy `Általános.`
+- Ha a háromszög derékszögű, ezt is írja ki. A háromszög akkor derékszögű, ha két oldal négyzetének összege egyenlő a harmadik négyzetével. Ezt is saját függvény döntse el; figyeljen arra, hogy bármelyik oldal lehet a leghosszabb.
+- Írja ki a kerületet és két tizedesjegyre a területet. A terület (Hérón-képlet): √(s · (s − a) · (s − b) · (s − c)), ahol *s* a kerület fele.
+
+### 3. feladat (18 pont)
+
+Adott az `observations.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy csillagvizsgáló megfigyelési naplóját tartalmazza. Egy sor például:
+
+```text
+2026-01-08;Jupiter;bolygó;55;4
+```
+
+Az adatok jelentése: dátum; a megfigyelt égitest; az égitest fajtája; a megfigyelés ideje percben; a láthatóság 1-től 5-ig (az 5 a legjobb).
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány megfigyelés szerepel a naplóban?
+2. Mennyi ideig tartott átlagosan egy megfigyelés? Az eredményt egy tizedesjegyre írja ki.
+3. Melyik volt a leghosszabb megfigyelés? Írja ki az égitest nevét, a dátumot és az időtartamot.
+4. Kérje be egy égitest nevét, és írja ki, hány alkalommal és összesen hány percig figyelték meg. A kis- és a nagybetű ne számítson. Ha nem figyelték meg, írja ki: `Ezt az égitestet nem figyelték meg.`
+5. Írja a `best_nights.txt` fájlba az 5-ös láthatóságú megfigyeléseket soronként `dátum;égitest` formában, és írja ki a képernyőre, hány sor került a fájlba.
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Szöveg: «Kakaós csiga»
+Keresett betű: «a»
+Előfordulások száma: 3
+Az első előfordulás helye: 2. karakter
+--- 2. feladat ---
+8, 2, 3: ebből nem lesz háromszög
+7, 4, 3: ebből nem lesz háromszög
+8, 10, 6: ez háromszög
+Próbálkozások száma: 3
+Általános.
+Derékszögű.
+Kerület: 24
+Terület: 24.00
+--- 3. feladat ---
+#3.1: A megfigyelések száma: 15
+#3.2: Az átlagos időtartam: 55.3 perc
+#3.3: A leghosszabb: Örvény-galaxis
+      2026-04-11, 110 perc
+#3.4: Égitest: «Orion-köd»
+      2 alkalom, összesen 150 perc
+#3.5: 5 sor került a best_nights.txt fájlba.
+```
+
+A létrejött `best_nights.txt` tartalma:
+
+```text
+2026-01-08;Orion-köd
+2026-01-19;Hold
+2026-02-03;Jupiter
+2026-02-17;Fiastyúk
+2026-05-02;Herkules-halmaz
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a szöveg és a betű bekérése | 1 |
+| | a kis- és nagybetű nem számít | 1 |
+| | a betű előfordulásainak megszámlálása | 2 |
+| | az első előfordulás helye, 1-től számozva | 2 |
+| | a „nem szerepel” ág | 2 |
+| 2. | három véletlen szám 1 és 10 között | 1 |
+| | a háromszög-feltétel saját függvénnyel | 2 |
+| | ismétlés, amíg háromszög nem lesz | 2 |
+| | a sikertelen próbálkozások kiírása, számlálás | 2 |
+| | a három fajta helyes megkülönböztetése | 3 |
+| | a derékszögű háromszög saját függvénnyel, mindhárom esetre | 2 |
+| | a kerület és a terület | 2 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
+| | 3.1: a megfigyelések száma | 1 |
+| | 3.2: az összegzés és az átlag | 2 |
+| | 3.3: a maximumkiválasztás | 2 |
+| | 3.3: a három adat kiírása | 1 |
+| | 3.4: bekérés, megszámlálás és összegzés | 2 |
+| | 3.4: a „nem figyelték meg” ág | 2 |
+| | 3.5: a kiválogatás helyes, a darabszám kiírása | 2 |
+| | 3.5: a fájl létrejön a kért formában | 2 |
+
+*Megoldás: F.9. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.10 Taxis műszak, társasjátékok
+
+*Eredete: 2023, pótvizsga. Nehézség: ★★*
+
+A megoldást az `exam_10.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Kérje be két testvér születési évét. Írja ki, hány évesek lesznek 2026-ban, majd azt, melyik testvér az idősebb, és hány évvel. Ha ugyanabban az évben születtek, ezt írja ki: `A testvérek ugyanabban az évben születtek.` Ha bármelyik évszám nagyobb 2026-nál, a program csak ennyit írjon ki: `Hibás adat!`
+
+### 2. feladat (14 pont)
+
+Készítsen programot, amely egy taxis napi elszámolását végzi. Egy fuvar díja 1100 Ft alapdíjból és kilométerenként 440 Ft-ból áll. Az autó 100 kilométeren 6,5 liter benzint fogyaszt, egy liter ára 610 Ft.
+
+- A program egymás után kérje be a fuvarok távolságát kilométerben (lehet tört szám is). A bevitel végét a 0 jelzi. Negatív számra a program írja ki: `A távolság nem lehet negatív!`, és ne vegye figyelembe.
+- Minden fuvar után írja ki a fuvar díját egész forintra. A díjat saját függvény számolja ki a távolságból.
+- A műszak végén írja ki a fuvarok számát, a leghosszabb fuvar hosszát egy tizedesjegyre, a bevételt, a benzin költségét és az eredményt (a bevétel és a költség különbségét) egész forintra. A benzin költségét is saját függvény számolja ki. (Az utas nélkül megtett úttal nem kell foglalkozni.)
+- Ha egyetlen fuvar sem volt, a program csak ennyit írjon ki: `Ma nem volt fuvar.`
+
+### 3. feladat (18 pont)
+
+Adott a `board_games.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy játékbolt társasjátékait tartalmazza. Egy sor például:
+
+```text
+Sárkányhegy;2;4;45;8990
+```
+
+Az adatok jelentése: a játék neve; a játékosok legkisebb és legnagyobb száma; egy játszma ideje percben; ár forintban.
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány társasjáték van a kínálatban?
+2. Mennyi a játékok átlagos ára egész forintra?
+3. Melyik játék tart a legtovább? Írja ki a nevét, a játszma idejét és az árát.
+4. Kérje be a játékosok számát, és írja ki, hány játékkal játszhatnak ennyien.
+5. Kérjen be egy összeget, és sorolja fel azokat a játékokat, amelyek ennyiből megvehetők (egy játékból egy darab), az árukkal együtt. Ha egy sem, írja ki: `Ennyi pénzből egyik játék sem vehető meg.`
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Az első testvér születési éve: «2004»
+A második testvér születési éve: «2009»
+Életkoruk: 22 és 17 év
+Az első testvér 5 évvel idősebb.
+--- 2. feladat ---
+Távolság (km): «12.5»
+A fuvar díja: 6600 Ft
+Távolság (km): «-3»
+A távolság nem lehet negatív!
+Távolság (km): «38»
+A fuvar díja: 17820 Ft
+Távolság (km): «7.4»
+A fuvar díja: 4356 Ft
+Távolság (km): «0»
+Fuvarok száma: 3
+A leghosszabb fuvar: 38.0 km
+Bevétel: 28776 Ft
+Üzemanyagköltség: 2296 Ft
+Eredmény: 26480 Ft
+--- 3. feladat ---
+#3.1: A kínálatban 12 társasjáték van.
+#3.2: Az átlagos ár: 8765 Ft
+#3.3: A leghosszabb játék: Holdfény kolónia
+      120 perc, 18990 Ft
+#3.4: Játékosok száma: «6»
+      Ennyien 5 játékkal játszhatnak.
+#3.5: Keret (Ft): «5000»
+      - Kamrapolc (3490 Ft)
+      - Hódok háza (4290 Ft)
+      - Méhkirálynő (4990 Ft)
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a két év bekérése, átalakítása | 1 |
+| | a hibás adat kezelése | 2 |
+| | a két életkor | 1 |
+| | az idősebb testvér és a különbség | 3 |
+| | az egyenlő évek ága | 1 |
+| 2. | a távolságok bekérése a 0 végjelig | 2 |
+| | a negatív távolság kihagyása | 2 |
+| | a fuvar díja saját függvénnyel | 2 |
+| | a fuvarok számlálása | 1 |
+| | a leghosszabb fuvar | 2 |
+| | a bevétel összegzése | 1 |
+| | a benzin költsége saját függvénnyel | 2 |
+| | az eredmény, kerekített kiírás | 1 |
+| | a „nem volt fuvar” ág | 1 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
+| | 3.1: a játékok száma | 1 |
+| | 3.2: az összegzés és az átlag | 2 |
+| | 3.3: a maximumkiválasztás | 2 |
+| | 3.3: a három adat kiírása | 1 |
+| | 3.4: bekérés, megszámlálás mindkét határ figyelésével | 4 |
+| | 3.5: bekérés és kiválogatás | 2 |
+| | 3.5: a „nem vehető meg” ág | 2 |
+
+*Megoldás: F.10. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.11 Relatív prímek, gokartverseny
+
+*Eredete: 2023, második pótvizsga. Nehézség: ★★*
+
+A megoldást az `exam_11.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Kérjen be egy magyar főnevet, és írja ki kisbetűvel, a megfelelő határozott névelővel. A névelő magánhangzóval kezdődő szó előtt `az`, mássalhangzóval kezdődő szó előtt `a`. Az ékezetes magánhangzókra is figyeljen. Ha a felhasználó semmit sem írt be, a program ezt írja ki: `Nem írt be semmit.`
+
+### 2. feladat (14 pont)
+
+Két pozitív egész szám akkor **relatív prím**, ha az 1-en kívül nincs közös osztójuk.
+
+- Kérjen be két pozitív egész számot. Ha a megadott szám nem pozitív, írja ki: `Pozitív egész számot adjon meg!`, és kérje be újra.
+- Írjon függvényt, amely egy pozitív egész számot kap, és az osztóinak listáját adja vissza növekvő sorrendben (az 1 és maga a szám is beletartozik).
+- Írjon függvényt, amely két pozitív egész számot kap, és logikai értékkel adja vissza, relatív prímek-e. A függvény használja fel az előzőt.
+- A program írja ki mindkét szám osztóit, majd azt, hogy a két szám relatív prím-e.
+
+### 3. feladat (18 pont)
+
+Adott a `kart_race.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy gokartverseny célba érő versenyzőinek adatait tartalmazza. Egy sor például:
+
+```text
+Kelemen Botond;Villám SE;3;1341.27;5
+```
+
+Az adatok jelentése: név; csapat; rajthely; a verseny teljesítésének ideje másodpercben; a szerzett pontok száma. A sorok nem a befutás sorrendjében állnak.
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány versenyző ért célba?
+2. Hány pontot osztottak ki összesen?
+3. Ki nyerte a versenyt? Írja ki a nevét, a rajthelyét és az idejét perc és másodperc bontásban, a másodpercet két tizedesjegyre.
+4. Mely csapatok szereztek pontot? Minden csapat egyszer szerepeljen.
+5. Kérje be egy csapat nevét, és írja ki a versenyzőit a pontjaikkal, a végén a csapat összes pontját. Ha nincs ilyen csapat az állományban, írja ki: `Ilyen nevű csapat nem ért célba.`
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Írjon be egy főnevet: «Alma»
+Határozott névelővel: az alma
+--- 2. feladat ---
+Első szám: «0»
+Pozitív egész számot adjon meg!
+Első szám: «122»
+Második szám: «423»
+122 osztói: [1, 2, 61, 122]
+423 osztói: [1, 3, 9, 47, 141, 423]
+A két szám relatív prím.
+--- 3. feladat ---
+#3.1: Célba ért: 11 versenyző
+#3.2: Kiosztott pontok: 39
+#3.3: A győztes: Lukács Hanna
+      Rajthely: 2.
+      Idő: 22 perc 8.46 másodperc
+#3.4: Pontot szerző csapatok:
+      - Villám SE
+      - Gyorskerék
+      - Piros Rajt
+      - Betyár Racing
+#3.5: Csapat: «Piros Rajt»
+      - Orbán Kristóf: 6 pont
+      - Veres Nóra: 1 pont
+      Összesen: 7 pont
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a szó bekérése, kisbetűssé alakítása | 2 |
+| | az első betű vizsgálata | 2 |
+| | az ékezetes magánhangzók is szerepelnek | 1 |
+| | a két névelő a megfelelő esetben | 2 |
+| | az üres bemenet kezelése | 1 |
+| 2. | a két szám bekérése | 1 |
+| | a nem pozitív szám elutasítása, újrakérés | 2 |
+| | az osztók listája saját függvénnyel, `return` értékkel | 4 |
+| | a relatív prím vizsgálata saját függvénnyel | 3 |
+| | a második függvény felhasználja az elsőt | 1 |
+| | az osztók kiírása mindkét számnál | 1 |
+| | a megfelelő üzenet a két esetben | 2 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
+| | 3.1: a versenyzők száma | 1 |
+| | 3.2: a pontok összege | 1 |
+| | 3.3: a győztes megkeresése | 2 |
+| | 3.3: az idő átváltása percre és másodpercre | 2 |
+| | 3.4: a pontot szerzők kiválogatása | 1 |
+| | 3.4: minden csapat egyszer szerepel | 2 |
+| | 3.5: bekérés és kiválogatás | 2 |
+| | 3.5: a csapat pontjainak összege | 1 |
+| | 3.5: a „nincs ilyen” ág | 2 |
+
+*Megoldás: F.11. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.12 Vacsorasorsoló, nyári paralimpiák
+
+*Eredete: 2024, alapvizsga. Nehézség: ★★*
+
+A megoldást az `exam_12.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Kérjen be két nemnegatív egész számot: az osztandót és az osztót. Írja ki a hányadosukat két tizedesjegyre, majd azt, mennyi az egész osztás maradéka. Ha a maradék 0, az utóbbi helyett ezt írja ki: `Az osztás maradék nélküli.` Ha az osztó 0, a program számolás helyett ezt írja ki: `Nullával nem lehet osztani.`
+
+### 2. feladat (14 pont)
+
+Készítsen programot, amely segít eldönteni, mi legyen a vacsora. A `dishes.py` modult készen kapja, a `DISHES` lista ételek nevét tartalmazza. A modult nem módosíthatja, a listát importálással vegye át.
+
+- A program véletlenszerűen válasszon egy ételt, és írja ki sorszámozva (`1. ajánlat: …`), majd kérdezze meg, megfelel-e.
+- A kérdésre csak az `igen` és a `nem` válasz jó, a kis- és a nagybetű ne számítson. Más válasz esetén a program írja ki: `Igennel vagy nemmel válaszoljon!`, és ugyanarra az ételre kérdezzen rá újra. A bekérést saját függvény végezze, amely logikai értéket ad vissza.
+- Ha a válasz `nem`, a program másik ételt ajánljon. Az elutasított ételt többé ne ajánlja fel.
+- Ha a válasz `igen`, a program írja ki a választott vacsorát, és fejeződjön be.
+- Ha a felhasználó minden ételt elutasított, a program ezt írja ki: `Elfogytak az ötletek.`
+
+### 3. feladat (18 pont)
+
+Adott a `paralympics.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely a nyári paralimpiai játékok és az ott szerzett magyar érmek adatait tartalmazza 1960-tól 2024-ig, időrendben. Egy sor például:
+
+```text
+2004;Görögország;Athén;1;8;10
+```
+
+Az adatok jelentése: év; a rendező ország; a rendező város; a magyar arany-, ezüst- és bronzérmek száma.
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány nyári paralimpiát rendeztek eddig?
+2. Mikor és hol rendezték a legutóbbit? Írja ki az évet, a várost és az országot.
+3. Hány aranyérmet szereztek összesen a magyar sportolók?
+4. Hány olyan paralimpia volt, amelyről nem érkezett magyar érem?
+5. Melyik városban szerezték a magyar sportolók a legtöbb érmet, és hányat?
+6. Kérjen be egy évszámot, és írja ki, melyik városban volt a paralimpia, és hány magyar arany-, ezüst- és bronzérem született. Ha abban az évben nem volt, írja ki: `Ebben az évben nem volt nyári paralimpia.`
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Osztandó: «17»
+Osztó: «5»
+A hányados: 3.40
+A maradék: 2
+--- 2. feladat ---
+1. ajánlat: zöldséges tészta
+Megfelel? (igen/nem) «nem»
+2. ajánlat: paradicsomos káposzta
+Megfelel? (igen/nem) «talán»
+Igennel vagy nemmel válaszoljon!
+Megfelel? (igen/nem) «nem»
+3. ajánlat: rakott krumpli
+Megfelel? (igen/nem) «igen»
+Jó étvágyat! A mai vacsora: rakott krumpli
+--- 3. feladat ---
+#3.1: A nyári paralimpiák száma: 17
+#3.2: A legutóbbi: 2024, Párizs (Franciaország)
+#3.3: A magyar aranyérmek száma: 43
+#3.4: Magyar érem nélküli játékok száma: 4
+#3.5: A legtöbb magyar érem: New York, 28 db
+#3.6: Év: «1984»
+      New York: 12 arany, 13 ezüst, 3 bronz
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a két szám bekérése, átalakítása | 1 |
+| | a 0 osztó kezelése, még az osztás előtt | 2 |
+| | a hányados két tizedesjegyre | 2 |
+| | a maradék kiszámítása | 1 |
+| | a két eset megkülönböztetése és kiírása | 2 |
+| 2. | a kapott modul importálása | 1 |
+| | véletlenszerű választás a listából | 2 |
+| | az ajánlatok sorszámozott kiírása | 1 |
+| | igen–nem kérdés saját, logikai értékű függvénnyel | 2 |
+| | a hibás válasz elutasítása, újrakérés | 2 |
+| | az elutasított étel nem kerül elő újra | 2 |
+| | ismétlés az első `igen` válaszig | 2 |
+| | az „elfogytak az ötletek” ág | 2 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
+| | 3.1: a paralimpiák száma | 1 |
+| | 3.2: az utolsó elem három adata | 1 |
+| | 3.3: az aranyérmek összege | 2 |
+| | 3.4: megszámlálás | 2 |
+| | 3.5: az érmek száma játékonként | 1 |
+| | 3.5: a maximumkiválasztás és a kiírás | 2 |
+| | 3.6: bekérés és keresés | 2 |
+| | 3.6: a város és az érmek kiírása | 1 |
+| | 3.6: a „nem volt” ág | 2 |
+
+*Megoldás: F.12. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.13 Huszonegy kockával, filmek
+
+*Eredete: 2024, pótvizsga. Nehézség: ★★★*
+
+A megoldást az `exam_13.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Kérje be két ellenállás értékét ohmban; mindkettő lehet tört szám is. Írja ki két tizedesjegyre, mekkora az eredő ellenállás, ha a kettőt sorosan, illetve ha párhuzamosan kapcsoljuk. A soros eredő a két érték összege; a párhuzamos eredő a két érték szorzata osztva az összegükkel. Ha bármelyik érték nem pozitív, a program számolás helyett ezt írja ki: `Az ellenállás értéke csak pozitív lehet!`
+
+### 2. feladat (14 pont)
+
+Készítsen kockajátékot, amelyben a játékos a gép ellen játszik. A cél, hogy a dobások összege minél közelebb legyen a 21-hez, de ne lépje túl.
+
+- Először a játékos dob egy hatoldalú kockával. A program minden dobás után kiírja a dobott számot és az eddigi összeget, majd megkérdezi, dob-e még. Csak az `i` és az `n` választ fogadja el, másra újra kérdez.
+- A játékos köre véget ér, ha `n` választ ad, vagy ha az összeg elérte vagy túllépte a 21-et.
+- Ha a játékos túllépte a 21-et, azonnal veszít, a gép már nem dob.
+- Különben a gép következik: addig dob, amíg az összege kisebb 17-nél. A program csak a végső összegét írja ki.
+- A játékos nyer, ha a gép túllépte a 21-et, vagy ha a játékos összege nagyobb. Egyforma összegnél döntetlen. A program kiírja az eredményt: `NYERT!`, `VESZTETT!` vagy `DÖNTETLEN!`
+- A játékos és a gép körét egy-egy saját függvény végezze, amely az összeget adja vissza.
+
+### 3. feladat (18 pont)
+
+Adott a `movies.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely kitalált filmek adatait tartalmazza. Egy sor például:
+
+```text
+Az utolsó villamos;1987;dráma, krimi
+```
+
+Az adatok jelentése: cím; a megjelenés éve; műfajok. Egy filmnek több műfaja is lehet, ezeket vessző és szóköz választja el.
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány film szerepel az állományban?
+2. Hány film készült a 21. században (2001-ben vagy később)?
+3. Melyik a legkorábbi film? Írja ki a címét és az évét.
+4. Kérjen be egy műfajt, és sorolja fel az ilyen műfajú filmek címét. Ha nincs ilyen film, írja ki: `Ilyen műfajú film nincs a listában.`
+5. Milyen műfajok fordulnak elő? Írja ki a számukat, majd a műfajokat ábécérendben, külön sorokba. Minden műfaj egyszer szerepeljen.
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Első ellenállás (ohm): «100»
+Második ellenállás (ohm): «47»
+Soros kapcsolás: 147.00 ohm
+Párhuzamos kapcsolás: 31.97 ohm
+--- 2. feladat ---
+Dobás: 2, összesen: 2
+Dob még? (i/n) «i»
+Dobás: 3, összesen: 5
+Dob még? (i/n) «igen»
+Az i vagy az n betűt írja be!
+Dob még? (i/n) «i»
+Dobás: 4, összesen: 9
+Dob még? (i/n) «i»
+Dobás: 2, összesen: 11
+Dob még? (i/n) «i»
+Dobás: 2, összesen: 13
+Dob még? (i/n) «i»
+Dobás: 6, összesen: 19
+Dob még? (i/n) «n»
+A gép összege: 17
+NYERT!
+--- 3. feladat ---
+#3.1: A filmek száma: 15
+#3.2: A 21. században készült: 7 film
+#3.3: A legkorábbi film: A bodzafa titka (1978)
+#3.4: Műfaj: «krimi»
+      - Az utolsó villamos
+      - A néma harang
+      - Kettős kanyar
+#3.5: A műfajok száma: 12
+      - akció
+      - animáció
+      - családi
+      - dráma
+      - kaland
+      - krimi
+      - romantikus
+      - sci-fi
+      - sport
+      - thriller
+      - történelmi
+      - vígjáték
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a két érték bekérése valós számként | 1 |
+| | a nem pozitív érték kezelése | 2 |
+| | a soros eredő | 1 |
+| | a párhuzamos eredő | 2 |
+| | kiírás két tizedesjegyre | 2 |
+| 2. | véletlen dobás 1 és 6 között | 1 |
+| | a játékos köre saját függvénnyel, a dobások és az összeg kiírása | 3 |
+| | i–n kérdés, a hibás válasz elutasítása | 2 |
+| | a kör véget ér `n` válasznál és 21-nél | 2 |
+| | túllépésnél azonnali vereség | 1 |
+| | a gép köre saját függvénnyel, 17-ig | 2 |
+| | az eredmény helyes megállapítása minden esetben | 3 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben; a műfajok listában | 2 |
+| | 3.1: a filmek száma | 1 |
+| | 3.2: megszámlálás | 2 |
+| | 3.3: a minimumkiválasztás | 2 |
+| | 3.3: a cím és az év kiírása | 1 |
+| | 3.4: bekérés és kiválogatás | 2 |
+| | 3.4: a „nincs ilyen” ág | 2 |
+| | 3.5: a különböző műfajok összegyűjtése | 3 |
+| | 3.5: rendezett kiírás | 1 |
+
+*Megoldás: F.13. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.14 Kódfejtő, autóverseny-bajnokok
+
+*Eredete: 2025, alapvizsga. Nehézség: ★★★*
+
+A megoldást az `exam_14.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Kérje be egy autó sebességét mérföld/órában (lehet tört szám is) és a megengedett sebességet km/órában (egész szám). Váltsa át az autó sebességét km/órára, és írja ki egy tizedesjegyre; egy mérföld 1,609344 km. Írja ki azt is egy tizedesjegyre, mennyivel lépte túl az autó a megengedett sebességet; ha nem lépte túl, ezt írja ki: `A sebesség szabályos.`
+
+### 2. feladat (14 pont)
+
+Készítsen kódfejtő játékot. A gép egy háromjegyű titkos kódra gondol, amelyet a játékosnak ki kell találnia.
+
+- A kód három **különböző** számjegyből áll; a 0 is szerepelhet benne, az első helyen is. A kódot saját függvény állítsa elő véletlenszerűen, és szövegként adja vissza.
+- A játékosnak nyolc próbálkozása van. A tippnek is három különböző számjegyből kell állnia. Ha nem ilyen, a program írja ki: `Három különböző számjegyet írjon be!`, és kérje be újra; a hibás tipp nem számít próbálkozásnak. A tipp helyességét saját, logikai értéket visszaadó függvény ellenőrizze.
+- A program minden érvényes tipp után írja ki, hány számjegy van **jó helyen**, és hány olyan van, amely szerepel a kódban, de **rossz helyen** áll. Ha például a kód `945`, a `904` tippre a válasz: jó helyen 1 (a 9), rossz helyen 1 (a 4).
+- A játék véget ér, ha a játékos kitalálta a kódot, vagy elfogytak a próbálkozásai. A program írja ki, hogy `NYERT!`, és a próbálkozások számát, vagy azt, hogy `VESZTETT!`, és a kódot.
+
+### 3. feladat (18 pont)
+
+Adott a `race_seasons.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy kitalált autóverseny-sorozat idényeinek adatait tartalmazza. Egy sor például:
+
+```text
+2003;14;Vadas Mihály;Turul
+```
+
+Az adatok jelentése: év; a futamok száma; a bajnok versenyző; a bajnok gyártó. Az első két idényben gyártói címet nem adtak ki, ott a gyártó helyén ez áll: `nem osztották ki`.
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány idény adatai szerepelnek az állományban?
+2. Melyik évben rendezték a legtöbb futamot, és hányat?
+3. Átlagosan hány futam volt egy idényben? Az eredményt egy tizedesjegyre írja ki.
+4. Kérje be egy versenyző nevét, és írja ki, melyik években lett bajnok, majd a bajnoki címei számát. Ha nem volt bajnok, írja ki: `Ilyen nevű bajnok nem volt.`
+5. Mely gyártók nyertek bajnokságot? Írja ki őket ábécérendben, mindegyiket egyszer. A `nem osztották ki` szöveg ne szerepeljen köztük.
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Sebesség (mérföld/óra): «62»
+Megengedett sebesség (km/h): «90»
+Átváltva: 99.8 km/h
+Túllépés: 9.8 km/h
+--- 2. feladat ---
+1. tipp: «123»
+Jó helyen: 0, rossz helyen: 0
+2. tipp: «455»
+Három különböző számjegyet írjon be!
+2. tipp: «904»
+Jó helyen: 1, rossz helyen: 1
+3. tipp: «956»
+Jó helyen: 1, rossz helyen: 1
+4. tipp: «945»
+Jó helyen: 3, rossz helyen: 0
+NYERT! Próbálkozások száma: 4
+--- 3. feladat ---
+#3.1: Az idények száma: 25
+#3.2: A legtöbb futam: 2012 (21)
+#3.3: Átlagosan 16.8 futam volt.
+#3.4: Versenyző: «Halmos Rita»
+      - 2008
+      - 2009
+      - 2011
+      - 2014
+      - 2023
+      Bajnoki címek száma: 5
+#3.5: Bajnok gyártók:
+      - Bakony
+      - Mecsek
+      - Turul
+      - Zemplén
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a két adat bekérése, átalakítása a megfelelő típusra | 2 |
+| | az átváltás | 2 |
+| | kiírás egy tizedesjegyre | 1 |
+| | a túllépés kiszámítása | 2 |
+| | a szabályos sebesség ága | 1 |
+| 2. | három különböző számjegyből álló kód saját függvénnyel | 3 |
+| | a tipp ellenőrzése saját függvénnyel (hossz, számjegy, különbözőség) | 3 |
+| | a hibás tipp nem számít próbálkozásnak | 1 |
+| | a jó helyen álló számjegyek száma | 2 |
+| | a rossz helyen álló számjegyek száma | 2 |
+| | legfeljebb nyolc próbálkozás, találatkor vége | 2 |
+| | a két végeredmény kiírása | 1 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
+| | 3.1: az idények száma | 1 |
+| | 3.2: a maximumkiválasztás | 2 |
+| | 3.2: az év és a futamok számának kiírása | 1 |
+| | 3.3: az összegzés és az átlag | 2 |
+| | 3.4: bekérés, az évek kiírása, számlálás | 2 |
+| | 3.4: a „nem volt” ág | 2 |
+| | 3.5: minden gyártó egyszer szerepel | 2 |
+| | 3.5: a ki nem osztott cím kimarad | 1 |
+| | 3.5: ábécérend | 1 |
+
+*Megoldás: F.14. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+<!-- pdf-page-break -->
+
+## E.15 Páros vagy páratlan, könyvek
+
+*Eredete: 2026, alapvizsga. Nehézség: ★*
+
+A megoldást az `exam_15.py` fájlba készítse el.
+
+### 1. feladat (8 pont)
+
+Egy távolsági busz indulási idejét és menetidejét ismerjük. Kérje be, hány órakor és hány perckor indul a busz, és hány percig tart az út, majd írja ki az érkezés idejét óra és perc bontásban. A busz éjfél után is megérkezhet: 23 óra 59 perc után 0 óra 0 perc következik. (Feltételezheti, hogy a felhasználó helyes adatokat ír be.)
+
+### 2. feladat (14 pont)
+
+Készítsen játékot, amelyben a játékos azt tippeli meg, hogy két dobókocka összege páros vagy páratlan lesz-e.
+
+- A játék öt körből áll. A program minden körben kiírja a kör sorszámát, és bekéri a tippet: `páros` vagy `páratlan`. A kis- és a nagybetű ne számítson. Más választ a program ne fogadjon el, és kérje be újra.
+- Ezután dob két hatoldalú kockával, és kiírja a két számot, az összegüket és azt, hogy az összeg páros vagy páratlan. Az utóbbit saját függvény döntse el.
+- Ha a játékos eltalálta, 1 pontot kap; ha eltalálta, és a két kocka egyforma, 2 pontot.
+- A végén a program kiírja a pontszámot, és azt, hogy `NYERT!` (legalább 3 pont) vagy `VESZTETT!`
+
+### 3. feladat (18 pont)
+
+Adott a `books.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely kitalált könyvek adatait tartalmazza. Egy sor például:
+
+```text
+1984;A hegyi vasút;Radnai Ilona;312
+```
+
+Az adatok jelentése: a kiadás éve; cím; szerző; oldalszám.
+
+Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
+
+1. Hány könyv szerepel az állományban?
+2. Melyik a leghosszabb könyv? Írja ki a címét és az oldalszámát.
+3. Hány könyv jelent meg 2000 előtt?
+4. Kérje be egy szerző nevét, és sorolja fel a könyveinek címét és kiadási évét. Ha tőle nincs könyv, írja ki: `Ettől a szerzőtől nincs könyv a listában.`
+5. Kik azok a szerzők, akiktől legalább két könyv szerepel az állományban? Írja ki a nevüket és a könyveik számát; minden szerző egyszer szerepeljen.
+
+**Minta kimenet:**
+
+```text
+--- 1. feladat ---
+Indulás (óra): «22»
+Indulás (perc): «45»
+Menetidő (perc): «130»
+Érkezés: 0 óra 55 perc
+--- 2. feladat ---
+1. kör
+Páros vagy páratlan? «páros»
+Dobás: 5 + 3 = 8, páros
+Talált! 1 pont
+2. kör
+Páros vagy páratlan? «kettő»
+Csak ezt írhatja be: páros, páratlan
+Páros vagy páratlan? «páratlan»
+Dobás: 6 + 3 = 9, páratlan
+Talált! 1 pont
+3. kör
+Páros vagy páratlan? «páros»
+Dobás: 6 + 6 = 12, páros
+Talált! Dupla dobás: 2 pont
+4. kör
+Páros vagy páratlan? «páros»
+Dobás: 6 + 5 = 11, páratlan
+Nem talált.
+5. kör
+Páros vagy páratlan? «páratlan»
+Dobás: 1 + 4 = 5, páratlan
+Talált! 1 pont
+Pontszám: 5
+NYERT!
+--- 3. feladat ---
+#3.1: A könyvek száma: 16
+#3.2: A leghosszabb: Vaskor II. (1016 oldal)
+#3.3: 2000 előtt megjelent: 6 könyv
+#3.4: Szerző: «Radnai Ilona»
+      - A hegyi vasút (1984)
+      - Az ezüst iránytű (1987)
+      - A lámpás ház (1996)
+#3.5: Legalább két könyv szerzői:
+      - Radnai Ilona: 3 könyv
+      - Bartos Endre: 3 könyv
+      - Csorba Vera: 3 könyv
+      - Ligeti Márta: 2 könyv
+      - Dallos Péter: 2 könyv
+```
+
+<!-- pdf-page-break -->
+
+**Pontozás:**
+
+| Részfeladat | Értékelési elem | Pont |
+|---|---|---|
+| 1. | a három adat bekérése, átalakítása | 2 |
+| | az érkezés kiszámítása percekben | 2 |
+| | az éjfél átlépésének kezelése | 2 |
+| | visszaváltás órára és percre, kiírás | 2 |
+| 2. | öt kör, sorszámozva | 2 |
+| | a tipp bekérése, a kis- és nagybetű nem számít | 1 |
+| | a hibás tipp elutasítása, újrakérés | 2 |
+| | két véletlen dobás és az összegük kiírása | 2 |
+| | a páros vagy páratlan eldöntése saját függvénnyel | 2 |
+| | a pontok számolása, a dupla dobás 2 pont | 3 |
+| | a pontszám és a `NYERT!` vagy a `VESZTETT!` felirat | 2 |
+| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
+| | a sorok feldarabolása | 1 |
+| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
+| | 3.1: a könyvek száma | 1 |
+| | 3.2: a maximumkiválasztás | 2 |
+| | 3.2: a cím és az oldalszám kiírása | 1 |
+| | 3.3: megszámlálás | 2 |
+| | 3.4: bekérés és felsorolás | 2 |
+| | 3.4: a „nincs ilyen” ág | 2 |
+| | 3.5: minden szerző egyszer szerepel | 2 |
+| | 3.5: a könyvek száma szerzőnként, a kétkönyves határ | 2 |
+
+*Megoldás: F.15. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+
+---
+
+# F – A vizsgafeladatsorok megoldása
+
+| | |
+|---|---|
+| **Témakör** | az E függelék tizenöt feladatsorának egy-egy teljes megoldása részfeladatonként, megjegyzésekkel |
 | **Előfeltétel** | a jegyzet 12. fejezete; a feladatsort előbb oldd meg önállóan |
 
-Ez a függelék az F függelék feladatsorainak megoldását tartalmazza, ugyanazzal a számozással: az E.1 az F.1 megoldása.
+Ez a függelék az E függelék feladatsorainak megoldását tartalmazza, ugyanazzal a számozással: az F.1 az E.1 megoldása.
 
 A megoldások a jegyzet eszközeivel készültek, a 12.2 szakasz szerkezetében: a fájl elején az importok, a konstansok és az osztály, utána részfeladatonként egy függvény. A főprogram mindegyikben azonos, ezért csak itt áll:
 
@@ -3323,13 +5068,13 @@ print("--- 3. feladat ---")
 task_3()
 ```
 
-Ez **egy** jó megoldás, nem az egyetlen: ha a programod ugyanazt írja ki, a pontozótábla minden sorának megfelel, és el tudod magyarázni, akkor jó. Az F.1 harmadik részfeladatának rövidebb, „pythonosabb” változatát a D.15 szakasz mutatja meg. A teljes, futtatható fájlok a jegyzet repójában, a `solutions` mappában vannak (`exam_01.py`–`exam_15.py`).
+Ez **egy** jó megoldás, nem az egyetlen: ha a programod ugyanazt írja ki, a pontozótábla minden sorának megfelel, és el tudod magyarázni, akkor jó. Az E.1 harmadik részfeladatának rövidebb, „pythonosabb” változatát a D.15 szakasz mutatja meg. A teljes, futtatható fájlok a jegyzet repójában, a `solutions` mappában vannak (`exam_01.py`–`exam_15.py`).
 
 ---
 
-## E.1 Az F.1 feladatsor megoldása
+## F.1 Az E.1 feladatsor megoldása
 
-A feladat az F.1 szakaszban van; az adatfájl: `race.txt`.
+A feladat az E.1 szakaszban van; az adatfájl: `race.txt`.
 
 **A fájl eleje:**
 
@@ -3471,9 +5216,9 @@ def task_3() -> None:
 
 ---
 
-## E.2 Az F.2 feladatsor megoldása
+## F.2 Az E.2 feladatsor megoldása
 
-A feladat az F.2 szakaszban van; az adatfájl: `orders.txt`.
+A feladat az E.2 szakaszban van; az adatfájl: `orders.txt`.
 
 **A fájl eleje:**
 
@@ -3618,9 +5363,9 @@ def task_3() -> None:
 
 ---
 
-## E.3 Az F.3 feladatsor megoldása
+## F.3 Az E.3 feladatsor megoldása
 
-A feladat az F.3 szakaszban van; az adatfájl: `flights.txt`, a kapott modul: `word_list.py`.
+A feladat az E.3 szakaszban van; az adatfájl: `flights.txt`, a kapott modul: `word_list.py`.
 
 **A fájl eleje:**
 
@@ -3763,9 +5508,9 @@ def task_3() -> None:
 
 ---
 
-## E.4 Az F.4 feladatsor megoldása
+## F.4 Az E.4 feladatsor megoldása
 
-A feladat az F.4 szakaszban van; az adatfájl: `employees.txt`.
+A feladat az E.4 szakaszban van; az adatfájl: `employees.txt`.
 
 **A fájl eleje:**
 
@@ -3909,9 +5654,9 @@ def task_3() -> None:
 
 ---
 
-## E.5 Az F.5 feladatsor megoldása
+## F.5 Az E.5 feladatsor megoldása
 
-A feladat az F.5 szakaszban van; az adatfájl: `vending.txt`.
+A feladat az E.5 szakaszban van; az adatfájl: `vending.txt`.
 
 **A fájl eleje:**
 
@@ -4035,9 +5780,9 @@ def task_3() -> None:
 
 ---
 
-## E.6 Az F.6 feladatsor megoldása
+## F.6 Az E.6 feladatsor megoldása
 
-A feladat az F.6 szakaszban van; az adatfájl: `video_games.txt`.
+A feladat az E.6 szakaszban van; az adatfájl: `video_games.txt`.
 
 **A fájl eleje:**
 
@@ -4176,9 +5921,9 @@ def task_3() -> None:
 
 ---
 
-## E.7 Az F.7 feladatsor megoldása
+## F.7 Az E.7 feladatsor megoldása
 
-A feladat az F.7 szakaszban van; az adatfájl: `moons.txt`.
+A feladat az E.7 szakaszban van; az adatfájl: `moons.txt`.
 
 **A fájl eleje:**
 
@@ -4314,9 +6059,9 @@ def task_3() -> None:
 
 ---
 
-## E.8 Az F.8 feladatsor megoldása
+## F.8 Az E.8 feladatsor megoldása
 
-A feladat az F.8 szakaszban van; az adatfájl: `handball_team.txt`.
+A feladat az E.8 szakaszban van; az adatfájl: `handball_team.txt`.
 
 **A fájl eleje:**
 
@@ -4450,9 +6195,9 @@ def task_3() -> None:
 
 ---
 
-## E.9 Az F.9 feladatsor megoldása
+## F.9 Az E.9 feladatsor megoldása
 
-A feladat az F.9 szakaszban van; az adatfájl: `observations.txt`.
+A feladat az E.9 szakaszban van; az adatfájl: `observations.txt`.
 
 **A fájl eleje:**
 
@@ -4594,9 +6339,9 @@ def task_3() -> None:
 
 ---
 
-## E.10 Az F.10 feladatsor megoldása
+## F.10 Az E.10 feladatsor megoldása
 
-A feladat az F.10 szakaszban van; az adatfájl: `board_games.txt`.
+A feladat az E.10 szakaszban van; az adatfájl: `board_games.txt`.
 
 **A fájl eleje:**
 
@@ -4730,9 +6475,9 @@ def task_3() -> None:
 
 ---
 
-## E.11 Az F.11 feladatsor megoldása
+## F.11 Az E.11 feladatsor megoldása
 
-A feladat az F.11 szakaszban van; az adatfájl: `kart_race.txt`.
+A feladat az E.11 szakaszban van; az adatfájl: `kart_race.txt`.
 
 **A fájl eleje:**
 
@@ -4858,9 +6603,9 @@ def task_3() -> None:
 
 ---
 
-## E.12 Az F.12 feladatsor megoldása
+## F.12 Az E.12 feladatsor megoldása
 
-A feladat az F.12 szakaszban van; a kellő fájlok: `paralympics.txt` és a `dishes.py`.
+A feladat az E.12 szakaszban van; a kellő fájlok: `paralympics.txt` és a `dishes.py`.
 
 **A fájl eleje:**
 
@@ -4992,9 +6737,9 @@ def task_3() -> None:
 
 ---
 
-## E.13 Az F.13 feladatsor megoldása
+## F.13 Az E.13 feladatsor megoldása
 
-A feladat az F.13 szakaszban van; az adatfájl: `movies.txt`.
+A feladat az E.13 szakaszban van; az adatfájl: `movies.txt`.
 
 **A fájl eleje:**
 
@@ -5131,9 +6876,9 @@ def task_3() -> None:
 
 ---
 
-## E.14 Az F.14 feladatsor megoldása
+## F.14 Az E.14 feladatsor megoldása
 
-A feladat az F.14 szakaszban van; az adatfájl: `race_seasons.txt`.
+A feladat az E.14 szakaszban van; az adatfájl: `race_seasons.txt`.
 
 **A fájl eleje:**
 
@@ -5282,9 +7027,9 @@ def task_3() -> None:
 
 ---
 
-## E.15 Az F.15 feladatsor megoldása
+## F.15 Az E.15 feladatsor megoldása
 
-A feladat az F.15 szakaszban van; az adatfájl: `books.txt`.
+A feladat az E.15 szakaszban van; az adatfájl: `books.txt`.
 
 **A fájl eleje:**
 
@@ -5410,1749 +7155,4 @@ def task_3() -> None:
 
 - Az egész időt percben számoljuk: indulás éjfél óta eltelt percekben, plusz a menetidő. A nap 1440 perc, ezért a `% MINUTES_PER_DAY` maradék éjfél után újra 0-ról indul. Így egyetlen elágazás sem kell.
 - A pontozás sorrendje: előbb azt nézzük, talált-e, és csak utána, hogy dupla volt-e a dobás. Két egyforma kocka összege mindig páros, ezért a dupla dobás csak páros tippel ér pontot.
-- 3.5: ugyanaz a két lépés, mint az F.1 feladatsor 3.5 kérdésénél (E.1): a különböző szerzők listája, aztán szerzőnként megszámlálás. A feltétel most a számlálás **után** dönti el, kiírjuk-e a szerzőt.
-
----
-
-# F – Vizsgafeladat-gyűjtemény
-
-| | |
-|---|---|
-| **Témakör** | tizenöt teljes feladatsor az ágazati alapvizsga „Programozás Pythonban” feladatához, pontozással |
-| **Előfeltétel** | a jegyzet 12. fejezete |
-
-Minden feladatsor három részfeladatból áll, 8 + 14 + 18 ponttal, ahogy a vizsgán. Az **F.1–F.3** a jegyzet saját feladatsora. Az **F.4–F.15** az iskola 2021–2026-os vizsgáinak, próba- és pótvizsgáinak átdolgozott változata: a témák és a feladattípusok az eredeti lapokat követik, a szöveg, az adatok és a megoldások újak. Az ismétlődő feladatok helyén rokon témájú új feladat áll, így a tizenöt feladatsorban nincs két egyforma.
-
-**Hogyan használd?**
-
-1. Egy feladatsorra 60 percet szánj, óra mellett, segítség nélkül, a jegyzet 12.2 szakaszának munkamódszerével.
-2. Az adatfájlt (az F.3-hoz a `word_list.py`, az F.12-höz a `dishes.py` modult is) a `data` mappából másold a saját mappádba.
-3. Futtasd a programodat a minta kimenet bemeneteivel, utána a szövegben szereplő hibás esetekkel is. A véletlent használó feladatoknál a te számaid mások lesznek.
-4. Pontozd magad a táblázat szerint: egy sor pontja csak akkor jár, ha az a rész hibátlan. Ha a feladatlap nem kéri, hogy a kis- és nagybetű ne számítson, a pontos egyezést váró keresés is teljes értékű.
-5. Csak ezután nézd meg a megoldást az E függelékben. A számok párban járnak: az F.4 megoldása az E.4.
-
-**Milyen sorrendben?** Kezdd az egycsillagos feladatsorokkal (F.1, F.8, F.15), folytasd a kétcsillagosokkal, és hagyd a végére a háromcsillagosokat (F.9, F.13, F.14). A csillagok a tizenöt feladatsort egymáshoz mérik; a pontszám mindegyiknél 40.
-
-<!-- pdf-breakable -->
-| | 1. feladat | 2. feladat | 3. feladat | Nehézség | Eredete |
-|---|---|---|---|---|---|
-| **F.1** | egy autóút költsége | kő–papír–olló | egy futóverseny | ★ | a jegyzet feladatsora |
-| **F.2** | tanuló átlaga | jelszógeneráló | egy webáruház rendelései | ★★ | a jegyzet feladatsora |
-| **F.3** | egy mondat betűi | szókitaláló kapott modullal | egy repülőtér járatai | ★★ | a jegyzet feladatsora |
-| **F.4** | szöveg ismétlése | lottószelvény ellenőrzése | egy cég alkalmazottai | ★★ | 2021, próbavizsga |
-| **F.5** | papírhajtogatás | parkolóautomata | egy ital- és snackautomata készlete | ★★ | 2022. április, felmérés |
-| **F.6** | szöveg visszafelé | pizzarendelés | egy stúdió videojátékai | ★★ | 2022, alapvizsga (az A és a B lap összevonva) |
-| **F.7** | címke mondatból | tört egyszerűsítése | a Naprendszer holdjai | ★★ | 2022, pótvizsga |
-| **F.8** | hét többszörösei | csomag mérete és díja | egy kézilabdacsapat | ★ | 2023, próbavizsga |
-| **F.9** | betű keresése | véletlen háromszög | egy csillagvizsgáló naplója | ★★★ | 2023, alapvizsga |
-| **F.10** | testvérek kora | egy taxis napi elszámolása | társasjátékok | ★★ | 2023, pótvizsga |
-| **F.11** | a vagy az? | osztók és relatív prímek | egy gokartverseny | ★★ | 2023, második pótvizsga |
-| **F.12** | osztás maradékkal | vacsorasorsoló kapott modullal | a nyári paralimpiák | ★★ | 2024, alapvizsga |
-| **F.13** | ellenállások eredője | huszonegy kockával | filmek és műfajok | ★★★ | 2024, pótvizsga |
-| **F.14** | mérföld és sebességhatár | kódfejtő játék | egy autóverseny-sorozat bajnokai | ★★★ | 2025, alapvizsga |
-| **F.15** | busz érkezése | páros vagy páratlan? | könyvek | ★ | 2026, alapvizsga |
-
-A feladatsorok magázó szövegűek, ahogy a vizsgán. Ha a feladat egész számot kér, a jegyzet 7.5 feladatának `read_int()` függvényével a betűt is kivédheted, de csak akkor kötelező, ha a szöveg kéri.
-
----
-
-<!-- pdf-page-break -->
-
-## F.1 Kő–papír–olló, futóverseny
-
-*Eredete: a jegyzet saját feladatsora. Nehézség: ★*
-
-A megoldást az `exam_01.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérje be egy autóút hosszát kilométerben és az autó fogyasztását (liter/100 km); mindkét adat lehet tört szám. Írja ki, hány liter üzemanyag kell az úthoz (egy tizedesjegyre), és mennyibe kerül ez, ha egy liter üzemanyag ára 615 Ft (egész forintra).
-
-### 2. feladat (14 pont)
-
-Készítsen kő–papír–olló játékot, amelyben a felhasználó a gép ellen játszik.
-
-- A játékos minden körben beírja a választását: `kő`, `papír` vagy `olló`. Más választ a program nem fogad el, és újra kéri.
-- A gép véletlenszerűen választ a három lehetőség közül; a program kiírja a gép választását.
-- A kő üti az ollót, az olló a papírt, a papír a követ. Egyforma választásnál a kör döntetlen.
-- A program minden kör után kiírja a kör eredményét és az állást.
-- A játék addig tart, amíg valamelyik fél **három** kört meg nem nyer. A végén a program kiírja: `NYERTÉL!` vagy `VESZTETTÉL!`
-
-### 3. feladat (18 pont)
-
-Adott a `race.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy futóverseny eredményeit tartalmazza. Egy sor például:
-
-```text
-101;Kiss Dóra;ifjúsági;27.4
-```
-
-Az adatok jelentése: rajtszám; név; korcsoport; időeredmény percben.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány futó indult a versenyen?
-2. Ki nyerte a versenyt? Írja ki a nevét és az idejét.
-3. Írja ki az ifjúsági korcsoport indulóinak nevét.
-4. Kérjen be egy rajtszámot, és írja ki a versenyző nevét, korcsoportját és idejét. Ha nincs ilyen rajtszám, írja ki: `Nincs ilyen rajtszámú versenyző.`
-5. Írja ki korcsoportonként az indulók számát és az átlagidőt egy tizedesjegyre. Minden korcsoport egyszer szerepeljen.
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Távolság (km): «185»
-Fogyasztás (liter/100 km): «6.4»
-Szükséges üzemanyag: 11.8 liter
-Az út költsége: 7282 Ft
---- 2. feladat ---
-Kő, papír vagy olló? «kő»
-A gép választása: papír
-Ezt a kört a gép nyerte.
-Állás: te 0, a gép 1
-Kő, papír vagy olló? «papír»
-A gép választása: kő
-Ezt a kört te nyerted.
-Állás: te 1, a gép 1
-Kő, papír vagy olló? «olló»
-A gép választása: papír
-Ezt a kört te nyerted.
-Állás: te 2, a gép 1
-Kő, papír vagy olló? «kő»
-A gép választása: olló
-Ezt a kört te nyerted.
-Állás: te 3, a gép 1
-NYERTÉL!
---- 3. feladat ---
-#3.1: A versenyen 15 futó indult.
-#3.2: A győztes: Molnár Zsófia (21.9 perc)
-#3.3: Az ifjúsági korcsoport indulói:
-    - Kiss Dóra
-    - Tóth Lili
-    - Balogh Ádám
-    - Papp Zalán
-    - Hegedűs Noel
-#3.4: Rajtszám: «112»
-    Vincze Olivér, felnőtt, 23.0 perc
-#3.5: Korcsoportok és átlagidők:
-    - ifjúsági: 5 fő, 26.4 perc
-    - felnőtt: 6 fő, 24.5 perc
-    - szenior: 4 fő, 30.6 perc
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a két adat bekérése | 1 |
-| | átalakítás valós számmá | 1 |
-| | az üzemanyag mennyiségének helyes kiszámítása | 2 |
-| | a költség helyes kiszámítása | 2 |
-| | kiírás a kért kerekítéssel | 2 |
-| 2. | a gép véletlenszerű választása | 2 |
-| | a játékos választásának bekérése a cikluson belül | 1 |
-| | az érvénytelen választás elutasítása és újrakérése | 2 |
-| | a kör nyertesének helyes megállapítása, a döntetlennel együtt | 3 |
-| | a pontszámok nyilvántartása és kiírása körönként | 2 |
-| | a játék a harmadik megnyert körig tart | 2 |
-| | a `NYERTÉL!` vagy a `VESZTETTÉL!` felirat a megfelelő esetben | 2 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
-| | 3.1: az indulók száma | 1 |
-| | 3.2: a minimumkiválasztás logikája | 2 |
-| | 3.2: a név és az idő kiírása | 1 |
-| | 3.3: kiválogatás és felsorolás | 2 |
-| | 3.4: bekérés és keresés | 2 |
-| | 3.4: a „nincs ilyen” ág | 2 |
-| | 3.5: minden korcsoport egyszer szerepel | 2 |
-| | 3.5: létszám és átlagidő korcsoportonként | 2 |
-
-*Megoldás: E.1. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
-*Pythonosabban: D.15 (ez a harmadik részfeladat kétféle megoldásban).*
-
----
-
-<!-- pdf-page-break -->
-
-## F.2 Jelszógeneráló, webáruház
-
-*Eredete: a jegyzet saját feladatsora. Nehézség: ★★*
-
-A megoldást az `exam_02.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérje be egy tanuló nevét és három dolgozatjegyét. Írja ki a nevét és a jegyek átlagát két tizedesjegyre. A tanuló akkor teljesítette a tantárgyat, ha az átlaga legalább 2,50, **és** egyik dolgozata sem elégtelen. Írja ki: `A tantárgyat teljesítette.` vagy `A tantárgyat nem teljesítette.`
-
-### 2. feladat (14 pont)
-
-Készítsen jelszógeneráló programot.
-
-- A program kérje be a jelszó hosszát, amely 6 és 12 közötti egész szám lehet. Ha a felhasználó nem számot ír be, a program írja ki: `Számot adjon meg!`; ha a szám nem megfelelő: `A megadott hossz nem megfelelő!` A program mindkét esetben kérje újra a hosszt.
-- A jelszó az angol ábécé kisbetűiből és számjegyekből áll, véletlenszerűen választva. A jelszót saját függvény állítsa elő, amely a hosszt paraméterként kapja, és a jelszót adja vissza.
-- A jelszóban legalább egy számjegynek lennie kell. Ezt saját, logikai értéket visszaadó függvény ellenőrizze. Ha az elkészült jelszóban nincs számjegy, a program készítsen újat, amíg megfelelőt nem kap.
-- A program három jelszót írjon ki sorszámozva, mindegyik mellé azt is, hányadik próbálkozásra sikerült előállítani.
-
-### 3. feladat (18 pont)
-
-Adott az `orders.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy webáruház rendeléseit tartalmazza. Egy sor például:
-
-```text
-R-1001;2026-11-02;Győr;12 990 Ft;kártya
-```
-
-Az adatok jelentése: rendelésazonosító; a rendelés dátuma; a szállítás városa; a rendelés értéke; fizetési mód.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány rendelés szerepel az állományban?
-2. Mennyi a rendelések összértéke, és mennyi egy rendelés átlagos értéke egész forintra?
-3. Melyik a legnagyobb értékű rendelés? Írja ki az azonosítóját, a dátumát, a városát és az értékét.
-4. Kérjen be egy várost, és írja ki, hány rendelés érkezett onnan, és mennyi ezek összértéke. Ha a városból nem érkezett rendelés, írja ki: `Ebből a városból nem érkezett rendelés.`
-5. Írja a `big_orders.txt` fájlba a legalább 20 000 Ft értékű rendeléseket soronként `azonosító;város;érték` formában (az érték egész szám, pénznem nélkül), és írja ki a képernyőre, hány rendelés került a fájlba.
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-A tanuló neve: «Kiss Dóra»
-1. jegy: «4»
-2. jegy: «3»
-3. jegy: «2»
-Kiss Dóra átlaga: 3.00
-A tantárgyat teljesítette.
---- 2. feladat ---
-A jelszó hossza (6-12): «hat»
-Számot adjon meg!
-A jelszó hossza (6-12): «5»
-A megadott hossz nem megfelelő!
-A jelszó hossza (6-12): «6»
-1. jelszó: qnck1z (próbálkozások: 2)
-2. jelszó: 6x826r (próbálkozások: 1)
-3. jelszó: cbx3uy (próbálkozások: 1)
---- 3. feladat ---
-#3.1: A rendelések száma: 14
-#3.2: A bevétel összesen: 211060 Ft
-      Az átlagos rendelés: 15076 Ft
-#3.3: A legnagyobb rendelés: R-1012
-      2026-11-09, Budapest, 41200 Ft
-#3.4: Város: «Budapest»
-      6 rendelés, összesen 111050 Ft
-#3.5: 4 rendelés került a big_orders.txt fájlba.
-```
-
-A létrejött `big_orders.txt` tartalma:
-
-```text
-R-1003;Szeged;25990
-R-1005;Pécs;31500
-R-1010;Budapest;22750
-R-1012;Budapest;41200
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a név és a három jegy bekérése | 1 |
-| | a jegyek átalakítása egész számmá | 1 |
-| | az átlag helyes kiszámítása | 2 |
-| | az átlag kiírása két tizedesjegyre | 1 |
-| | az összetett feltétel helyes (átlag, és egyik jegy sem elégtelen) | 2 |
-| | a megfelelő szöveg kiírása | 1 |
-| 2. | a hossz bekérése | 1 |
-| | a nem szám bevitel elutasítása a kért üzenettel | 2 |
-| | a határon kívüli szám elutasítása, újrakérés | 2 |
-| | a jelszó előállítása saját függvénnyel, véletlen karakterekből | 3 |
-| | a számjegy meglétének ellenőrzése saját függvénnyel | 2 |
-| | újabb jelszó készítése, amíg nincs benne számjegy; a próbálkozások számolása | 2 |
-| | három jelszó kiírása sorszámozva | 2 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben; az érték számként | 2 |
-| | 3.1: a rendelések száma | 1 |
-| | 3.2: az összérték | 1 |
-| | 3.2: az átlag | 1 |
-| | 3.3: a maximumkiválasztás logikája | 2 |
-| | 3.3: a kért adatok kiírása | 1 |
-| | 3.4: bekérés, megszámlálás és összegzés | 2 |
-| | 3.4: a „nincs ilyen” ág | 2 |
-| | 3.5: a kiválogatás helyes | 2 |
-| | 3.5: a fájl létrejön a kért formában | 2 |
-
-*Megoldás: E.2. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.3 Szókitaláló, repülőjáratok
-
-*Eredete: a jegyzet saját feladatsora. Nehézség: ★★*
-
-A megoldást az `exam_03.py` fájlba készítse el. A 2. feladathoz a `word_list.py` modult készen kapja; a modult nem módosíthatja.
-
-### 1. feladat (8 pont)
-
-Kérjen be egy mondatot. Írja ki csupa nagybetűvel, majd írja ki, hány karakterből áll szóközök nélkül, és hány magánhangzó van benne (a kis- és a nagybetűs, az ékezetes és az ékezet nélküli magánhangzók egyaránt számítanak).
-
-### 2. feladat (14 pont)
-
-Készítsen szókitaláló játékot. A `word_list.py` modul `WORDS` listája tartalmazza a feladványokat; a listát importálással vegye át.
-
-- A játék három fordulóból áll. A program minden fordulóban véletlenszerűen választ egy szót.
-- A program a szóból először csak az első betűt mutatja, a többi helyén aláhúzásjel áll (például `v______`), és kiírja a szó hosszát. A szó megjelenítését saját függvény végezze.
-- A játékos fordulónként legfeljebb háromszor tippelhet. Minden hibás tipp után eggyel több betű látszik a szó elejéből.
-- Ha a játékos eltalálja a szót, a forduló véget ér, és pontot kap. Ha háromszor téved, a program kiírja a megfejtést.
-- A végén a program kiírja az eredményt (például `2 / 3`), és azt, hogy `NYERTÉL!` (legalább két pont) vagy `VESZTETTÉL!`
-
-### 3. feladat (18 pont)
-
-Adott a `flights.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy repülőtér egy napi induló járatait tartalmazza. Egy sor például:
-
-```text
-BP 2201;London;06:15;178;0
-```
-
-Az adatok jelentése: járatszám; célállomás; menetrend szerinti indulás (óra:perc); utasok száma; késés percben.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány járat indult a nap folyamán?
-2. Hány utas utazott összesen?
-3. Melyik járat késett a legtöbbet? Írja ki a járatszámát, a célállomását és a késését.
-4. A járatok hány százaléka indult pontosan (késés nélkül)? Az eredményt egy tizedesjegyre írja ki.
-5. Hány járat indult dél előtt (12:00 előtt)?
-6. Kérjen be egy célállomást, és írja ki az oda induló járatok indulási idejét és járatszámát. Ha oda nem indult járat, írja ki: `Erre a célállomásra nem indult járat.`
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Írjon be egy mondatot: «A programozás türelmet kíván.»
-A PROGRAMOZÁS TÜRELMET KÍVÁN.
-Karakterek száma szóközök nélkül: 26
-Magánhangzók száma: 10
---- 2. feladat ---
-1. forduló
-A szó: v______ (7 betű)
-1. tipp: «vonat»
-A szó: vá_____ (7 betű)
-2. tipp: «változó»
-Talált!
-2. forduló
-A szó: f___ (4 betű)
-1. tipp: «film»
-A szó: fá__ (4 betű)
-2. tipp: «fájl»
-Talált!
-3. forduló
-A szó: t_______ (8 betű)
-1. tipp: «telefon»
-A szó: te______ (8 betű)
-2. tipp: «televízió»
-A szó: ter_____ (8 betű)
-3. tipp: «termosz»
-Nem sikerült. A szó: terminál
-Eredmény: 2 / 3
-NYERTÉL!
---- 3. feladat ---
-#3.1: A járatok száma: 16
-#3.2: Az utasok száma összesen: 2701
-#3.3: A legtöbbet késő járat: BP 3214
-      Dublin, 65 perc
-#3.4: A járatok 50.0%-a indult pontosan.
-#3.5: Dél előtt 7 járat indult.
-#3.6: Célállomás: «London»
-      06:15 BP 2201
-      10:25 BP 4517
-      15:30 BP 2209
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a mondat bekérése | 1 |
-| | kiírás csupa nagybetűvel | 1 |
-| | a karakterek száma szóközök nélkül | 2 |
-| | a magánhangzók megszámlálása (kis- és nagybetű, ékezetes is) | 3 |
-| | a két szám kiírása | 1 |
-| 2. | a kapott modul importálása | 1 |
-| | véletlenszerű szóválasztás fordulónként | 1 |
-| | a szó rejtett megjelenítése saját függvénnyel | 3 |
-| | tipp bekérése, fordulónként legfeljebb három | 2 |
-| | hibás tipp után eggyel több betű látszik | 2 |
-| | találat esetén a forduló véget ér | 1 |
-| | a pontszám számolása három fordulón át | 2 |
-| | az eredmény és a `NYERTÉL!` vagy a `VESZTETTÉL!` felirat | 2 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben; az indulás órája számként is elérhető | 2 |
-| | 3.1: a járatok száma | 1 |
-| | 3.2: az utasok száma | 1 |
-| | 3.3: a maximumkiválasztás logikája | 2 |
-| | 3.3: a kért adatok kiírása | 1 |
-| | 3.4: a pontos járatok megszámlálása | 1 |
-| | 3.4: a százalék kiszámítása és kiírása | 1 |
-| | 3.5: megszámlálás az indulás órája alapján | 2 |
-| | 3.6: bekérés és felsorolás | 3 |
-| | 3.6: a „nincs ilyen” ág | 2 |
-
-*Megoldás: E.3. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.4 Lottószelvény, alkalmazottak
-
-*Eredete: 2021, próbavizsga. Nehézség: ★★*
-
-A megoldást az `exam_04.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérjen be egy szöveget és egy egész számot. Írja ki a szöveget csupa nagybetűvel, egy sorban, szóközzel elválasztva annyiszor, amennyi a megadott szám, majd írja ki azt is, hány karakterből áll az eredeti szöveg. Ha a szám nem pozitív, a program csak ennyit írjon ki: `A szám legyen pozitív!`
-
-### 2. feladat (14 pont)
-
-Készítsen programot, amely egy lottószelvényt ellenőriz. A játékos öt különböző számot jelöl meg 1 és 90 között.
-
-- A program kérje be az öt tippet. Ha a szám nem 1 és 90 közé esik, vagy már szerepelt a tippek között, írjon ki hibaüzenetet, és kérje be újra ugyanazt a tippet. (Feltételezheti, hogy a felhasználó mindig egész számot ír be.)
-- A bekérést saját függvény végezze, amely a tippek listáját adja vissza.
-- Egy másik függvény sorsoljon ki öt különböző számot 1 és 90 között, és növekvő sorrendben adja vissza őket.
-- Írjon függvényt, amely két listát kap, és a közös elemeik listáját adja vissza.
-- A program írja ki a nyerőszámokat, a találatok számát és az eltalált számokat. Ha nincs találat, az utóbbi helyett ezt írja ki: `Most nem nyert.`
-
-### 3. feladat (18 pont)
-
-Adott az `employees.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy nemzetközi cég alkalmazottainak adatait tartalmazza. Egy sor például:
-
-```text
-Lakatos Péter;$61200;1991;Hungary
-```
-
-Az adatok jelentése: név; éves jövedelem dollárban, előtte a pénznem jele; születési év; az ország, ahol dolgozik (angolul).
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre. Az életkort 2026-ra számolja, egy dollárt 340 forintnak vegyen.
-
-1. Hány alkalmazott adatai szerepelnek az állományban?
-2. Mennyi az alkalmazottak átlagos **havi** jövedelme egész dollárra?
-3. Hányan dolgoznak Magyarországon (`Hungary`)?
-4. Ki a legfiatalabb alkalmazott? Írja ki a nevét és a születési évét.
-5. Kérjen be egy nevet, és írja ki az alkalmazott életkorát, országát és havi jövedelmét egész forintra. Ha nincs ilyen nevű alkalmazott, írja ki: `Nincs ilyen nevű alkalmazott.`
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Szöveg: «Hajrá»
-Hányszor írja ki a program? «3»
-HAJRÁ HAJRÁ HAJRÁ
-A szöveg hossza: 5 karakter
---- 2. feladat ---
-1. tipp: «33»
-2. tipp: «95»
-A szám 1 és 90 közé essen!
-2. tipp: «33»
-Ezt a számot már megadta!
-2. tipp: «84»
-3. tipp: «12»
-4. tipp: «48»
-5. tipp: «90»
-A nyerőszámok:
-    33
-    46
-    80
-    84
-    89
-Találatok száma: 2
-Az eltalált számok:
-    33
-    84
---- 3. feladat ---
-#3.1: Az alkalmazottak száma: 18
-#3.2: Az átlagos havi jövedelem: $6111
-#3.3: Magyarországon dolgozik: 7 fő
-#3.4: A legfiatalabb: Luca Moretti (2002)
-#3.5: Név: «Hajdu Eszter»
-      37 éves, Hungary, havonta 2094400 Ft
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a szöveg és a szám bekérése, a szám átalakítása | 2 |
-| | a nem pozitív szám kezelése | 2 |
-| | kiírás a megadott számszor, egy sorban, nagybetűvel | 3 |
-| | a szöveg hossza | 1 |
-| 2. | öt tipp bekérése saját függvénnyel, listába | 2 |
-| | a határon kívüli szám elutasítása, újrakérés | 2 |
-| | az ismétlődő szám elutasítása, újrakérés | 2 |
-| | öt különböző szám sorsolása saját függvénnyel | 3 |
-| | a nyerőszámok növekvő sorrendben | 1 |
-| | a közös elemek listája saját függvénnyel | 2 |
-| | a találatok kiírása, a „nem nyert” ággal együtt | 2 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben; a jövedelem számként | 2 |
-| | 3.1: az alkalmazottak száma | 1 |
-| | 3.2: az összegzés és az átlag | 2 |
-| | 3.2: átszámítás hónapra, kerekítés | 1 |
-| | 3.3: megszámlálás | 2 |
-| | 3.4: a legfiatalabb megkeresése | 2 |
-| | 3.4: a név és az év kiírása | 1 |
-| | 3.5: bekérés és keresés | 2 |
-| | 3.5: életkor, ország, jövedelem forintban | 1 |
-| | 3.5: a „nincs ilyen” ág | 2 |
-
-*Megoldás: E.4. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.5 Parkolóautomata, snackautomata
-
-*Eredete: 2022. április, felmérés. Nehézség: ★★*
-
-A megoldást az `exam_05.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Egy 0,1 mm vastag papírlapot többször félbehajtunk; minden hajtás megduplázza a vastagságát. Kérje be a hajtások számát, és írja ki minden hajtás után a vastagságot milliméterben egy tizedesjegyre, a végén pedig a végső vastagságot centiméterben két tizedesjegyre. (Feltételezheti, hogy a felhasználó pozitív egész számot ír be.)
-
-### 2. feladat (14 pont)
-
-Készítsen programot, amely egy parkolóautomatát utánoz.
-
-- A program kérje be a parkolás idejét percben. Ha a szám nem pozitív, írja ki: `Pozitív számot adjon meg!`, és kérje be újra.
-- A parkolás díja **minden megkezdett óráért** 450 Ft: 60 percig 450 Ft, 61 perctől 900 Ft. A díjat saját függvény számolja ki, amely a perceket kapja paraméterként.
-- Ezután a felhasználó egyenként dobja be az érméket. Az automata 10, 20, 50, 100 és 200 forintos érmét fogad el; más értéknél írja ki: `Ilyen érmét az automata nem fogad el.`
-- Minden elfogadott érme után írja ki, mennyi van még hátra, amíg az összeg el nem éri a díjat.
-- A végén írja ki az elfogadott érmék számát és a visszajárót. Ha nincs visszajáró, ezt írja ki: `Nincs visszajáró.`
-
-### 3. feladat (18 pont)
-
-Adott a `vending.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy ital- és snackautomata kínálatát tartalmazza. Egy sor például:
-
-```text
-A1;ásványvíz;500 ml;290;7
-```
-
-Az adatok jelentése: a termék kódja; neve; kiszerelése (szám, szóköz, mértékegység: `ml` vagy `g`); ára forintban; hány darab van még belőle az automatában.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány féle termék szerepel a kínálatban?
-2. Melyik a legolcsóbb termék? Írja ki a nevét és az árát.
-3. Összesen hány liter ital van még az automatában? Italnak az számít, amelynek a kiszerelését ml-ben adják meg. Az eredményt két tizedesjegyre írja ki.
-4. Feltöltéskor minden termékből 12 darab volt az automatában, és a pénztárolót kiürítették. Mennyi pénz gyűlt össze azóta?
-5. Kérjen be egy kódot, és írja ki a termék nevét és árát. Ha a termékből már nincs, az ár helyett az `elfogyott` szó álljon; ha nincs ilyen kód, írja ki: `Nincs ilyen kódú termék.`
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Hajtások száma: «5»
-1. hajtás: 0.2 mm
-2. hajtás: 0.4 mm
-3. hajtás: 0.8 mm
-4. hajtás: 1.6 mm
-5. hajtás: 3.2 mm
-A végső vastagság: 0.32 cm
---- 2. feladat ---
-Parkolás (perc): «0»
-Pozitív számot adjon meg!
-Parkolás (perc): «95»
-Fizetendő: 900 Ft
-Érme: «200»
-Hátravan: 700 Ft
-Érme: «5»
-Ilyen érmét az automata nem fogad el.
-Érme: «200»
-Hátravan: 500 Ft
-Érme: «200»
-Hátravan: 300 Ft
-Érme: «200»
-Hátravan: 100 Ft
-Érme: «200»
-Bedobott érmék száma: 5
-Visszajáró: 100 Ft
---- 3. feladat ---
-#3.1: Az automatában 14 féle termék kapható.
-#3.2: A legolcsóbb: müzliszelet (240 Ft)
-#3.3: Az italok mennyisége: 10.22 liter
-#3.4: A bevétel a feltöltés óta: 42640 Ft
-#3.5: Kód: «C2»
-      mogyorós keksz: elfogyott
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a hajtások számának bekérése, átalakítása | 1 |
-| | ismétlés a megadott számszor | 2 |
-| | a vastagság helyes kiszámítása hajtásonként | 2 |
-| | a hajtások sorszámozott kiírása egy tizedesjegyre | 2 |
-| | a végső vastagság centiméterben | 1 |
-| 2. | az idő bekérése, a nem pozitív szám elutasítása | 2 |
-| | a díj kiszámítása saját függvénnyel | 1 |
-| | a megkezdett óra helyes kezelése (60 és 61 perc) | 2 |
-| | az érmék bekérése, amíg az összeg el nem éri a díjat | 2 |
-| | az ismeretlen érme elutasítása | 2 |
-| | a hátralévő összeg kiírása | 1 |
-| | az elfogadott érmék számlálása | 1 |
-| | a visszajáró, illetve a „nincs visszajáró” ág | 3 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben | 1 |
-| | a kiszerelés szétbontása számra és mértékegységre | 2 |
-| | 3.1: a termékek száma | 1 |
-| | 3.2: a minimumkiválasztás | 2 |
-| | 3.2: a név és az ár kiírása | 1 |
-| | 3.3: feltételes összegzés (csak az italok) | 2 |
-| | 3.3: átváltás literre | 1 |
-| | 3.4: az eladott darabok és a bevétel | 2 |
-| | 3.5: bekérés és keresés | 2 |
-| | 3.5: az „elfogyott” ág | 1 |
-| | 3.5: a „nincs ilyen” ág | 1 |
-
-*Megoldás: E.5. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.6 Pizzarendelés, videojátékok
-
-*Eredete: 2022, alapvizsga (az A és a B lap összevonva). Nehézség: ★★*
-
-A megoldást az `exam_06.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérjen be egy legalább 9 karakterből álló szöveget. Ha a szöveg elég hosszú, írja ki visszafelé, csupa kisbetűvel. Ha rövidebb, a program írja ki, hány karakter hiányzik.
-
-### 2. feladat (14 pont)
-
-Készítsen programot, amely egy pizzéria rendelésfelvevőjét utánozza. A kínálat: margherita 2390 Ft, sonkás 2790 Ft, négysajtos 3190 Ft, vegetáriánus 2890 Ft.
-
-- A program először írja ki az étlapot. A neveket és az árakat listákban tárolja, és az étlapot ciklussal írja ki.
-- Kérje be, melyik pizzát kéri a vevő. A kis- és a nagybetű ne számítson. Ha nincs ilyen pizza, írja ki: `Ilyen pizzánk nincs.` Az árat saját függvény keresse meg a név alapján.
-- Ha van ilyen pizza, kérje be a darabszámot is. Nem pozitív darabszámot ne fogadjon el. Írja ki az eddigi végösszeget.
-- Minden tétel után kérdezze meg: `Kér még valamit?` Csak az `igen` és a `nem` választ fogadja el, másra kérdezzen újra.
-- A végén írja ki a kiszállítás díját és a fizetendő összeget. A kiszállítás 690 Ft, 8000 Ft-os rendeléstől ingyenes. Ha a vevő semmit sem rendelt, csak ezt írja ki: `Nem rendelt semmit.`
-
-### 3. feladat (18 pont)
-
-Adott a `video_games.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy kitalált stúdió játékainak adatait tartalmazza. Egy sor például:
-
-```text
-Csillagőrség;1;2012-05-18;12;31
-```
-
-Az adatok jelentése: cím; a stúdió hányadik korszakában készült (1–3); a megjelenés dátuma; a fejlesztés költsége millió dollárban; a bevétel millió dollárban.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány játékot adott ki a stúdió?
-2. Mennyi egy játék átlagos költsége? Az eredményt millió dollárban, két tizedesjegyre írja ki.
-3. Melyik játék térült meg a legjobban, vagyis melyiknél a legnagyobb a bevétel és a költség hányadosa? Írja ki a címét és a hányadost egy tizedesjegyre.
-4. Hány játék volt veszteséges (a bevétele kisebb volt a költségénél)?
-5. Kérjen be egy évszámot, és írja ki az abban az évben megjelent játékok címét és dátumát. Ha nem volt ilyen, írja ki: `Ebben az évben nem jelent meg játék.`
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Legalább 9 karakteres szöveg: «Programozás»
-Visszafelé: sázomargorp
---- 2. feladat ---
-Étlap:
-    margherita: 2390 Ft
-    sonkás: 2790 Ft
-    négysajtos: 3190 Ft
-    vegetáriánus: 2890 Ft
-Melyik pizzát kéri? «margherita»
-Hány darabot? «0»
-Pozitív számot adjon meg!
-Hány darabot? «1»
-Eddig összesen: 2390 Ft
-Kér még valamit? «talán»
-Igennel vagy nemmel válaszoljon!
-Kér még valamit? «igen»
-Melyik pizzát kéri? «hawaii»
-Ilyen pizzánk nincs.
-Kér még valamit? «igen»
-Melyik pizzát kéri? «sonkás»
-Hány darabot? «2»
-Eddig összesen: 7970 Ft
-Kér még valamit? «nem»
-Kiszállítás: 690 Ft
-Fizetendő: 8660 Ft
---- 3. feladat ---
-#3.1: A stúdió játékainak száma: 15
-#3.2: Az átlagos költség: 13.40 millió dollár
-#3.3: A legjobban megtérülő játék: A lámpagyújtó
-      A bevétel és a költség aránya: 9.0
-#3.4: Veszteséges játékok száma: 4
-#3.5: Év: «2021»
-      - Kertvárosi legendák (2021-05-07)
-      - A lámpagyújtó 2 (2021-11-19)
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a szöveg bekérése | 1 |
-| | a hossz vizsgálata, a 9 karakteres határ helyes | 2 |
-| | megfordítás | 2 |
-| | kisbetűssé alakítás | 1 |
-| | rövid szövegnél a hiányzó karakterek száma | 2 |
-| 2. | az étlap kiírása listákból, ciklussal | 2 |
-| | a pizza bekérése, a kis- és nagybetű nem számít | 1 |
-| | az ár megkeresése saját függvénnyel | 2 |
-| | az ismeretlen pizza kezelése | 1 |
-| | a darabszám bekérése, a nem pozitív elutasítása | 2 |
-| | a végösszeg gyűjtése és kiírása | 1 |
-| | ismétlés a „nem” válaszig, más válasz elutasítása | 2 |
-| | a kiszállítás díja és a fizetendő összeg | 2 |
-| | az üres rendelés kezelése | 1 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
-| | 3.1: a játékok száma | 1 |
-| | 3.2: az összegzés és az átlag | 2 |
-| | 3.2: kiírás két tizedesjegyre | 1 |
-| | 3.3: a hányados kiszámítása és a legnagyobb megkeresése | 2 |
-| | 3.3: a cím és a hányados kiírása | 1 |
-| | 3.4: megszámlálás | 2 |
-| | 3.5: az év kinyerése a dátumból | 1 |
-| | 3.5: bekérés és kiválogatás | 2 |
-| | 3.5: a „nincs ilyen” ág | 2 |
-
-*Megoldás: E.6. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.7 Törtek egyszerűsítése, a Naprendszer holdjai
-
-*Eredete: 2022, pótvizsga. Nehézség: ★★*
-
-A megoldást az `exam_07.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérjen be egy rövid mondatot, és készítsen belőle címkét (hashtaget): a szövegből hagyja el a szóközöket, alakítsa csupa kisbetűssé, és tegyen elé `#` jelet. Írja ki a címkét és a hosszát (a `#` jel is számít). Ha a címke 20 karakternél hosszabb, írja ki: `Túl hosszú!`, különben: `Megfelelő hosszúságú.`
-
-### 2. feladat (14 pont)
-
-Készítsen programot, amely egy törtet egyszerűsít.
-
-- A program kérje be a számlálót és a nevezőt. Mindkettő csak pozitív egész szám lehet: ha a szám nem pozitív, írja ki: `Pozitív egész számot adjon meg!`, és kérje be újra. A bekérést saját függvény végezze, amelyet mindkét számhoz használ.
-- Írjon függvényt, amely két pozitív egész szám legnagyobb közös osztóját adja vissza.
-- A program írja ki a legnagyobb közös osztót és az egyszerűsített törtet. Ha a legnagyobb közös osztó 1, ezt írja ki: `A tört nem egyszerűsíthető.`
-- Végül írja ki a tört értékét a három eset szerint: ha egész szám, magát a számot; ha 1-nél nagyobb, vegyes számként (például `3 egész 1/2`); ha 1-nél kisebb, ezt: `A tört értéke kisebb 1-nél.`
-
-### 3. feladat (18 pont)
-
-Adott a `moons.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely a Naprendszer néhány holdjának adatait tartalmazza. Egy sor például:
-
-```text
-Titan;Szaturnusz;1655;5150
-```
-
-Az adatok jelentése: a hold neve; a bolygó, amely körül kering; a felfedezés éve; az átmérő kilométerben (kerekített érték).
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány hold adatai szerepelnek az állományban?
-2. Melyik a legkisebb hold? Írja ki a nevét és az átmérőjét.
-3. Hány holdat fedeztek fel a 19. században (1801 és 1900 között, a határokat is beleértve)?
-4. Kérje be egy hold nevét, és írja ki a bolygóját, a felfedezése évét és az átmérőjét. Ha nincs ilyen nevű hold a fájlban, írja ki: `Nincs ilyen nevű hold a fájlban.`
-5. Írja ki bolygónként a fájlban szereplő holdak számát. Minden bolygó egyszer szerepeljen.
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Írjon be egy rövid mondatot: «Süt a nap»
-A címke: #sütanap
-A hossza: 8 karakter
-Megfelelő hosszúságú.
---- 2. feladat ---
-Számláló: «0»
-Pozitív egész számot adjon meg!
-Számláló: «42»
-Nevező: «12»
-Legnagyobb közös osztó: 6
-Egyszerűsítve: 7/2
-Vegyes számként: 3 egész 1/2
---- 3. feladat ---
-#3.1: A fájlban 22 hold adatai szerepelnek.
-#3.2: A legkisebb: Deimos (13 km)
-#3.3: A 19. században felfedezett holdak száma: 6
-#3.4: A hold neve: «Titan»
-      Bolygó: Szaturnusz
-      Felfedezés: 1655
-      Átmérő: 5150 km
-#3.5: Holdak bolygónként:
-      - Mars: 2
-      - Jupiter: 5
-      - Szaturnusz: 7
-      - Uránusz: 5
-      - Neptunusz: 3
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a mondat bekérése | 1 |
-| | a szóközök elhagyása | 2 |
-| | kisbetűssé alakítás, a # jel elé fűzése | 2 |
-| | a hossz kiírása | 1 |
-| | a 20 karakteres határ helyes vizsgálata, a két üzenet | 2 |
-| 2. | a két szám bekérése saját függvénnyel | 2 |
-| | a nem pozitív szám elutasítása, újrakérés | 2 |
-| | a legnagyobb közös osztó saját függvénnyel | 3 |
-| | az egyszerűsített tört | 2 |
-| | a „nem egyszerűsíthető” ág | 1 |
-| | az egész érték felismerése | 1 |
-| | a vegyes szám helyes kiszámítása és kiírása | 2 |
-| | az 1-nél kisebb tört ága | 1 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
-| | 3.1: a holdak száma | 1 |
-| | 3.2: a minimumkiválasztás | 2 |
-| | 3.2: a név és az átmérő kiírása | 1 |
-| | 3.3: megszámlálás összetett feltétellel | 2 |
-| | 3.4: bekérés és keresés | 2 |
-| | 3.4: a három adat kiírása | 1 |
-| | 3.4: a „nincs ilyen” ág | 1 |
-| | 3.5: minden bolygó egyszer szerepel | 2 |
-| | 3.5: a holdak száma bolygónként | 2 |
-
-*Megoldás: E.7. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.8 Csomagautomata, kézilabdacsapat
-
-*Eredete: 2023, próbavizsga. Nehézség: ★*
-
-A megoldást az `exam_08.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérjen be két egész számot. Írja ki külön sorokba növekvő sorrendben a két szám közötti összes 7-tel osztható számot (a két határ is beletartozik), majd írja ki, hány ilyen szám van. A program akkor is működjön, ha a felhasználó a nagyobb számot adja meg előbb.
-
-### 2. feladat (14 pont)
-
-Készítsen programot, amely egy téglatest alakú csomag adatait számolja ki, mielőtt a csomagot automatában feladják.
-
-- A program kérje be a csomag hosszúságát, szélességét és magasságát centiméterben; mindhárom lehet tört szám is. Ha a megadott szám nem pozitív, írja ki: `Pozitív számot adjon meg!`, és kérje be újra.
-- Írja ki a csomag térfogatát literben, egy tizedesjegyre (1 liter = 1000 cm³), és a felszínét négyzetméterben, két tizedesjegyre (1 m² = 10 000 cm²).
-- Írjon függvényt, amely a három él közül a leghosszabbat adja vissza.
-- A méretet és a díjat a leghosszabb él dönti el az alábbi táblázat szerint. 100 cm felett a program ezt írja ki: `A csomag túl nagy, automatában nem adható fel.`
-
-| A leghosszabb él | Méret | Díj |
-|---|---|---|
-| legfeljebb 35 cm | S | 1290 Ft |
-| legfeljebb 60 cm | M | 1690 Ft |
-| legfeljebb 100 cm | L | 2290 Ft |
-
-### 3. feladat (18 pont)
-
-Adott a `handball_team.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy kitalált kézilabdacsapat játékosainak adatait tartalmazza. Egy sor például:
-
-```text
-3;Bíró Marcell;szélső;2001;48
-```
-
-Az adatok jelentése: mezszám; név; poszt; születési év; a szezonban dobott gólok száma.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre. Az életkort 2026-ra számolja.
-
-1. Hány játékosa van a csapatnak?
-2. Mennyi a játékosok átlagéletkora egy tizedesjegyre?
-3. Ki a legidősebb játékos? Írja ki a nevét és az életkorát.
-4. A játékosok hány százaléka átlövő? Az eredményt egy tizedesjegyre írja ki.
-5. Kérjen be egy posztot, és írja ki az ott játszók mezszámát, nevét és góljainak számát. Ha ilyen poszton senki sem játszik, írja ki: `Ezen a poszton nem játszik senki.`
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Első szám: «40»
-Második szám: «15»
-21
-28
-35
-A 7 többszöröseinek száma: 3
---- 2. feladat ---
-Hosszúság (cm): «42»
-Szélesség (cm): «0»
-Pozitív számot adjon meg!
-Szélesség (cm): «30»
-Magasság (cm): «25»
-Térfogat: 31.5 liter
-Felszín: 0.61 négyzetméter
-Méret: M, díj: 1690 Ft
---- 3. feladat ---
-#3.1: A csapat létszáma: 14 fő
-#3.2: Az átlagéletkor: 27.7 év
-#3.3: A legidősebb játékos: Bakos Gergő (37 éves)
-#3.4: A játékosok 28.6%-a átlövő.
-#3.5: Poszt: «szélső»
-      3. Bíró Marcell, 48 gól
-      11. Szűcs Márton, 71 gól
-      17. Dudás Levente, 23 gól
-      27. Gál Nándor, 52 gól
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a két szám bekérése, átalakítása | 1 |
-| | a fordított sorrend kezelése | 2 |
-| | a tartomány bejárása, mindkét határ beletartozik | 2 |
-| | az oszthatóság vizsgálata, kiírás | 2 |
-| | a darabszám | 1 |
-| 2. | a három él bekérése valós számként | 1 |
-| | a nem pozitív szám elutasítása, újrakérés | 2 |
-| | a térfogat helyes kiszámítása | 1 |
-| | a felszín helyes kiszámítása | 2 |
-| | a mértékegységek átváltása, kerekítés | 2 |
-| | a leghosszabb él saját függvénnyel | 2 |
-| | a méret és a díj helyes, a határokon is | 3 |
-| | a túl nagy csomag ága | 1 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
-| | 3.1: a játékosok száma | 1 |
-| | 3.2: az életkorok összegzése és az átlag | 2 |
-| | 3.2: kiírás egy tizedesjegyre | 1 |
-| | 3.3: a legidősebb megkeresése | 2 |
-| | 3.3: a név és az életkor kiírása | 1 |
-| | 3.4: megszámlálás | 1 |
-| | 3.4: a százalék kiszámítása és kiírása | 2 |
-| | 3.5: bekérés és kiválogatás | 2 |
-| | 3.5: a „nincs ilyen” ág | 2 |
-
-*Megoldás: E.8. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.9 Véletlen háromszög, csillagászati napló
-
-*Eredete: 2023, alapvizsga. Nehézség: ★★★*
-
-A megoldást az `exam_09.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérjen be egy szöveget és egy betűt. Írja ki, hányszor szerepel a betű a szövegben, és hányadik karakter az első előfordulása (a szöveg első karaktere az 1.). A kis- és a nagybetű ne számítson, az `a` és az `á` viszont két külön betű. Ha a betű nem szerepel a szövegben, a program ezt írja ki: `Ez a betű nem szerepel a szövegben.`
-
-### 2. feladat (14 pont)
-
-Készítsen programot, amely véletlen oldalhosszakból próbál háromszöget összeállítani.
-
-- A program sorsoljon három egész számot 1 és 10 között: ezek a háromszög oldalai. Három szakaszból akkor lesz háromszög, ha bármelyik kettő összege nagyobb a harmadiknál. Ezt saját, logikai értéket visszaadó függvény döntse el.
-- Ha a három szakaszból nem lesz háromszög, a program írja ki a három számot azzal, hogy ebből nem lesz háromszög, és sorsoljon újakat, amíg háromszöget nem kap. A végén írja ki, hányadik próbálkozásra sikerült.
-- Írja ki, milyen a háromszög: `Egyenlő oldalú.`, `Egyenlő szárú.` (pontosan két oldala egyenlő) vagy `Általános.`
-- Ha a háromszög derékszögű, ezt is írja ki. A háromszög akkor derékszögű, ha két oldal négyzetének összege egyenlő a harmadik négyzetével. Ezt is saját függvény döntse el; figyeljen arra, hogy bármelyik oldal lehet a leghosszabb.
-- Írja ki a kerületet és két tizedesjegyre a területet. A terület (Hérón-képlet): √(s · (s − a) · (s − b) · (s − c)), ahol *s* a kerület fele.
-
-### 3. feladat (18 pont)
-
-Adott az `observations.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy csillagvizsgáló megfigyelési naplóját tartalmazza. Egy sor például:
-
-```text
-2026-01-08;Jupiter;bolygó;55;4
-```
-
-Az adatok jelentése: dátum; a megfigyelt égitest; az égitest fajtája; a megfigyelés ideje percben; a láthatóság 1-től 5-ig (az 5 a legjobb).
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány megfigyelés szerepel a naplóban?
-2. Mennyi ideig tartott átlagosan egy megfigyelés? Az eredményt egy tizedesjegyre írja ki.
-3. Melyik volt a leghosszabb megfigyelés? Írja ki az égitest nevét, a dátumot és az időtartamot.
-4. Kérje be egy égitest nevét, és írja ki, hány alkalommal és összesen hány percig figyelték meg. A kis- és a nagybetű ne számítson. Ha nem figyelték meg, írja ki: `Ezt az égitestet nem figyelték meg.`
-5. Írja a `best_nights.txt` fájlba az 5-ös láthatóságú megfigyeléseket soronként `dátum;égitest` formában, és írja ki a képernyőre, hány sor került a fájlba.
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Szöveg: «Kakaós csiga»
-Keresett betű: «a»
-Előfordulások száma: 3
-Az első előfordulás helye: 2. karakter
---- 2. feladat ---
-8, 2, 3: ebből nem lesz háromszög
-7, 4, 3: ebből nem lesz háromszög
-8, 10, 6: ez háromszög
-Próbálkozások száma: 3
-Általános.
-Derékszögű.
-Kerület: 24
-Terület: 24.00
---- 3. feladat ---
-#3.1: A megfigyelések száma: 15
-#3.2: Az átlagos időtartam: 55.3 perc
-#3.3: A leghosszabb: Örvény-galaxis
-      2026-04-11, 110 perc
-#3.4: Égitest: «Orion-köd»
-      2 alkalom, összesen 150 perc
-#3.5: 5 sor került a best_nights.txt fájlba.
-```
-
-A létrejött `best_nights.txt` tartalma:
-
-```text
-2026-01-08;Orion-köd
-2026-01-19;Hold
-2026-02-03;Jupiter
-2026-02-17;Fiastyúk
-2026-05-02;Herkules-halmaz
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a szöveg és a betű bekérése | 1 |
-| | a kis- és nagybetű nem számít | 1 |
-| | a betű előfordulásainak megszámlálása | 2 |
-| | az első előfordulás helye, 1-től számozva | 2 |
-| | a „nem szerepel” ág | 2 |
-| 2. | három véletlen szám 1 és 10 között | 1 |
-| | a háromszög-feltétel saját függvénnyel | 2 |
-| | ismétlés, amíg háromszög nem lesz | 2 |
-| | a sikertelen próbálkozások kiírása, számlálás | 2 |
-| | a három fajta helyes megkülönböztetése | 3 |
-| | a derékszögű háromszög saját függvénnyel, mindhárom esetre | 2 |
-| | a kerület és a terület | 2 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
-| | 3.1: a megfigyelések száma | 1 |
-| | 3.2: az összegzés és az átlag | 2 |
-| | 3.3: a maximumkiválasztás | 2 |
-| | 3.3: a három adat kiírása | 1 |
-| | 3.4: bekérés, megszámlálás és összegzés | 2 |
-| | 3.4: a „nem figyelték meg” ág | 2 |
-| | 3.5: a kiválogatás helyes, a darabszám kiírása | 2 |
-| | 3.5: a fájl létrejön a kért formában | 2 |
-
-*Megoldás: E.9. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.10 Taxis műszak, társasjátékok
-
-*Eredete: 2023, pótvizsga. Nehézség: ★★*
-
-A megoldást az `exam_10.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérje be két testvér születési évét. Írja ki, hány évesek lesznek 2026-ban, majd azt, melyik testvér az idősebb, és hány évvel. Ha ugyanabban az évben születtek, ezt írja ki: `A testvérek ugyanabban az évben születtek.` Ha bármelyik évszám nagyobb 2026-nál, a program csak ennyit írjon ki: `Hibás adat!`
-
-### 2. feladat (14 pont)
-
-Készítsen programot, amely egy taxis napi elszámolását végzi. Egy fuvar díja 1100 Ft alapdíjból és kilométerenként 440 Ft-ból áll. Az autó 100 kilométeren 6,5 liter benzint fogyaszt, egy liter ára 610 Ft.
-
-- A program egymás után kérje be a fuvarok távolságát kilométerben (lehet tört szám is). A bevitel végét a 0 jelzi. Negatív számra a program írja ki: `A távolság nem lehet negatív!`, és ne vegye figyelembe.
-- Minden fuvar után írja ki a fuvar díját egész forintra. A díjat saját függvény számolja ki a távolságból.
-- A műszak végén írja ki a fuvarok számát, a leghosszabb fuvar hosszát egy tizedesjegyre, a bevételt, a benzin költségét és az eredményt (a bevétel és a költség különbségét) egész forintra. A benzin költségét is saját függvény számolja ki. (Az utas nélkül megtett úttal nem kell foglalkozni.)
-- Ha egyetlen fuvar sem volt, a program csak ennyit írjon ki: `Ma nem volt fuvar.`
-
-### 3. feladat (18 pont)
-
-Adott a `board_games.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy játékbolt társasjátékait tartalmazza. Egy sor például:
-
-```text
-Sárkányhegy;2;4;45;8990
-```
-
-Az adatok jelentése: a játék neve; a játékosok legkisebb és legnagyobb száma; egy játszma ideje percben; ár forintban.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány társasjáték van a kínálatban?
-2. Mennyi a játékok átlagos ára egész forintra?
-3. Melyik játék tart a legtovább? Írja ki a nevét, a játszma idejét és az árát.
-4. Kérje be a játékosok számát, és írja ki, hány játékkal játszhatnak ennyien.
-5. Kérjen be egy összeget, és sorolja fel azokat a játékokat, amelyek ennyiből megvehetők (egy játékból egy darab), az árukkal együtt. Ha egy sem, írja ki: `Ennyi pénzből egyik játék sem vehető meg.`
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Az első testvér születési éve: «2004»
-A második testvér születési éve: «2009»
-Életkoruk: 22 és 17 év
-Az első testvér 5 évvel idősebb.
---- 2. feladat ---
-Távolság (km): «12.5»
-A fuvar díja: 6600 Ft
-Távolság (km): «-3»
-A távolság nem lehet negatív!
-Távolság (km): «38»
-A fuvar díja: 17820 Ft
-Távolság (km): «7.4»
-A fuvar díja: 4356 Ft
-Távolság (km): «0»
-Fuvarok száma: 3
-A leghosszabb fuvar: 38.0 km
-Bevétel: 28776 Ft
-Üzemanyagköltség: 2296 Ft
-Eredmény: 26480 Ft
---- 3. feladat ---
-#3.1: A kínálatban 12 társasjáték van.
-#3.2: Az átlagos ár: 8765 Ft
-#3.3: A leghosszabb játék: Holdfény kolónia
-      120 perc, 18990 Ft
-#3.4: Játékosok száma: «6»
-      Ennyien 5 játékkal játszhatnak.
-#3.5: Keret (Ft): «5000»
-      - Kamrapolc (3490 Ft)
-      - Hódok háza (4290 Ft)
-      - Méhkirálynő (4990 Ft)
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a két év bekérése, átalakítása | 1 |
-| | a hibás adat kezelése | 2 |
-| | a két életkor | 1 |
-| | az idősebb testvér és a különbség | 3 |
-| | az egyenlő évek ága | 1 |
-| 2. | a távolságok bekérése a 0 végjelig | 2 |
-| | a negatív távolság kihagyása | 2 |
-| | a fuvar díja saját függvénnyel | 2 |
-| | a fuvarok számlálása | 1 |
-| | a leghosszabb fuvar | 2 |
-| | a bevétel összegzése | 1 |
-| | a benzin költsége saját függvénnyel | 2 |
-| | az eredmény, kerekített kiírás | 1 |
-| | a „nem volt fuvar” ág | 1 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
-| | 3.1: a játékok száma | 1 |
-| | 3.2: az összegzés és az átlag | 2 |
-| | 3.3: a maximumkiválasztás | 2 |
-| | 3.3: a három adat kiírása | 1 |
-| | 3.4: bekérés, megszámlálás mindkét határ figyelésével | 4 |
-| | 3.5: bekérés és kiválogatás | 2 |
-| | 3.5: a „nem vehető meg” ág | 2 |
-
-*Megoldás: E.10. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.11 Relatív prímek, gokartverseny
-
-*Eredete: 2023, második pótvizsga. Nehézség: ★★*
-
-A megoldást az `exam_11.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérjen be egy magyar főnevet, és írja ki kisbetűvel, a megfelelő határozott névelővel. A névelő magánhangzóval kezdődő szó előtt `az`, mássalhangzóval kezdődő szó előtt `a`. Az ékezetes magánhangzókra is figyeljen. Ha a felhasználó semmit sem írt be, a program ezt írja ki: `Nem írt be semmit.`
-
-### 2. feladat (14 pont)
-
-Két pozitív egész szám akkor **relatív prím**, ha az 1-en kívül nincs közös osztójuk.
-
-- Kérjen be két pozitív egész számot. Ha a megadott szám nem pozitív, írja ki: `Pozitív egész számot adjon meg!`, és kérje be újra.
-- Írjon függvényt, amely egy pozitív egész számot kap, és az osztóinak listáját adja vissza növekvő sorrendben (az 1 és maga a szám is beletartozik).
-- Írjon függvényt, amely két pozitív egész számot kap, és logikai értékkel adja vissza, relatív prímek-e. A függvény használja fel az előzőt.
-- A program írja ki mindkét szám osztóit, majd azt, hogy a két szám relatív prím-e.
-
-### 3. feladat (18 pont)
-
-Adott a `kart_race.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy gokartverseny célba érő versenyzőinek adatait tartalmazza. Egy sor például:
-
-```text
-Kelemen Botond;Villám SE;3;1341.27;5
-```
-
-Az adatok jelentése: név; csapat; rajthely; a verseny teljesítésének ideje másodpercben; a szerzett pontok száma. A sorok nem a befutás sorrendjében állnak.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány versenyző ért célba?
-2. Hány pontot osztottak ki összesen?
-3. Ki nyerte a versenyt? Írja ki a nevét, a rajthelyét és az idejét perc és másodperc bontásban, a másodpercet két tizedesjegyre.
-4. Mely csapatok szereztek pontot? Minden csapat egyszer szerepeljen.
-5. Kérje be egy csapat nevét, és írja ki a versenyzőit a pontjaikkal, a végén a csapat összes pontját. Ha nincs ilyen csapat az állományban, írja ki: `Ilyen nevű csapat nem ért célba.`
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Írjon be egy főnevet: «Alma»
-Határozott névelővel: az alma
---- 2. feladat ---
-Első szám: «0»
-Pozitív egész számot adjon meg!
-Első szám: «122»
-Második szám: «423»
-122 osztói: [1, 2, 61, 122]
-423 osztói: [1, 3, 9, 47, 141, 423]
-A két szám relatív prím.
---- 3. feladat ---
-#3.1: Célba ért: 11 versenyző
-#3.2: Kiosztott pontok: 39
-#3.3: A győztes: Lukács Hanna
-      Rajthely: 2.
-      Idő: 22 perc 8.46 másodperc
-#3.4: Pontot szerző csapatok:
-      - Villám SE
-      - Gyorskerék
-      - Piros Rajt
-      - Betyár Racing
-#3.5: Csapat: «Piros Rajt»
-      - Orbán Kristóf: 6 pont
-      - Veres Nóra: 1 pont
-      Összesen: 7 pont
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a szó bekérése, kisbetűssé alakítása | 2 |
-| | az első betű vizsgálata | 2 |
-| | az ékezetes magánhangzók is szerepelnek | 1 |
-| | a két névelő a megfelelő esetben | 2 |
-| | az üres bemenet kezelése | 1 |
-| 2. | a két szám bekérése | 1 |
-| | a nem pozitív szám elutasítása, újrakérés | 2 |
-| | az osztók listája saját függvénnyel, `return` értékkel | 4 |
-| | a relatív prím vizsgálata saját függvénnyel | 3 |
-| | a második függvény felhasználja az elsőt | 1 |
-| | az osztók kiírása mindkét számnál | 1 |
-| | a megfelelő üzenet a két esetben | 2 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
-| | 3.1: a versenyzők száma | 1 |
-| | 3.2: a pontok összege | 1 |
-| | 3.3: a győztes megkeresése | 2 |
-| | 3.3: az idő átváltása percre és másodpercre | 2 |
-| | 3.4: a pontot szerzők kiválogatása | 1 |
-| | 3.4: minden csapat egyszer szerepel | 2 |
-| | 3.5: bekérés és kiválogatás | 2 |
-| | 3.5: a csapat pontjainak összege | 1 |
-| | 3.5: a „nincs ilyen” ág | 2 |
-
-*Megoldás: E.11. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.12 Vacsorasorsoló, nyári paralimpiák
-
-*Eredete: 2024, alapvizsga. Nehézség: ★★*
-
-A megoldást az `exam_12.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérjen be két nemnegatív egész számot: az osztandót és az osztót. Írja ki a hányadosukat két tizedesjegyre, majd azt, mennyi az egész osztás maradéka. Ha a maradék 0, az utóbbi helyett ezt írja ki: `Az osztás maradék nélküli.` Ha az osztó 0, a program számolás helyett ezt írja ki: `Nullával nem lehet osztani.`
-
-### 2. feladat (14 pont)
-
-Készítsen programot, amely segít eldönteni, mi legyen a vacsora. A `dishes.py` modult készen kapja, a `DISHES` lista ételek nevét tartalmazza. A modult nem módosíthatja, a listát importálással vegye át.
-
-- A program véletlenszerűen válasszon egy ételt, és írja ki sorszámozva (`1. ajánlat: …`), majd kérdezze meg, megfelel-e.
-- A kérdésre csak az `igen` és a `nem` válasz jó, a kis- és a nagybetű ne számítson. Más válasz esetén a program írja ki: `Igennel vagy nemmel válaszoljon!`, és ugyanarra az ételre kérdezzen rá újra. A bekérést saját függvény végezze, amely logikai értéket ad vissza.
-- Ha a válasz `nem`, a program másik ételt ajánljon. Az elutasított ételt többé ne ajánlja fel.
-- Ha a válasz `igen`, a program írja ki a választott vacsorát, és fejeződjön be.
-- Ha a felhasználó minden ételt elutasított, a program ezt írja ki: `Elfogytak az ötletek.`
-
-### 3. feladat (18 pont)
-
-Adott a `paralympics.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely a nyári paralimpiai játékok és az ott szerzett magyar érmek adatait tartalmazza 1960-tól 2024-ig, időrendben. Egy sor például:
-
-```text
-2004;Görögország;Athén;1;8;10
-```
-
-Az adatok jelentése: év; a rendező ország; a rendező város; a magyar arany-, ezüst- és bronzérmek száma.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány nyári paralimpiát rendeztek eddig?
-2. Mikor és hol rendezték a legutóbbit? Írja ki az évet, a várost és az országot.
-3. Hány aranyérmet szereztek összesen a magyar sportolók?
-4. Hány olyan paralimpia volt, amelyről nem érkezett magyar érem?
-5. Melyik városban szerezték a magyar sportolók a legtöbb érmet, és hányat?
-6. Kérjen be egy évszámot, és írja ki, melyik városban volt a paralimpia, és hány magyar arany-, ezüst- és bronzérem született. Ha abban az évben nem volt, írja ki: `Ebben az évben nem volt nyári paralimpia.`
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Osztandó: «17»
-Osztó: «5»
-A hányados: 3.40
-A maradék: 2
---- 2. feladat ---
-1. ajánlat: zöldséges tészta
-Megfelel? (igen/nem) «nem»
-2. ajánlat: paradicsomos káposzta
-Megfelel? (igen/nem) «talán»
-Igennel vagy nemmel válaszoljon!
-Megfelel? (igen/nem) «nem»
-3. ajánlat: rakott krumpli
-Megfelel? (igen/nem) «igen»
-Jó étvágyat! A mai vacsora: rakott krumpli
---- 3. feladat ---
-#3.1: A nyári paralimpiák száma: 17
-#3.2: A legutóbbi: 2024, Párizs (Franciaország)
-#3.3: A magyar aranyérmek száma: 43
-#3.4: Magyar érem nélküli játékok száma: 4
-#3.5: A legtöbb magyar érem: New York, 28 db
-#3.6: Év: «1984»
-      New York: 12 arany, 13 ezüst, 3 bronz
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a két szám bekérése, átalakítása | 1 |
-| | a 0 osztó kezelése, még az osztás előtt | 2 |
-| | a hányados két tizedesjegyre | 2 |
-| | a maradék kiszámítása | 1 |
-| | a két eset megkülönböztetése és kiírása | 2 |
-| 2. | a kapott modul importálása | 1 |
-| | véletlenszerű választás a listából | 2 |
-| | az ajánlatok sorszámozott kiírása | 1 |
-| | igen–nem kérdés saját, logikai értékű függvénnyel | 2 |
-| | a hibás válasz elutasítása, újrakérés | 2 |
-| | az elutasított étel nem kerül elő újra | 2 |
-| | ismétlés az első `igen` válaszig | 2 |
-| | az „elfogytak az ötletek” ág | 2 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
-| | 3.1: a paralimpiák száma | 1 |
-| | 3.2: az utolsó elem három adata | 1 |
-| | 3.3: az aranyérmek összege | 2 |
-| | 3.4: megszámlálás | 2 |
-| | 3.5: az érmek száma játékonként | 1 |
-| | 3.5: a maximumkiválasztás és a kiírás | 2 |
-| | 3.6: bekérés és keresés | 2 |
-| | 3.6: a város és az érmek kiírása | 1 |
-| | 3.6: a „nem volt” ág | 2 |
-
-*Megoldás: E.12. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.13 Huszonegy kockával, filmek
-
-*Eredete: 2024, pótvizsga. Nehézség: ★★★*
-
-A megoldást az `exam_13.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérje be két ellenállás értékét ohmban; mindkettő lehet tört szám is. Írja ki két tizedesjegyre, mekkora az eredő ellenállás, ha a kettőt sorosan, illetve ha párhuzamosan kapcsoljuk. A soros eredő a két érték összege; a párhuzamos eredő a két érték szorzata osztva az összegükkel. Ha bármelyik érték nem pozitív, a program számolás helyett ezt írja ki: `Az ellenállás értéke csak pozitív lehet!`
-
-### 2. feladat (14 pont)
-
-Készítsen kockajátékot, amelyben a játékos a gép ellen játszik. A cél, hogy a dobások összege minél közelebb legyen a 21-hez, de ne lépje túl.
-
-- Először a játékos dob egy hatoldalú kockával. A program minden dobás után kiírja a dobott számot és az eddigi összeget, majd megkérdezi, dob-e még. Csak az `i` és az `n` választ fogadja el, másra újra kérdez.
-- A játékos köre véget ér, ha `n` választ ad, vagy ha az összeg elérte vagy túllépte a 21-et.
-- Ha a játékos túllépte a 21-et, azonnal veszít, a gép már nem dob.
-- Különben a gép következik: addig dob, amíg az összege kisebb 17-nél. A program csak a végső összegét írja ki.
-- A játékos nyer, ha a gép túllépte a 21-et, vagy ha a játékos összege nagyobb. Egyforma összegnél döntetlen. A program kiírja az eredményt: `NYERT!`, `VESZTETT!` vagy `DÖNTETLEN!`
-- A játékos és a gép körét egy-egy saját függvény végezze, amely az összeget adja vissza.
-
-### 3. feladat (18 pont)
-
-Adott a `movies.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely kitalált filmek adatait tartalmazza. Egy sor például:
-
-```text
-Az utolsó villamos;1987;dráma, krimi
-```
-
-Az adatok jelentése: cím; a megjelenés éve; műfajok. Egy filmnek több műfaja is lehet, ezeket vessző és szóköz választja el.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány film szerepel az állományban?
-2. Hány film készült a 21. században (2001-ben vagy később)?
-3. Melyik a legkorábbi film? Írja ki a címét és az évét.
-4. Kérjen be egy műfajt, és sorolja fel az ilyen műfajú filmek címét. Ha nincs ilyen film, írja ki: `Ilyen műfajú film nincs a listában.`
-5. Milyen műfajok fordulnak elő? Írja ki a számukat, majd a műfajokat ábécérendben, külön sorokba. Minden műfaj egyszer szerepeljen.
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Első ellenállás (ohm): «100»
-Második ellenállás (ohm): «47»
-Soros kapcsolás: 147.00 ohm
-Párhuzamos kapcsolás: 31.97 ohm
---- 2. feladat ---
-Dobás: 2, összesen: 2
-Dob még? (i/n) «i»
-Dobás: 3, összesen: 5
-Dob még? (i/n) «igen»
-Az i vagy az n betűt írja be!
-Dob még? (i/n) «i»
-Dobás: 4, összesen: 9
-Dob még? (i/n) «i»
-Dobás: 2, összesen: 11
-Dob még? (i/n) «i»
-Dobás: 2, összesen: 13
-Dob még? (i/n) «i»
-Dobás: 6, összesen: 19
-Dob még? (i/n) «n»
-A gép összege: 17
-NYERT!
---- 3. feladat ---
-#3.1: A filmek száma: 15
-#3.2: A 21. században készült: 7 film
-#3.3: A legkorábbi film: A bodzafa titka (1978)
-#3.4: Műfaj: «krimi»
-      - Az utolsó villamos
-      - A néma harang
-      - Kettős kanyar
-#3.5: A műfajok száma: 12
-      - akció
-      - animáció
-      - családi
-      - dráma
-      - kaland
-      - krimi
-      - romantikus
-      - sci-fi
-      - sport
-      - thriller
-      - történelmi
-      - vígjáték
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a két érték bekérése valós számként | 1 |
-| | a nem pozitív érték kezelése | 2 |
-| | a soros eredő | 1 |
-| | a párhuzamos eredő | 2 |
-| | kiírás két tizedesjegyre | 2 |
-| 2. | véletlen dobás 1 és 6 között | 1 |
-| | a játékos köre saját függvénnyel, a dobások és az összeg kiírása | 3 |
-| | i–n kérdés, a hibás válasz elutasítása | 2 |
-| | a kör véget ér `n` válasznál és 21-nél | 2 |
-| | túllépésnél azonnali vereség | 1 |
-| | a gép köre saját függvénnyel, 17-ig | 2 |
-| | az eredmény helyes megállapítása minden esetben | 3 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben; a műfajok listában | 2 |
-| | 3.1: a filmek száma | 1 |
-| | 3.2: megszámlálás | 2 |
-| | 3.3: a minimumkiválasztás | 2 |
-| | 3.3: a cím és az év kiírása | 1 |
-| | 3.4: bekérés és kiválogatás | 2 |
-| | 3.4: a „nincs ilyen” ág | 2 |
-| | 3.5: a különböző műfajok összegyűjtése | 3 |
-| | 3.5: rendezett kiírás | 1 |
-
-*Megoldás: E.13. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.14 Kódfejtő, autóverseny-bajnokok
-
-*Eredete: 2025, alapvizsga. Nehézség: ★★★*
-
-A megoldást az `exam_14.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérje be egy autó sebességét mérföld/órában (lehet tört szám is) és a megengedett sebességet km/órában (egész szám). Váltsa át az autó sebességét km/órára, és írja ki egy tizedesjegyre; egy mérföld 1,609344 km. Írja ki azt is egy tizedesjegyre, mennyivel lépte túl az autó a megengedett sebességet; ha nem lépte túl, ezt írja ki: `A sebesség szabályos.`
-
-### 2. feladat (14 pont)
-
-Készítsen kódfejtő játékot. A gép egy háromjegyű titkos kódra gondol, amelyet a játékosnak ki kell találnia.
-
-- A kód három **különböző** számjegyből áll; a 0 is szerepelhet benne, az első helyen is. A kódot saját függvény állítsa elő véletlenszerűen, és szövegként adja vissza.
-- A játékosnak nyolc próbálkozása van. A tippnek is három különböző számjegyből kell állnia. Ha nem ilyen, a program írja ki: `Három különböző számjegyet írjon be!`, és kérje be újra; a hibás tipp nem számít próbálkozásnak. A tipp helyességét saját, logikai értéket visszaadó függvény ellenőrizze.
-- A program minden érvényes tipp után írja ki, hány számjegy van **jó helyen**, és hány olyan van, amely szerepel a kódban, de **rossz helyen** áll. Ha például a kód `945`, a `904` tippre a válasz: jó helyen 1 (a 9), rossz helyen 1 (a 4).
-- A játék véget ér, ha a játékos kitalálta a kódot, vagy elfogytak a próbálkozásai. A program írja ki, hogy `NYERT!`, és a próbálkozások számát, vagy azt, hogy `VESZTETT!`, és a kódot.
-
-### 3. feladat (18 pont)
-
-Adott a `race_seasons.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy kitalált autóverseny-sorozat idényeinek adatait tartalmazza. Egy sor például:
-
-```text
-2003;14;Vadas Mihály;Turul
-```
-
-Az adatok jelentése: év; a futamok száma; a bajnok versenyző; a bajnok gyártó. Az első két idényben gyártói címet nem adtak ki, ott a gyártó helyén ez áll: `nem osztották ki`.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány idény adatai szerepelnek az állományban?
-2. Melyik évben rendezték a legtöbb futamot, és hányat?
-3. Átlagosan hány futam volt egy idényben? Az eredményt egy tizedesjegyre írja ki.
-4. Kérje be egy versenyző nevét, és írja ki, melyik években lett bajnok, majd a bajnoki címei számát. Ha nem volt bajnok, írja ki: `Ilyen nevű bajnok nem volt.`
-5. Mely gyártók nyertek bajnokságot? Írja ki őket ábécérendben, mindegyiket egyszer. A `nem osztották ki` szöveg ne szerepeljen köztük.
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Sebesség (mérföld/óra): «62»
-Megengedett sebesség (km/h): «90»
-Átváltva: 99.8 km/h
-Túllépés: 9.8 km/h
---- 2. feladat ---
-1. tipp: «123»
-Jó helyen: 0, rossz helyen: 0
-2. tipp: «455»
-Három különböző számjegyet írjon be!
-2. tipp: «904»
-Jó helyen: 1, rossz helyen: 1
-3. tipp: «956»
-Jó helyen: 1, rossz helyen: 1
-4. tipp: «945»
-Jó helyen: 3, rossz helyen: 0
-NYERT! Próbálkozások száma: 4
---- 3. feladat ---
-#3.1: Az idények száma: 25
-#3.2: A legtöbb futam: 2012 (21)
-#3.3: Átlagosan 16.8 futam volt.
-#3.4: Versenyző: «Halmos Rita»
-      - 2008
-      - 2009
-      - 2011
-      - 2014
-      - 2023
-      Bajnoki címek száma: 5
-#3.5: Bajnok gyártók:
-      - Bakony
-      - Mecsek
-      - Turul
-      - Zemplén
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a két adat bekérése, átalakítása a megfelelő típusra | 2 |
-| | az átváltás | 2 |
-| | kiírás egy tizedesjegyre | 1 |
-| | a túllépés kiszámítása | 2 |
-| | a szabályos sebesség ága | 1 |
-| 2. | három különböző számjegyből álló kód saját függvénnyel | 3 |
-| | a tipp ellenőrzése saját függvénnyel (hossz, számjegy, különbözőség) | 3 |
-| | a hibás tipp nem számít próbálkozásnak | 1 |
-| | a jó helyen álló számjegyek száma | 2 |
-| | a rossz helyen álló számjegyek száma | 2 |
-| | legfeljebb nyolc próbálkozás, találatkor vége | 2 |
-| | a két végeredmény kiírása | 1 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
-| | 3.1: az idények száma | 1 |
-| | 3.2: a maximumkiválasztás | 2 |
-| | 3.2: az év és a futamok számának kiírása | 1 |
-| | 3.3: az összegzés és az átlag | 2 |
-| | 3.4: bekérés, az évek kiírása, számlálás | 2 |
-| | 3.4: a „nem volt” ág | 2 |
-| | 3.5: minden gyártó egyszer szerepel | 2 |
-| | 3.5: a ki nem osztott cím kimarad | 1 |
-| | 3.5: ábécérend | 1 |
-
-*Megoldás: E.14. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-<!-- pdf-page-break -->
-
-## F.15 Páros vagy páratlan, könyvek
-
-*Eredete: 2026, alapvizsga. Nehézség: ★*
-
-A megoldást az `exam_15.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Egy távolsági busz indulási idejét és menetidejét ismerjük. Kérje be, hány órakor és hány perckor indul a busz, és hány percig tart az út, majd írja ki az érkezés idejét óra és perc bontásban. A busz éjfél után is megérkezhet: 23 óra 59 perc után 0 óra 0 perc következik. (Feltételezheti, hogy a felhasználó helyes adatokat ír be.)
-
-### 2. feladat (14 pont)
-
-Készítsen játékot, amelyben a játékos azt tippeli meg, hogy két dobókocka összege páros vagy páratlan lesz-e.
-
-- A játék öt körből áll. A program minden körben kiírja a kör sorszámát, és bekéri a tippet: `páros` vagy `páratlan`. A kis- és a nagybetű ne számítson. Más választ a program ne fogadjon el, és kérje be újra.
-- Ezután dob két hatoldalú kockával, és kiírja a két számot, az összegüket és azt, hogy az összeg páros vagy páratlan. Az utóbbit saját függvény döntse el.
-- Ha a játékos eltalálta, 1 pontot kap; ha eltalálta, és a két kocka egyforma, 2 pontot.
-- A végén a program kiírja a pontszámot, és azt, hogy `NYERT!` (legalább 3 pont) vagy `VESZTETT!`
-
-### 3. feladat (18 pont)
-
-Adott a `books.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely kitalált könyvek adatait tartalmazza. Egy sor például:
-
-```text
-1984;A hegyi vasút;Radnai Ilona;312
-```
-
-Az adatok jelentése: a kiadás éve; cím; szerző; oldalszám.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány könyv szerepel az állományban?
-2. Melyik a leghosszabb könyv? Írja ki a címét és az oldalszámát.
-3. Hány könyv jelent meg 2000 előtt?
-4. Kérje be egy szerző nevét, és sorolja fel a könyveinek címét és kiadási évét. Ha tőle nincs könyv, írja ki: `Ettől a szerzőtől nincs könyv a listában.`
-5. Kik azok a szerzők, akiktől legalább két könyv szerepel az állományban? Írja ki a nevüket és a könyveik számát; minden szerző egyszer szerepeljen.
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Indulás (óra): «22»
-Indulás (perc): «45»
-Menetidő (perc): «130»
-Érkezés: 0 óra 55 perc
---- 2. feladat ---
-1. kör
-Páros vagy páratlan? «páros»
-Dobás: 5 + 3 = 8, páros
-Talált! 1 pont
-2. kör
-Páros vagy páratlan? «kettő»
-Csak ezt írhatja be: páros, páratlan
-Páros vagy páratlan? «páratlan»
-Dobás: 6 + 3 = 9, páratlan
-Talált! 1 pont
-3. kör
-Páros vagy páratlan? «páros»
-Dobás: 6 + 6 = 12, páros
-Talált! Dupla dobás: 2 pont
-4. kör
-Páros vagy páratlan? «páros»
-Dobás: 6 + 5 = 11, páratlan
-Nem talált.
-5. kör
-Páros vagy páratlan? «páratlan»
-Dobás: 1 + 4 = 5, páratlan
-Talált! 1 pont
-Pontszám: 5
-NYERT!
---- 3. feladat ---
-#3.1: A könyvek száma: 16
-#3.2: A leghosszabb: Vaskor II. (1016 oldal)
-#3.3: 2000 előtt megjelent: 6 könyv
-#3.4: Szerző: «Radnai Ilona»
-      - A hegyi vasút (1984)
-      - Az ezüst iránytű (1987)
-      - A lámpás ház (1996)
-#3.5: Legalább két könyv szerzői:
-      - Radnai Ilona: 3 könyv
-      - Bartos Endre: 3 könyv
-      - Csorba Vera: 3 könyv
-      - Ligeti Márta: 2 könyv
-      - Dallos Péter: 2 könyv
-```
-
-<!-- pdf-page-break -->
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a három adat bekérése, átalakítása | 2 |
-| | az érkezés kiszámítása percekben | 2 |
-| | az éjfél átlépésének kezelése | 2 |
-| | visszaváltás órára és percre, kiírás | 2 |
-| 2. | öt kör, sorszámozva | 2 |
-| | a tipp bekérése, a kis- és nagybetű nem számít | 1 |
-| | a hibás tipp elutasítása, újrakérés | 2 |
-| | két véletlen dobás és az összegük kiírása | 2 |
-| | a páros vagy páratlan eldöntése saját függvénnyel | 2 |
-| | a pontok számolása, a dupla dobás 2 pont | 3 |
-| | a pontszám és a `NYERT!` vagy a `VESZTETT!` felirat | 2 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
-| | 3.1: a könyvek száma | 1 |
-| | 3.2: a maximumkiválasztás | 2 |
-| | 3.2: a cím és az oldalszám kiírása | 1 |
-| | 3.3: megszámlálás | 2 |
-| | 3.4: bekérés és felsorolás | 2 |
-| | 3.4: a „nincs ilyen” ág | 2 |
-| | 3.5: minden szerző egyszer szerepel | 2 |
-| | 3.5: a könyvek száma szerzőnként, a kétkönyves határ | 2 |
-
-*Megoldás: E.15. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+- 3.5: ugyanaz a két lépés, mint az E.1 feladatsor 3.5 kérdésénél (F.1): a különböző szerzők listája, aztán szerzőnként megszámlálás. A feltétel most a számlálás **után** dönti el, kiírjuk-e a szerzőt.

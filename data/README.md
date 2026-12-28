@@ -25,26 +25,26 @@ Az adatfájlok **kitalált** adatokat tartalmaznak; két kivétel van, ezek a t�
 | `results.txt` | 11.7 | 12 | név; pontszám | kiválogatás fájlba, hozzáfűzés (`"a"` mód) |
 | `animals.txt` | 11.8 | 16 | név; faj; születési év; tömeg (kg); oltott-e (`igen`/`nem`) | a fejezet zárófeladata: logikai mező, 18 pontos pontozótábla |
 | `ticket_office.py` | 12.5 | | kapott kód | kiegészítendő program |
-| `race.txt` | F.1 (kiegészítők), D.15, 13. fejezet (gyakorló) | 15 | rajtszám; név; korcsoport; idő (perc) | a 3. részfeladat adatai |
-| `orders.txt` | F.2 (kiegészítők) | 14 | azonosító; dátum; város; összeg; fizetési mód | mezőtisztítás (`12 990 Ft`), fájlba írás |
-| `flights.txt` | F.3 (kiegészítők) | 16 | járatszám; célállomás; indulás; utasok száma; késés (perc) | hat kérdés |
-| `word_list.py` | F.3 (kiegészítők) | | kapott modul | importálandó szólista a 2. részfeladathoz |
+| `race.txt` | E.1 (kiegészítők), D.15, 13. fejezet (gyakorló) | 15 | rajtszám; név; korcsoport; idő (perc) | a 3. részfeladat adatai |
+| `orders.txt` | E.2 (kiegészítők) | 14 | azonosító; dátum; város; összeg; fizetési mód | mezőtisztítás (`12 990 Ft`), fájlba írás |
+| `flights.txt` | E.3 (kiegészítők) | 16 | járatszám; célállomás; indulás; utasok száma; késés (perc) | hat kérdés |
+| `word_list.py` | E.3 (kiegészítők) | | kapott modul | importálandó szólista a 2. részfeladathoz |
 | `library_loans.py` | 13. fejezet, Kapott program | | kapott kód | szótáras program, átalakítandó |
 | `weather_log.txt` | 14.4 | 11 | dátum; hőmérséklet | hibás és hiányos sorok: a program kihagyja és megszámolja őket |
 | `converter.py` | 14. fejezet, Kapott program | | kapott kód | hibakezeléssel bővítendő program |
 | `votes.txt` | A.33 (kiegészítők) | 23 | évfolyam; szavazatok száma; név; szervezet | holtverseny a legtöbb szavazatnál; csoportonkénti összegzés és szélsőérték |
-| `employees.txt` | F.4 (kiegészítők) | 18 | név; éves jövedelem (`$61200`); születési év; ország | pénznem eltávolítása, átszámítás |
-| `vending.txt` | F.5 (kiegészítők) | 14 | kód; név; kiszerelés (`500 ml`); ár; darabszám | a kiszerelés szétbontása, elfogyott termék (0 darab) |
-| `video_games.txt` | F.6 (kiegészítők) | 15 | cím; korszak; megjelenés dátuma; költség; bevétel (millió dollár) | számított hányados, év kinyerése dátumból |
-| `moons.txt` | F.7 (kiegészítők) | 22 | hold; bolygó; felfedezés éve; átmérő (km) | csoportonkénti megszámlálás. **Valós adatok**, forrás: [OpenStax Astronomy](https://openstax.org/books/astronomy/pages/g-selected-moons-of-the-planets) |
-| `handball_team.txt` | F.8 (kiegészítők) | 14 | mezszám; név; poszt; születési év; gólok | átlagéletkor, arány százalékban |
-| `observations.txt` | F.9 (kiegészítők) | 15 | dátum; égitest; fajta; idő (perc); láthatóság (1–5) | ismétlődő égitestek, fájlba írás |
-| `board_games.txt` | F.10 (kiegészítők) | 12 | név; legkevesebb és legtöbb játékos; idő (perc); ár | feltétel két határral |
-| `kart_race.txt` | F.11 (kiegészítők) | 11 | név; csapat; rajthely; idő (mp); pont | nem a befutás sorrendjében; pont nélküli csapat |
-| `paralympics.txt` | F.12 (kiegészítők) | 17 | év; ország; város; magyar arany; ezüst; bronz | érem nélküli játékok. **Valós adatok**, forrás: [IPC](https://db.ipc-services.org/hira/countries/profile/code/HUN) |
-| `dishes.py` | F.12 (kiegészítők) | | kapott modul | importálandó lista a 2. részfeladathoz |
-| `movies.txt` | F.13 (kiegészítők) | 15 | cím; év; műfajok | második darabolás: a műfajok között `, ` áll |
-| `race_seasons.txt` | F.14 (kiegészítők) | 25 | év; futamok száma; bajnok; gyártó | hiányzó adat szöveggel (`nem osztották ki`) |
-| `books.txt` | F.15 (kiegészítők) | 16 | év; cím; szerző; oldalszám | egy- és többkönyves szerzők |
+| `employees.txt` | E.4 (kiegészítők) | 18 | név; éves jövedelem (`$61200`); születési év; ország | pénznem eltávolítása, átszámítás |
+| `vending.txt` | E.5 (kiegészítők) | 14 | kód; név; kiszerelés (`500 ml`); ár; darabszám | a kiszerelés szétbontása, elfogyott termék (0 darab) |
+| `video_games.txt` | E.6 (kiegészítők) | 15 | cím; korszak; megjelenés dátuma; költség; bevétel (millió dollár) | számított hányados, év kinyerése dátumból |
+| `moons.txt` | E.7 (kiegészítők) | 22 | hold; bolygó; felfedezés éve; átmérő (km) | csoportonkénti megszámlálás. **Valós adatok**, forrás: [OpenStax Astronomy](https://openstax.org/books/astronomy/pages/g-selected-moons-of-the-planets) |
+| `handball_team.txt` | E.8 (kiegészítők) | 14 | mezszám; név; poszt; születési év; gólok | átlagéletkor, arány százalékban |
+| `observations.txt` | E.9 (kiegészítők) | 15 | dátum; égitest; fajta; idő (perc); láthatóság (1–5) | ismétlődő égitestek, fájlba írás |
+| `board_games.txt` | E.10 (kiegészítők) | 12 | név; legkevesebb és legtöbb játékos; idő (perc); ár | feltétel két határral |
+| `kart_race.txt` | E.11 (kiegészítők) | 11 | név; csapat; rajthely; idő (mp); pont | nem a befutás sorrendjében; pont nélküli csapat |
+| `paralympics.txt` | E.12 (kiegészítők) | 17 | év; ország; város; magyar arany; ezüst; bronz | érem nélküli játékok. **Valós adatok**, forrás: [IPC](https://db.ipc-services.org/hira/countries/profile/code/HUN) |
+| `dishes.py` | E.12 (kiegészítők) | | kapott modul | importálandó lista a 2. részfeladathoz |
+| `movies.txt` | E.13 (kiegészítők) | 15 | cím; év; műfajok | második darabolás: a műfajok között `, ` áll |
+| `race_seasons.txt` | E.14 (kiegészítők) | 25 | év; futamok száma; bajnok; gyártó | hiányzó adat szöveggel (`nem osztották ki`) |
+| `books.txt` | E.15 (kiegészítők) | 16 | év; cím; szerző; oldalszám | egy- és többkönyves szerzők |
 
 A programok kimenetei (`names_upper.txt`, `qualified.txt`, `log.txt`, `short_trips.txt`, `big_orders.txt`, `representatives.txt`, `best_nights.txt`) nem részei a mappának: a feladat megoldása hozza létre őket.

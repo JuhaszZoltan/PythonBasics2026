@@ -34,7 +34,7 @@ Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed
 - **Egy fejezet egy alkalom.** Kivétel a 00.: azt saját gépen, az első alkalom előtt érdemes elvégezni. Az első hét fejezet az eszközöket adja a kezedbe, a 08–11. fejezet az algoritmusokat és az adatfájlok feldolgozását, a 12. fejezet a vizsgára készít fel. A 13. és a 14. fejezet ráadás: akkor kerül sorra, ha marad idő.
 - Minden feladat **egy-két új elemet** hoz, minden más már ismert.
 - A feladatok hétköznapi helyzetekről szólnak, és **kevés bennük a matematika**. A matekos és a versenyjellegű feladatok a kiegészítők A függelékében vannak.
-- A feladatokhoz nincs mintamegoldás: a leírás, a minta kimenet és az **Ellenőrizd** táblázat együtt megmutatja, mikor jó a program. Kivétel a kiegészítők F függelékének tizenöt vizsgafeladatsora: a megoldásuk az E függelékben van.
+- A feladatokhoz nincs mintamegoldás: a leírás, a minta kimenet és az **Ellenőrizd** táblázat együtt megmutatja, mikor jó a program. Kivétel a kiegészítők E függelékének tizenöt vizsgafeladatsora: a megoldásuk az F függelékben van.
 - **Honnan töltöd le az adatfájlokat és a kapott programokat?** A jegyzet [kiadási oldaláról](https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest): a PDF mellett ott van a `PythonBasicsFiles2026ByJZ` kezdetű zip fájl. Kicsomagolva a `data` mappát találod benne: a feladatok erre hivatkoznak.
 
 **Milyen eszközökkel?** Python, Visual Studio Code, és semmi más. A programok a terminálba írnak és onnan olvasnak. Külön telepítendő csomag (package) egyik feladathoz sem kell.
@@ -1554,7 +1554,7 @@ print(f"{'Összesen':<16}{total:>8} Ft")
 > - egy számítás;
 > - formázott kiírás.
 >
-> A kiegészítők F függelékében tizenöt teljes gyakorló feladatsor van. Az F.1 és az F.15 első feladatát már most meg tudod oldani.
+> A kiegészítők E függelékében tizenöt teljes gyakorló feladatsor van. Az E.1 és az E.15 első feladatát már most meg tudod oldani.
 
 ---
 
@@ -3154,7 +3154,7 @@ print(f"Megvan! {weeks} hét alatt {saved} Ft-ot gyűjtöttél.")
 >
 > - A váza: véletlen érték; ismétlés, amíg a játékos nem nyer, vagy el nem fogynak a próbálkozásai; a végén kiértékelés.
 > - Mielőtt egy játékot késznek tekintesz, próbáld ki rajta a 4.7 „Ellenőrizd” táblázatának eseteit: hibás bevitel, győzelem, vereség.
-> - Ilyen játék a kiegészítők F.1, F.13, F.14 és F.15 feladatsorának második feladata. A többséghez saját függvény is kell: a 07. fejezet után vedd elő őket.
+> - Ilyen játék a kiegészítők E.1, E.13, E.14 és E.15 feladatsorának második feladata. A többséghez saját függvény is kell: a 07. fejezet után vedd elő őket.
 
 ---
 
@@ -3950,7 +3950,7 @@ print(f"Szóközök száma: {spaces}")
 
 > **Vizsgaszemmel.** Szöveggel az alapvizsgán két helyen is dolgozol.
 >
-> - Az első részfeladatban több évben szöveget kellett átalakítani: 2022-ben például egy legalább kilenc karakteres szöveget kisbetűssé tenni és visszafelé kiírni (kiegészítők, F.6).
+> - Az első részfeladatban több évben szöveget kellett átalakítani: 2022-ben például egy legalább kilenc karakteres szöveget kisbetűssé tenni és visszafelé kiírni (kiegészítők, E.6).
 > - A harmadik részfeladatban minden sort szét kell szedni és meg kell tisztítani: a `strip()` ott is az első lépés.
 > - A `range()` felső határát és a szeletek záróindexét mindig ellenőrizd egy olyan esettel, ahol éppen a határ a kérdés.
 
@@ -5434,9 +5434,9 @@ print_ticket("Lili", 4)
 
 > **Vizsgaszemmel.** A vizsgakövetelmények között szerepel a saját függvény és a modul használata, és kapott program kiegészítése is előfordulhat (7.7).
 >
-> - A 12. fejezetben és a kiegészítők E függelékében minden megoldás így épül fel: a három részfeladat egy-egy függvény (`task_1()`, `task_2()`, `task_3()`), és a főprogram csak meghívja őket.
+> - A 12. fejezetben és a kiegészítők F függelékében minden megoldás így épül fel: a három részfeladat egy-egy függvény (`task_1()`, `task_2()`, `task_3()`), és a főprogram csak meghívja őket.
 > - A jó sorrend: előbb a függvény első sora a típusokkal, utána a törzse. Minden függvényt próbálj ki, mielőtt a következőbe kezdesz.
-> - A 2025-ös második feladat akasztófajáték volt, ahogy a 7.8. Ha megoldottad, próbáld ki a rokonát, az F.14 kódfejtőjét.
+> - A 2025-ös második feladat akasztófajáték volt, ahogy a 7.8. Ha megoldottad, próbáld ki a rokonát, az E.14 kódfejtőjét.
 
 ---
 
@@ -6839,7 +6839,7 @@ Az 1–6. feladat adatai: egy futóverseny nyolc indulójának neve és ideje pe
 > - a „nincs ilyen szerző” ág 2 pont;
 > - az ismétlődések kiszűrése 2 pont.
 >
-> Az átdolgozott változatban (kiegészítők, F.15) ugyanezek a pontok szerepelnek. Három dologra figyelj:
+> Az átdolgozott változatban (kiegészítők, E.15) ugyanezek a pontok szerepelnek. Három dologra figyelj:
 >
 > - a szélsőérték kezdőértéke az első elem legyen, ne 0;
 > - a keresésnél írd meg a „nincs ilyen” ágat, és próbáld is ki;
@@ -8359,7 +8359,7 @@ for trip in trips:
 | **Előfeltétel** | 01–11. fejezet |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) és otthoni gyakorlás |
 
-Új nyelvi elem ebben a fejezetben már nincs. Azt gyakorlod, amit a vizsgán kell: ismeretlen feladatot, kötött idő alatt, egyedül megoldani, és a megoldást leadható állapotba hozni. A fejezet a módszert adja, a hozzá való tizenöt teljes feladatsor a kiegészítők F függelékében van. A 12.5 feladat szövege a vizsga stílusát követi, ezért magázó.
+Új nyelvi elem ebben a fejezetben már nincs. Azt gyakorlod, amit a vizsgán kell: ismeretlen feladatot, kötött idő alatt, egyedül megoldani, és a megoldást leadható állapotba hozni. A fejezet a módszert adja, a hozzá való tizenöt teljes feladatsor a kiegészítők E függelékében van. A 12.5 feladat szövege a vizsga stílusát követi, ezért magázó.
 
 A 12.5 kapott programja, a `ticket_office.py` a jegyzet `data` mappájában van. Másold a `ch12` mappádba.
 
@@ -8538,16 +8538,16 @@ Nem vásárolt jegyet.
 
 ## 12.6 Gyakorlás teljes feladatsorokkal
 
-A kiegészítők F függeléke, a *Vizsgafeladat-gyűjtemény* tizenöt teljes, 8 + 14 + 18 pontos feladatsort tartalmaz, adatfájlokkal és pontozással. A megoldásuk az E függelékben van, ugyanazzal a számmal. Az első három a jegyzet saját feladatsora, a többi a 2021–2026-os vizsgák átdolgozott változata.
+A kiegészítők E függeléke, a *Vizsgafeladat-gyűjtemény* tizenöt teljes, 8 + 14 + 18 pontos feladatsort tartalmaz, adatfájlokkal és pontozással. A megoldásuk az F függelékben van, ugyanazzal a számmal. Az első három a jegyzet saját feladatsora, a többi a 2021–2026-os vizsgák átdolgozott változata.
 
 **Milyen sorrendben?**
 
 | Mikor? | Feladatsor | Hogyan? |
 |---|---|---|
-| ezen az alkalmon | F.1 | közösen vagy segítséggel; a cél a 12.2 munkamódszer kipróbálása |
-| az első önálló próba | F.8 vagy F.15 | egyedül, a jegyzet használható, az időt csak mérd |
-| utána | F.2–F.7, F.10–F.12 közül három-négy | egyedül, óra mellett, 60 perc alatt |
-| a vizsga előtti héten | F.9, F.13 vagy F.14 | ezek a legnehezebbek: a második részfeladatuk több függvényt és több esetet kér |
+| ezen az alkalmon | E.1 | közösen vagy segítséggel; a cél a 12.2 munkamódszer kipróbálása |
+| az első önálló próba | E.8 vagy E.15 | egyedül, a jegyzet használható, az időt csak mérd |
+| utána | E.2–E.7, E.10–E.12 közül három-négy | egyedül, óra mellett, 60 perc alatt |
+| a vizsga előtti héten | E.9, E.13 vagy E.14 | ezek a legnehezebbek: a második részfeladatuk több függvényt és több esetet kér |
 
 **Hogyan értékeld magad?** A pontozótábla minden sorára adj magadnak pontot, de csak akkor, ha az a rész hibátlan. A 40-ből elért pontszám megmutatja, hol tartasz; a 0 pontos sorok megmutatják, melyik fejezetet kell átnézned. A megoldást csak ezután nyisd ki.
 
@@ -8914,7 +8914,7 @@ Melyik telephely? «Szeged»
 
 - Írd ki telephelyenként a legjobban kereső dolgozót.
 - Csoportosítsd a dolgozókat a belépés éve szerint: a kulcs ekkor `int`.
-- A kiegészítők F.4–F.15 feladatsoraiban több kérdés kér csoportonkénti számlálást. Oldd meg az F.15 utolsó kérdését szótárral.
+- A kiegészítők E.4–E.15 feladatsoraiban több kérdés kér csoportonkénti számlálást. Oldd meg az E.15 utolsó kérdését szótárral.
 
 ---
 
@@ -9034,7 +9034,7 @@ for reader, count in counts.items():
 3. **Morze.** Készíts szótárt tíz betű morzejelével (`"a": ".-"`), és fordíts le egy ezekből álló szót.
 4. **Szavak hossza.** Kérj be egy mondatot, és csoportosítsd a szavait a hosszuk szerint: a kulcs a hossz, az érték a szavak listája.
 5. **Könyvtár: szerzők.** Oldd meg újra a 11. fejezet 4. gyakorló feladatát szótárral, és hasonlítsd össze a két megoldást.
-6. **Korcsoportok.** A `race.txt` alapján írd ki korcsoportonként a létszámot és az átlagidőt. Az eredmény egyezzen a kiegészítők F.1 feladatsorának mintájával.
+6. **Korcsoportok.** A `race.txt` alapján írd ki korcsoportonként a létszámot és az átlagidőt. Az eredmény egyezzen a kiegészítők E.1 feladatsorának mintájával.
 7. **Bankjegyek.** A 2.6 feladat címleteit tedd szótárba (címlet és darabszám), és járd be a kiíráshoz.
 
 *Pythonosabban: kiegészítők, D.9 (`Counter`, szótárértelmezés).*

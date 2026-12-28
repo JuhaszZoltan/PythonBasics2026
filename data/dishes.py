@@ -1,4 +1,4 @@
-# Kapott modul az F.9 feladatsor 2. feladatához: vacsoraötletek.
+# Kapott modul az E.12 feladatsor 2. feladatához: vacsoraötletek.
 DISHES: list[str] = [
     "lecsó",
     "rakott krumpli",

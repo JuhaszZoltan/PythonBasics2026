@@ -2,7 +2,7 @@
 
 Jegyzet és feladatgyűjtemény az ágazati alapvizsga „Programozás Pythonban” feladatához. Teljesen kezdőknek szól: a 00. fejezet az alapfogalmakkal, a telepítéssel és az első beállításokkal indul, a 12. a vizsgára készít fel, a 13. és a 14. ráadás. Egy fejezet egy alkalom anyaga.
 
-**Verzió:** [1.0.0](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.0.0) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
+**Verzió:** [1.0.1](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.0.1) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
 
 Legfrissebb verzió: https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest
 
@@ -49,10 +49,10 @@ A 01–11. fejezet fejlécében a **Törzsfeladatok** sor mutatja, mely feladato
 | B – Klasszikus programozási példák | 11 feladat a FizzBuzztól Hanoi tornyaiig | lektorálva |
 | C – Teknőcgrafika | 13 rajzoló program a `turtle` modullal | lektorálva |
 | D – Pythonosabban | 15 szakasz: amit a jegyzet kézzel írat meg, az hogyan írható rövidebben | lektorálva |
-| E – A vizsgafeladatsorok megoldása | az F függelék tizenöt feladatsorának teljes megoldása, azonos számozással, megjegyzésekkel | lektorálva |
-| F – Vizsgafeladat-gyűjtemény | tizenöt teljes feladatsor, tizenkettő a 2021–2026-os vizsgák nyomán, mintával és pontozással | lektorálva |
+| E – Vizsgafeladat-gyűjtemény | tizenöt teljes feladatsor, tizenkettő a 2021–2026-os vizsgák nyomán, mintával és pontozással | lektorálva |
+| F – A vizsgafeladatsorok megoldása | az E függelék tizenöt feladatsorának teljes megoldása, azonos számozással, megjegyzésekkel | lektorálva |
 
-Az A–D függelék nem kell a vizsgához: gyakorlás, játék és kitekintés. A jegyzet feladatai végén „Pythonosabban” kezdetű sor mutat a D függelék megfelelő szakaszára. Az E függelék megoldásai futtatható fájlként a `solutions` mappában is megvannak.
+Az A–D függelék nem kell a vizsgához: gyakorlás, játék és kitekintés. A jegyzet feladatai végén „Pythonosabban” kezdetű sor mutat a D függelék megfelelő szakaszára. Az F függelék megoldásai futtatható fájlként a `solutions` mappában is megvannak.
 
 ## Mappaszerkezet
 
@@ -67,7 +67,7 @@ PythonBasics2026/
 │   └── turtle/               a C függelék rajzai (generált képek)
 ├── data/                     adatfájlok és kapott kódok (UTF-8)
 │   └── README.md             melyik fájl melyik feladathoz kell, és mire jó
-├── solutions/                az F függelék feladatsorainak megoldása (E függelék)
+├── solutions/                az E függelék feladatsorainak megoldása (F függelék)
 ├── tools/
 │   ├── build.sh              mindkét PDF újraépítése egy lépésben
 │   ├── release.sh            a kiadás négy letölthető fájlja a release mappába (két PDF, két zip)
@@ -100,7 +100,7 @@ Kell hozzá: Python 3, [pandoc](https://pandoc.org/), Node.js és [Playwright](h
 sh tools/build.sh
 ```
 
-Az eredmény a `python-notes.pdf` és a `python-appendices.pdf`, amelyeket a `.gitignore` kihagy a repóból. A kiadás letölthető fájljait a `sh tools/release.sh 1.0.0` parancs készíti el a `release` mappába.
+Az eredmény a `python-notes.pdf` és a `python-appendices.pdf`, amelyeket a `.gitignore` kihagy a repóból. A kiadás letölthető fájljait a `sh tools/release.sh 1.0.1` parancs készíti el a `release` mappába.
 
 A jegyzet ábráit a `tools/figures.py` állítja elő (`python tools/figures.py`, csak a standard library kell hozzá). A C függelék képei a feladatok programjaiból készültek a `tools/turtle_shot.py` szkripttel (Linux, képernyő nélkül: `python3-tk`, `xvfb` és Pillow kell hozzá). A használata a fájl elején olvasható.
 

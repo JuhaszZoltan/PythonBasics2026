@@ -2,6 +2,19 @@
 
 A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi; a verziószámok jelentése a README „Verziószámozás” részében olvasható.
 
+## [1.0.1] – 2026-12-28
+
+A kiegészítőkben a feladatok megelőzik a megoldásokat.
+
+### Módosítva
+
+- Az E és az F függelék helyet cserélt: az E a tizenöt vizsgafeladatsor (E.1–E.15), az F a megoldásuk (F.1–F.15), továbbra is azonos számmal. A jegyzet, a `data` mappa leírása és a feladatlapok ehhez igazodnak. A `solutions` mappa fájljainak neve nem változott.
+
+### Javítva
+
+- A kiegészítők elején a függelékek állapota: lektorálva (eddig a README-től eltérően „lektorálásra vár” állt ott).
+- `data/dishes.py`: a megjegyzés a megfelelő feladatsorra mutat (E.12).
+
 ## [1.0.0] – 2026-12-28
 
 A jegyzet teljes: új kezdő fejezet a telepítéshez, két ráadásfejezet, és tizenöt nyomtatható vizsgafeladatsor.
@@ -116,6 +129,7 @@ Az első változat.
 - Adatfájlok és kapott kódok a `data` mappában (UTF-8, pontosvesszővel tagolt, fejléc nélküli, kitalált adatok), leírásuk a `data/README.md` fájlban.
 - PDF-építés: `tools/build.sh` (pandoc és Chromium), a teknőcgrafikás képekhez `tools/turtle_shot.py`.
 
+[1.0.1]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.0.1
 [1.0.0]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.0.0
 [0.12.2]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12.2
 [0.12.1]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12.1
