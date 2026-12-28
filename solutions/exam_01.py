@@ -1,122 +1,113 @@
-from random import randint
+from random import choice
 
-TIP_COUNT: int = 5
-MAX_NUMBER: int = 90
-REFERENCE_YEAR: int = 2026
-USD_RATE: int = 340
-FILE_NAME: str = "employees.txt"
+FUEL_PRICE: int = 615
+WINNING_SCORE: int = 3
+OPTIONS: list[str] = ["kő", "papír", "olló"]
+FILE_NAME: str = "race.txt"
 
 
-class Employee:
+class Runner:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
-        self.name: str = parts[0]
-        self.yearly_income: int = int(parts[1].replace("$", ""))
-        self.birth_year: int = int(parts[2])
-        self.country: str = parts[3]
-
-    def monthly_income(self) -> float:
-        return self.yearly_income / 12
+        self.number: int = int(parts[0])
+        self.name: str = parts[1]
+        self.category: str = parts[2]
+        self.time: float = float(parts[3])
 
 
 def task_1() -> None:
-    text: str = input("Szöveg: ")
-    count: int = int(input("Hányszor írja ki a program? "))
-    if count <= 0:
-        print("A szám legyen pozitív!")
-    else:
-        result: str = ""
-        for i in range(count):
-            result += text.upper() + " "
-        print(result.strip())
-        print(f"A szöveg hossza: {len(text)} karakter")
+    distance: float = float(input("Távolság (km): "))
+    consumption: float = float(input("Fogyasztás (liter/100 km): "))
+    fuel: float = distance * consumption / 100
+    cost: float = fuel * FUEL_PRICE
+    print(f"Szükséges üzemanyag: {fuel:.1f} liter")
+    print(f"Az út költsége: {cost:.0f} Ft")
 
 
-def read_tips() -> list[int]:
-    tips: list[int] = []
-    while len(tips) < TIP_COUNT:
-        tip: int = int(input(f"{len(tips) + 1}. tipp: "))
-        if tip < 1 or tip > MAX_NUMBER:
-            print(f"A szám 1 és {MAX_NUMBER} közé essen!")
-        elif tip in tips:
-            print("Ezt a számot már megadta!")
-        else:
-            tips.append(tip)
-    return tips
+def read_option() -> str:
+    while True:
+        answer: str = input("Kő, papír vagy olló? ").strip().lower()
+        if answer in OPTIONS:
+            return answer
+        print("Csak ezt írhatod be: kő, papír, olló.")
 
 
-def draw_numbers() -> list[int]:
-    numbers: list[int] = []
-    while len(numbers) < TIP_COUNT:
-        number: int = randint(1, MAX_NUMBER)
-        if number not in numbers:
-            numbers.append(number)
-    numbers.sort()
-    return numbers
-
-
-def common_numbers(first: list[int], second: list[int]) -> list[int]:
-    result: list[int] = []
-    for number in first:
-        if number in second:
-            result.append(number)
-    return result
+def is_winner(first: str, second: str) -> bool:
+    if first == "kő" and second == "olló":
+        return True
+    if first == "papír" and second == "kő":
+        return True
+    if first == "olló" and second == "papír":
+        return True
+    return False
 
 
 def task_2() -> None:
-    tips: list[int] = read_tips()
-    winning_numbers: list[int] = draw_numbers()
-    print("A nyerőszámok:")
-    for number in winning_numbers:
-        print(f"    {number}")
-    hits: list[int] = common_numbers(winning_numbers, tips)
-    print(f"Találatok száma: {len(hits)}")
-    if len(hits) == 0:
-        print("Most nem nyert.")
+    player_score: int = 0
+    computer_score: int = 0
+    while player_score < WINNING_SCORE and computer_score < WINNING_SCORE:
+        player: str = read_option()
+        computer: str = choice(OPTIONS)
+        print(f"A gép választása: {computer}")
+        if is_winner(player, computer):
+            player_score += 1
+            print("Ezt a kört te nyerted.")
+        elif is_winner(computer, player):
+            computer_score += 1
+            print("Ezt a kört a gép nyerte.")
+        else:
+            print("Döntetlen.")
+        print(f"Állás: te {player_score}, a gép {computer_score}")
+    if player_score == WINNING_SCORE:
+        print("NYERTÉL!")
     else:
-        print("Az eltalált számok:")
-        for hit in hits:
-            print(f"    {hit}")
+        print("VESZTETTÉL!")
 
 
 def task_3() -> None:
-    employees: list[Employee] = []
+    runners: list[Runner] = []
     with open(FILE_NAME, encoding="utf-8") as file:
         for line in file:
-            employees.append(Employee(line))
+            runners.append(Runner(line))
 
-    print(f"#3.1: Az alkalmazottak száma: {len(employees)}")
+    print(f"#3.1: A versenyen {len(runners)} futó indult.")
 
-    total: float = 0
-    for employee in employees:
-        total += employee.monthly_income()
-    print(f"#3.2: Az átlagos havi jövedelem: ${total / len(employees):.0f}")
+    winner: Runner = runners[0]
+    for runner in runners:
+        if runner.time < winner.time:
+            winner = runner
+    print(f"#3.2: A győztes: {winner.name} ({winner.time} perc)")
 
-    count: int = 0
-    for employee in employees:
-        if employee.country == "Hungary":
-            count += 1
-    print(f"#3.3: Magyarországon dolgozik: {count} fő")
+    print("#3.3: Az ifjúsági korcsoport indulói:")
+    for runner in runners:
+        if runner.category == "ifjúsági":
+            print(f"    - {runner.name}")
 
-    youngest: Employee = employees[0]
-    for employee in employees:
-        if employee.birth_year > youngest.birth_year:
-            youngest = employee
-    print(f"#3.4: A legfiatalabb: {youngest.name} ({youngest.birth_year})")
-
-    name: str = input("#3.5: Név: ").strip()
+    number: int = int(input("#3.4: Rajtszám: "))
     index: int = -1
-    for i in range(len(employees)):
-        if employees[i].name == name:
+    for i in range(len(runners)):
+        if runners[i].number == number:
             index = i
             break
     if index == -1:
-        print("      Nincs ilyen nevű alkalmazott.")
+        print("    Nincs ilyen rajtszámú versenyző.")
     else:
-        found: Employee = employees[index]
-        age: int = REFERENCE_YEAR - found.birth_year
-        income: float = found.monthly_income() * USD_RATE
-        print(f"      {age} éves, {found.country}, havonta {income:.0f} Ft")
+        found: Runner = runners[index]
+        print(f"    {found.name}, {found.category}, {found.time} perc")
+
+    categories: list[str] = []
+    for runner in runners:
+        if runner.category not in categories:
+            categories.append(runner.category)
+    print("#3.5: Korcsoportok és átlagidők:")
+    for category in categories:
+        count: int = 0
+        total: float = 0
+        for runner in runners:
+            if runner.category == category:
+                count += 1
+                total += runner.time
+        print(f"    - {category}: {count} fő, {total / count:.1f} perc")
 
 
 print("--- 1. feladat ---")

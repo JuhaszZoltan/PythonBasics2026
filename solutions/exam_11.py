@@ -1,124 +1,104 @@
-from random import randint
-
-MILE_IN_KM: float = 1.609344
-CODE_LENGTH: int = 3
-MAX_ATTEMPTS: int = 8
-NO_AWARD: str = "nem osztották ki"
-FILE_NAME: str = "race_seasons.txt"
+VOWELS: str = "aáeéiíoóöőuúüű"
+FILE_NAME: str = "kart_race.txt"
 
 
-class Season:
+class Racer:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
-        self.year: int = int(parts[0])
-        self.race_count: int = int(parts[1])
-        self.champion: str = parts[2]
-        self.manufacturer: str = parts[3]
+        self.name: str = parts[0]
+        self.team: str = parts[1]
+        self.start_position: int = int(parts[2])
+        self.time: float = float(parts[3])
+        self.points: int = int(parts[4])
 
 
 def task_1() -> None:
-    miles: float = float(input("Sebesség (mérföld/óra): "))
-    limit: int = int(input("Megengedett sebesség (km/h): "))
-    speed: float = miles * MILE_IN_KM
-    print(f"Átváltva: {speed:.1f} km/h")
-    if speed > limit:
-        print(f"Túllépés: {speed - limit:.1f} km/h")
+    noun: str = input("Írjon be egy főnevet: ").strip().lower()
+    if noun == "":
+        print("Nem írt be semmit.")
+    elif noun[0] in VOWELS:
+        print(f"Határozott névelővel: az {noun}")
     else:
-        print("A sebesség szabályos.")
+        print(f"Határozott névelővel: a {noun}")
 
 
-def create_code() -> str:
-    code: str = ""
-    while len(code) < CODE_LENGTH:
-        digit: str = str(randint(0, 9))
-        if digit not in code:
-            code += digit
-    return code
+def read_positive(prompt: str) -> int:
+    number: int = int(input(prompt))
+    while number <= 0:
+        print("Pozitív egész számot adjon meg!")
+        number = int(input(prompt))
+    return number
 
 
-def is_valid(guess: str) -> bool:
-    if len(guess) != CODE_LENGTH or not guess.isdigit():
-        return False
-    return (guess[0] != guess[1] and guess[0] != guess[2]
-            and guess[1] != guess[2])
+def divisors(number: int) -> list[int]:
+    result: list[int] = []
+    for i in range(1, number + 1):
+        if number % i == 0:
+            result.append(i)
+    return result
 
 
-def exact_matches(code: str, guess: str) -> int:
-    count: int = 0
-    for i in range(CODE_LENGTH):
-        if code[i] == guess[i]:
-            count += 1
-    return count
-
-
-def common_digits(code: str, guess: str) -> int:
-    count: int = 0
-    for digit in guess:
-        if digit in code:
-            count += 1
-    return count
+def are_coprime(first: int, second: int) -> bool:
+    for divisor in divisors(first):
+        if divisor > 1 and second % divisor == 0:
+            return False
+    return True
 
 
 def task_2() -> None:
-    code: str = create_code()
-    attempts: int = 0
-    is_solved: bool = False
-    while not is_solved and attempts < MAX_ATTEMPTS:
-        guess: str = input(f"{attempts + 1}. tipp: ").strip()
-        if not is_valid(guess):
-            print("Három különböző számjegyet írjon be!")
-        else:
-            attempts += 1
-            exact: int = exact_matches(code, guess)
-            misplaced: int = common_digits(code, guess) - exact
-            print(f"Jó helyen: {exact}, rossz helyen: {misplaced}")
-            is_solved = exact == CODE_LENGTH
-
-    if is_solved:
-        print(f"NYERT! Próbálkozások száma: {attempts}")
+    first: int = read_positive("Első szám: ")
+    second: int = read_positive("Második szám: ")
+    print(f"{first} osztói: {divisors(first)}")
+    print(f"{second} osztói: {divisors(second)}")
+    if are_coprime(first, second):
+        print("A két szám relatív prím.")
     else:
-        print(f"VESZTETT! A kód: {code}")
+        print("A két szám nem relatív prím.")
 
 
 def task_3() -> None:
-    seasons: list[Season] = []
+    racers: list[Racer] = []
     with open(FILE_NAME, encoding="utf-8") as file:
         for line in file:
-            seasons.append(Season(line))
+            racers.append(Racer(line))
 
-    print(f"#3.1: Az idények száma: {len(seasons)}")
-
-    busiest: Season = seasons[0]
-    for season in seasons:
-        if season.race_count > busiest.race_count:
-            busiest = season
-    print(f"#3.2: A legtöbb futam: {busiest.year} ({busiest.race_count})")
+    print(f"#3.1: Célba ért: {len(racers)} versenyző")
 
     total: int = 0
-    for season in seasons:
-        total += season.race_count
-    print(f"#3.3: Átlagosan {total / len(seasons):.1f} futam volt.")
+    for racer in racers:
+        total += racer.points
+    print(f"#3.2: Kiosztott pontok: {total}")
 
-    name: str = input("#3.4: Versenyző: ").strip()
-    title_count: int = 0
-    for season in seasons:
-        if season.champion == name:
-            print(f"      - {season.year}")
-            title_count += 1
-    if title_count == 0:
-        print("      Ilyen nevű bajnok nem volt.")
+    winner: Racer = racers[0]
+    for racer in racers:
+        if racer.time < winner.time:
+            winner = racer
+    minutes: int = int(winner.time // 60)
+    seconds: float = winner.time - minutes * 60
+    print(f"#3.3: A győztes: {winner.name}")
+    print(f"      Rajthely: {winner.start_position}.")
+    print(f"      Idő: {minutes} perc {seconds:.2f} másodperc")
+
+    scoring_teams: list[str] = []
+    for racer in racers:
+        if racer.points > 0 and racer.team not in scoring_teams:
+            scoring_teams.append(racer.team)
+    print("#3.4: Pontot szerző csapatok:")
+    for team in scoring_teams:
+        print(f"      - {team}")
+
+    team_name: str = input("#3.5: Csapat: ").strip()
+    count: int = 0
+    team_points: int = 0
+    for racer in racers:
+        if racer.team == team_name:
+            print(f"      - {racer.name}: {racer.points} pont")
+            count += 1
+            team_points += racer.points
+    if count == 0:
+        print("      Ilyen nevű csapat nem ért célba.")
     else:
-        print(f"      Bajnoki címek száma: {title_count}")
-
-    manufacturers: list[str] = []
-    for season in seasons:
-        manufacturer: str = season.manufacturer
-        if manufacturer != NO_AWARD and manufacturer not in manufacturers:
-            manufacturers.append(manufacturer)
-    manufacturers.sort()
-    print("#3.5: Bajnok gyártók:")
-    for manufacturer in manufacturers:
-        print(f"      - {manufacturer}")
+        print(f"      Összesen: {team_points} pont")
 
 
 print("--- 1. feladat ---")

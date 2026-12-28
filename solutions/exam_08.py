@@ -1,104 +1,113 @@
-VOWELS: str = "aáeéiíoóöőuúüű"
-FILE_NAME: str = "kart_race.txt"
+DIVISOR: int = 7
+SMALL_LIMIT: int = 35
+MEDIUM_LIMIT: int = 60
+LARGE_LIMIT: int = 100
+REFERENCE_YEAR: int = 2026
+FILE_NAME: str = "handball_team.txt"
 
 
-class Racer:
+class Player:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
-        self.name: str = parts[0]
-        self.team: str = parts[1]
-        self.start_position: int = int(parts[2])
-        self.time: float = float(parts[3])
-        self.points: int = int(parts[4])
+        self.number: int = int(parts[0])
+        self.name: str = parts[1]
+        self.position: str = parts[2]
+        self.birth_year: int = int(parts[3])
+        self.goals: int = int(parts[4])
+
+    def age(self) -> int:
+        return REFERENCE_YEAR - self.birth_year
 
 
 def task_1() -> None:
-    noun: str = input("Írjon be egy főnevet: ").strip().lower()
-    if noun == "":
-        print("Nem írt be semmit.")
-    elif noun[0] in VOWELS:
-        print(f"Határozott névelővel: az {noun}")
-    else:
-        print(f"Határozott névelővel: a {noun}")
+    first: int = int(input("Első szám: "))
+    second: int = int(input("Második szám: "))
+    smaller: int = first
+    larger: int = second
+    if first > second:
+        smaller = second
+        larger = first
+
+    count: int = 0
+    for number in range(smaller, larger + 1):
+        if number % DIVISOR == 0:
+            print(number)
+            count += 1
+    print(f"A {DIVISOR} többszöröseinek száma: {count}")
 
 
-def read_positive(prompt: str) -> int:
-    number: int = int(input(prompt))
-    while number <= 0:
-        print("Pozitív egész számot adjon meg!")
-        number = int(input(prompt))
-    return number
+def read_edge(prompt: str) -> float:
+    edge: float = float(input(prompt))
+    while edge <= 0:
+        print("Pozitív számot adjon meg!")
+        edge = float(input(prompt))
+    return edge
 
 
-def divisors(number: int) -> list[int]:
-    result: list[int] = []
-    for i in range(1, number + 1):
-        if number % i == 0:
-            result.append(i)
-    return result
-
-
-def are_coprime(first: int, second: int) -> bool:
-    for divisor in divisors(first):
-        if divisor > 1 and second % divisor == 0:
-            return False
-    return True
+def longest_edge(a: float, b: float, c: float) -> float:
+    longest: float = a
+    if b > longest:
+        longest = b
+    if c > longest:
+        longest = c
+    return longest
 
 
 def task_2() -> None:
-    first: int = read_positive("Első szám: ")
-    second: int = read_positive("Második szám: ")
-    print(f"{first} osztói: {divisors(first)}")
-    print(f"{second} osztói: {divisors(second)}")
-    if are_coprime(first, second):
-        print("A két szám relatív prím.")
+    a: float = read_edge("Hosszúság (cm): ")
+    b: float = read_edge("Szélesség (cm): ")
+    c: float = read_edge("Magasság (cm): ")
+
+    volume: float = a * b * c / 1000
+    surface: float = 2 * (a * b + a * c + b * c) / 10000
+    print(f"Térfogat: {volume:.1f} liter")
+    print(f"Felszín: {surface:.2f} négyzetméter")
+
+    longest: float = longest_edge(a, b, c)
+    if longest <= SMALL_LIMIT:
+        print("Méret: S, díj: 1290 Ft")
+    elif longest <= MEDIUM_LIMIT:
+        print("Méret: M, díj: 1690 Ft")
+    elif longest <= LARGE_LIMIT:
+        print("Méret: L, díj: 2290 Ft")
     else:
-        print("A két szám nem relatív prím.")
+        print("A csomag túl nagy, automatában nem adható fel.")
 
 
 def task_3() -> None:
-    racers: list[Racer] = []
+    players: list[Player] = []
     with open(FILE_NAME, encoding="utf-8") as file:
         for line in file:
-            racers.append(Racer(line))
+            players.append(Player(line))
 
-    print(f"#3.1: Célba ért: {len(racers)} versenyző")
+    print(f"#3.1: A csapat létszáma: {len(players)} fő")
 
     total: int = 0
-    for racer in racers:
-        total += racer.points
-    print(f"#3.2: Kiosztott pontok: {total}")
+    for player in players:
+        total += player.age()
+    print(f"#3.2: Az átlagéletkor: {total / len(players):.1f} év")
 
-    winner: Racer = racers[0]
-    for racer in racers:
-        if racer.time < winner.time:
-            winner = racer
-    minutes: int = int(winner.time // 60)
-    seconds: float = winner.time - minutes * 60
-    print(f"#3.3: A győztes: {winner.name}")
-    print(f"      Rajthely: {winner.start_position}.")
-    print(f"      Idő: {minutes} perc {seconds:.2f} másodperc")
+    oldest: Player = players[0]
+    for player in players:
+        if player.age() > oldest.age():
+            oldest = player
+    print(f"#3.3: A legidősebb játékos: {oldest.name} ({oldest.age()} éves)")
 
-    scoring_teams: list[str] = []
-    for racer in racers:
-        if racer.points > 0 and racer.team not in scoring_teams:
-            scoring_teams.append(racer.team)
-    print("#3.4: Pontot szerző csapatok:")
-    for team in scoring_teams:
-        print(f"      - {team}")
-
-    team_name: str = input("#3.5: Csapat: ").strip()
     count: int = 0
-    team_points: int = 0
-    for racer in racers:
-        if racer.team == team_name:
-            print(f"      - {racer.name}: {racer.points} pont")
+    for player in players:
+        if player.position == "átlövő":
             count += 1
-            team_points += racer.points
-    if count == 0:
-        print("      Ilyen nevű csapat nem ért célba.")
-    else:
-        print(f"      Összesen: {team_points} pont")
+    percent: float = count / len(players) * 100
+    print(f"#3.4: A játékosok {percent:.1f}%-a átlövő.")
+
+    position: str = input("#3.5: Poszt: ").strip().lower()
+    found_count: int = 0
+    for player in players:
+        if player.position == position:
+            print(f"      {player.number}. {player.name}, {player.goals} gól")
+            found_count += 1
+    if found_count == 0:
+        print("      Ezen a poszton nem játszik senki.")
 
 
 print("--- 1. feladat ---")

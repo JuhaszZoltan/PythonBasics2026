@@ -1,120 +1,118 @@
-from math import sqrt
-from random import randint
+MIN_LENGTH: int = 9
+PIZZAS: list[str] = ["margherita", "sonkás", "négysajtos", "vegetáriánus"]
+PRICES: list[int] = [2390, 2790, 3190, 2890]
+FREE_DELIVERY_LIMIT: int = 8000
+DELIVERY_FEE: int = 690
+FILE_NAME: str = "video_games.txt"
 
-MAX_SIDE: int = 10
-SOURCE_FILE: str = "observations.txt"
-TARGET_FILE: str = "best_nights.txt"
-BEST_VISIBILITY: int = 5
 
-
-class Observation:
+class Game:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
-        self.date: str = parts[0]
-        self.target: str = parts[1]
-        self.kind: str = parts[2]
-        self.minutes: int = int(parts[3])
-        self.visibility: int = int(parts[4])
+        self.title: str = parts[0]
+        self.phase: int = int(parts[1])
+        self.release: str = parts[2]
+        self.cost: int = int(parts[3])
+        self.income: int = int(parts[4])
+
+    def year(self) -> int:
+        return int(self.release.split("-")[0])
+
+    def ratio(self) -> float:
+        return self.income / self.cost
 
 
 def task_1() -> None:
-    text: str = input("Szöveg: ").lower()
-    letter: str = input("Keresett betű: ").lower()
-    count: int = 0
-    first_place: int = 0
-    for i in range(len(text)):
-        if text[i] == letter:
-            count += 1
-            if count == 1:
-                first_place = i + 1
-    if count == 0:
-        print("Ez a betű nem szerepel a szövegben.")
+    text: str = input(f"Legalább {MIN_LENGTH} karakteres szöveg: ")
+    if len(text) < MIN_LENGTH:
+        print(f"Túl rövid, hiányzik {MIN_LENGTH - len(text)} karakter.")
     else:
-        print(f"Előfordulások száma: {count}")
-        print(f"Az első előfordulás helye: {first_place}. karakter")
+        print(f"Visszafelé: {text[::-1].lower()}")
 
 
-def is_triangle(a: int, b: int, c: int) -> bool:
-    return a + b > c and a + c > b and b + c > a
+def price_of(name: str) -> int:
+    for i in range(len(PIZZAS)):
+        if PIZZAS[i] == name:
+            return PRICES[i]
+    return -1
 
 
-def is_right_angled(a: int, b: int, c: int) -> bool:
-    x: int = a * a
-    y: int = b * b
-    z: int = c * c
-    return x + y == z or x + z == y or y + z == x
+def wants_more() -> bool:
+    while True:
+        answer: str = input("Kér még valamit? ").strip().lower()
+        if answer == "igen":
+            return True
+        if answer == "nem":
+            return False
+        print("Igennel vagy nemmel válaszoljon!")
 
 
 def task_2() -> None:
-    a: int = randint(1, MAX_SIDE)
-    b: int = randint(1, MAX_SIDE)
-    c: int = randint(1, MAX_SIDE)
-    attempts: int = 1
-    while not is_triangle(a, b, c):
-        print(f"{a}, {b}, {c}: ebből nem lesz háromszög")
-        a = randint(1, MAX_SIDE)
-        b = randint(1, MAX_SIDE)
-        c = randint(1, MAX_SIDE)
-        attempts += 1
-    print(f"{a}, {b}, {c}: ez háromszög")
-    print(f"Próbálkozások száma: {attempts}")
+    print("Étlap:")
+    for i in range(len(PIZZAS)):
+        print(f"    {PIZZAS[i]}: {PRICES[i]} Ft")
 
-    if a == b and b == c:
-        print("Egyenlő oldalú.")
-    elif a == b or b == c or a == c:
-        print("Egyenlő szárú.")
+    total: int = 0
+    is_ordering: bool = True
+    while is_ordering:
+        name: str = input("Melyik pizzát kéri? ").strip().lower()
+        price: int = price_of(name)
+        if price == -1:
+            print("Ilyen pizzánk nincs.")
+        else:
+            count: int = int(input("Hány darabot? "))
+            while count <= 0:
+                print("Pozitív számot adjon meg!")
+                count = int(input("Hány darabot? "))
+            total += count * price
+            print(f"Eddig összesen: {total} Ft")
+        is_ordering = wants_more()
+
+    if total == 0:
+        print("Nem rendelt semmit.")
+    elif total >= FREE_DELIVERY_LIMIT:
+        print("A kiszállítás ingyenes.")
+        print(f"Fizetendő: {total} Ft")
     else:
-        print("Általános.")
-    if is_right_angled(a, b, c):
-        print("Derékszögű.")
-
-    perimeter: int = a + b + c
-    s: float = perimeter / 2
-    area: float = sqrt(s * (s - a) * (s - b) * (s - c))
-    print(f"Kerület: {perimeter}")
-    print(f"Terület: {area:.2f}")
+        print(f"Kiszállítás: {DELIVERY_FEE} Ft")
+        print(f"Fizetendő: {total + DELIVERY_FEE} Ft")
 
 
 def task_3() -> None:
-    observations: list[Observation] = []
-    with open(SOURCE_FILE, encoding="utf-8") as file:
+    games: list[Game] = []
+    with open(FILE_NAME, encoding="utf-8") as file:
         for line in file:
-            observations.append(Observation(line))
+            games.append(Game(line))
 
-    print(f"#3.1: A megfigyelések száma: {len(observations)}")
+    print(f"#3.1: A stúdió játékainak száma: {len(games)}")
 
     total: int = 0
-    for observation in observations:
-        total += observation.minutes
-    average: float = total / len(observations)
-    print(f"#3.2: Az átlagos időtartam: {average:.1f} perc")
+    for game in games:
+        total += game.cost
+    average: float = total / len(games)
+    print(f"#3.2: Az átlagos költség: {average:.2f} millió dollár")
 
-    longest: Observation = observations[0]
-    for observation in observations:
-        if observation.minutes > longest.minutes:
-            longest = observation
-    print(f"#3.3: A leghosszabb: {longest.target}")
-    print(f"      {longest.date}, {longest.minutes} perc")
+    best: Game = games[0]
+    for game in games:
+        if game.ratio() > best.ratio():
+            best = game
+    print(f"#3.3: A legjobban megtérülő játék: {best.title}")
+    print(f"      A bevétel és a költség aránya: {best.ratio():.1f}")
 
-    target: str = input("#3.4: Égitest: ").strip().lower()
+    loss_count: int = 0
+    for game in games:
+        if game.income < game.cost:
+            loss_count += 1
+    print(f"#3.4: Veszteséges játékok száma: {loss_count}")
+
+    year: int = int(input("#3.5: Év: "))
     count: int = 0
-    target_minutes: int = 0
-    for observation in observations:
-        if observation.target.lower() == target:
+    for game in games:
+        if game.year() == year:
+            print(f"      - {game.title} ({game.release})")
             count += 1
-            target_minutes += observation.minutes
     if count == 0:
-        print("      Ezt az égitestet nem figyelték meg.")
-    else:
-        print(f"      {count} alkalom, összesen {target_minutes} perc")
-
-    best_count: int = 0
-    with open(TARGET_FILE, "w", encoding="utf-8") as file:
-        for observation in observations:
-            if observation.visibility == BEST_VISIBILITY:
-                file.write(f"{observation.date};{observation.target}\n")
-                best_count += 1
-    print(f"#3.5: {best_count} sor került a {TARGET_FILE} fájlba.")
+        print("      Ebben az évben nem jelent meg játék.")
 
 
 print("--- 1. feladat ---")

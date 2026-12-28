@@ -1,110 +1,120 @@
-from random import choice
+from math import sqrt
+from random import randint
 
-from dishes import DISHES
+MAX_SIDE: int = 10
+SOURCE_FILE: str = "observations.txt"
+TARGET_FILE: str = "best_nights.txt"
+BEST_VISIBILITY: int = 5
 
-FILE_NAME: str = "paralympics.txt"
 
-
-class Games:
+class Observation:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
-        self.year: int = int(parts[0])
-        self.country: str = parts[1]
-        self.city: str = parts[2]
-        self.gold: int = int(parts[3])
-        self.silver: int = int(parts[4])
-        self.bronze: int = int(parts[5])
-
-    def medals(self) -> int:
-        return self.gold + self.silver + self.bronze
+        self.date: str = parts[0]
+        self.target: str = parts[1]
+        self.kind: str = parts[2]
+        self.minutes: int = int(parts[3])
+        self.visibility: int = int(parts[4])
 
 
 def task_1() -> None:
-    dividend: int = int(input("Osztandó: "))
-    divisor: int = int(input("Osztó: "))
-    if divisor == 0:
-        print("Nullával nem lehet osztani.")
+    text: str = input("Szöveg: ").lower()
+    letter: str = input("Keresett betű: ").lower()
+    count: int = 0
+    first_place: int = 0
+    for i in range(len(text)):
+        if text[i] == letter:
+            count += 1
+            if count == 1:
+                first_place = i + 1
+    if count == 0:
+        print("Ez a betű nem szerepel a szövegben.")
     else:
-        print(f"A hányados: {dividend / divisor:.2f}")
-        rest: int = dividend % divisor
-        if rest == 0:
-            print("Az osztás maradék nélküli.")
-        else:
-            print(f"A maradék: {rest}")
+        print(f"Előfordulások száma: {count}")
+        print(f"Az első előfordulás helye: {first_place}. karakter")
 
 
-def read_yes_no(prompt: str) -> bool:
-    while True:
-        answer: str = input(prompt).strip().lower()
-        if answer == "igen":
-            return True
-        if answer == "nem":
-            return False
-        print("Igennel vagy nemmel válaszoljon!")
+def is_triangle(a: int, b: int, c: int) -> bool:
+    return a + b > c and a + c > b and b + c > a
+
+
+def is_right_angled(a: int, b: int, c: int) -> bool:
+    x: int = a * a
+    y: int = b * b
+    z: int = c * c
+    return x + y == z or x + z == y or y + z == x
 
 
 def task_2() -> None:
-    remaining: list[str] = []
-    for dish in DISHES:
-        remaining.append(dish)
-
-    chosen: str = ""
-    attempts: int = 0
-    while chosen == "" and len(remaining) > 0:
-        suggestion: str = choice(remaining)
+    a: int = randint(1, MAX_SIDE)
+    b: int = randint(1, MAX_SIDE)
+    c: int = randint(1, MAX_SIDE)
+    attempts: int = 1
+    while not is_triangle(a, b, c):
+        print(f"{a}, {b}, {c}: ebből nem lesz háromszög")
+        a = randint(1, MAX_SIDE)
+        b = randint(1, MAX_SIDE)
+        c = randint(1, MAX_SIDE)
         attempts += 1
-        print(f"{attempts}. ajánlat: {suggestion}")
-        if read_yes_no("Megfelel? (igen/nem) "):
-            chosen = suggestion
-        else:
-            remaining.remove(suggestion)
+    print(f"{a}, {b}, {c}: ez háromszög")
+    print(f"Próbálkozások száma: {attempts}")
 
-    if chosen == "":
-        print("Elfogytak az ötletek.")
+    if a == b and b == c:
+        print("Egyenlő oldalú.")
+    elif a == b or b == c or a == c:
+        print("Egyenlő szárú.")
     else:
-        print(f"Jó étvágyat! A mai vacsora: {chosen}")
+        print("Általános.")
+    if is_right_angled(a, b, c):
+        print("Derékszögű.")
+
+    perimeter: int = a + b + c
+    s: float = perimeter / 2
+    area: float = sqrt(s * (s - a) * (s - b) * (s - c))
+    print(f"Kerület: {perimeter}")
+    print(f"Terület: {area:.2f}")
 
 
 def task_3() -> None:
-    all_games: list[Games] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
+    observations: list[Observation] = []
+    with open(SOURCE_FILE, encoding="utf-8") as file:
         for line in file:
-            all_games.append(Games(line))
+            observations.append(Observation(line))
 
-    print(f"#3.1: A nyári paralimpiák száma: {len(all_games)}")
+    print(f"#3.1: A megfigyelések száma: {len(observations)}")
 
-    last: Games = all_games[-1]
-    print(f"#3.2: A legutóbbi: {last.year}, {last.city} ({last.country})")
+    total: int = 0
+    for observation in observations:
+        total += observation.minutes
+    average: float = total / len(observations)
+    print(f"#3.2: Az átlagos időtartam: {average:.1f} perc")
 
-    total_gold: int = 0
-    for games in all_games:
-        total_gold += games.gold
-    print(f"#3.3: A magyar aranyérmek száma: {total_gold}")
+    longest: Observation = observations[0]
+    for observation in observations:
+        if observation.minutes > longest.minutes:
+            longest = observation
+    print(f"#3.3: A leghosszabb: {longest.target}")
+    print(f"      {longest.date}, {longest.minutes} perc")
 
-    no_medal_count: int = 0
-    for games in all_games:
-        if games.medals() == 0:
-            no_medal_count += 1
-    print(f"#3.4: Magyar érem nélküli játékok száma: {no_medal_count}")
-
-    best: Games = all_games[0]
-    for games in all_games:
-        if games.medals() > best.medals():
-            best = games
-    print(f"#3.5: A legtöbb magyar érem: {best.city}, {best.medals()} db")
-
-    year: int = int(input("#3.6: Év: "))
-    index: int = -1
-    for i in range(len(all_games)):
-        if all_games[i].year == year:
-            index = i
-            break
-    if index == -1:
-        print("      Ebben az évben nem volt nyári paralimpia.")
+    target: str = input("#3.4: Égitest: ").strip().lower()
+    count: int = 0
+    target_minutes: int = 0
+    for observation in observations:
+        if observation.target.lower() == target:
+            count += 1
+            target_minutes += observation.minutes
+    if count == 0:
+        print("      Ezt az égitestet nem figyelték meg.")
     else:
-        found: Games = all_games[index]
-        print(f"      {found.city}: {found.gold} arany, "
-              f"{found.silver} ezüst, {found.bronze} bronz")
+        print(f"      {count} alkalom, összesen {target_minutes} perc")
+
+    best_count: int = 0
+    with open(TARGET_FILE, "w", encoding="utf-8") as file:
+        for observation in observations:
+            if observation.visibility == BEST_VISIBILITY:
+                file.write(f"{observation.date};{observation.target}\n")
+                best_count += 1
+    print(f"#3.5: {best_count} sor került a {TARGET_FILE} fájlba.")
 
 
 print("--- 1. feladat ---")

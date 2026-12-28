@@ -1,109 +1,110 @@
-from random import randint
+from random import choice
 
-MINUTES_PER_DAY: int = 1440
-ROUND_COUNT: int = 5
-WINNING_SCORE: int = 3
-LIMIT_YEAR: int = 2000
-FILE_NAME: str = "books.txt"
+from dishes import DISHES
+
+FILE_NAME: str = "paralympics.txt"
 
 
-class Book:
+class Games:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
         self.year: int = int(parts[0])
-        self.title: str = parts[1]
-        self.author: str = parts[2]
-        self.pages: int = int(parts[3])
+        self.country: str = parts[1]
+        self.city: str = parts[2]
+        self.gold: int = int(parts[3])
+        self.silver: int = int(parts[4])
+        self.bronze: int = int(parts[5])
+
+    def medals(self) -> int:
+        return self.gold + self.silver + self.bronze
 
 
 def task_1() -> None:
-    hours: int = int(input("Indulás (óra): "))
-    minutes: int = int(input("Indulás (perc): "))
-    duration: int = int(input("Menetidő (perc): "))
-    arrival: int = (hours * 60 + minutes + duration) % MINUTES_PER_DAY
-    print(f"Érkezés: {arrival // 60} óra {arrival % 60} perc")
+    dividend: int = int(input("Osztandó: "))
+    divisor: int = int(input("Osztó: "))
+    if divisor == 0:
+        print("Nullával nem lehet osztani.")
+    else:
+        print(f"A hányados: {dividend / divisor:.2f}")
+        rest: int = dividend % divisor
+        if rest == 0:
+            print("Az osztás maradék nélküli.")
+        else:
+            print(f"A maradék: {rest}")
 
 
-def read_guess() -> str:
+def read_yes_no(prompt: str) -> bool:
     while True:
-        guess: str = input("Páros vagy páratlan? ").strip().lower()
-        if guess == "páros" or guess == "páratlan":
-            return guess
-        print("Csak ezt írhatja be: páros, páratlan")
-
-
-def parity_of(number: int) -> str:
-    if number % 2 == 0:
-        return "páros"
-    return "páratlan"
+        answer: str = input(prompt).strip().lower()
+        if answer == "igen":
+            return True
+        if answer == "nem":
+            return False
+        print("Igennel vagy nemmel válaszoljon!")
 
 
 def task_2() -> None:
-    score: int = 0
-    for i in range(ROUND_COUNT):
-        print(f"{i + 1}. kör")
-        guess: str = read_guess()
-        first: int = randint(1, 6)
-        second: int = randint(1, 6)
-        result: str = parity_of(first + second)
-        print(f"Dobás: {first} + {second} = {first + second}, {result}")
-        if guess != result:
-            print("Nem talált.")
-        elif first == second:
-            score += 2
-            print("Talált! Dupla dobás: 2 pont")
-        else:
-            score += 1
-            print("Talált! 1 pont")
+    remaining: list[str] = []
+    for dish in DISHES:
+        remaining.append(dish)
 
-    print(f"Pontszám: {score}")
-    if score >= WINNING_SCORE:
-        print("NYERT!")
+    chosen: str = ""
+    attempts: int = 0
+    while chosen == "" and len(remaining) > 0:
+        suggestion: str = choice(remaining)
+        attempts += 1
+        print(f"{attempts}. ajánlat: {suggestion}")
+        if read_yes_no("Megfelel? (igen/nem) "):
+            chosen = suggestion
+        else:
+            remaining.remove(suggestion)
+
+    if chosen == "":
+        print("Elfogytak az ötletek.")
     else:
-        print("VESZTETT!")
+        print(f"Jó étvágyat! A mai vacsora: {chosen}")
 
 
 def task_3() -> None:
-    books: list[Book] = []
+    all_games: list[Games] = []
     with open(FILE_NAME, encoding="utf-8") as file:
         for line in file:
-            books.append(Book(line))
+            all_games.append(Games(line))
 
-    print(f"#3.1: A könyvek száma: {len(books)}")
+    print(f"#3.1: A nyári paralimpiák száma: {len(all_games)}")
 
-    longest: Book = books[0]
-    for book in books:
-        if book.pages > longest.pages:
-            longest = book
-    print(f"#3.2: A leghosszabb: {longest.title} ({longest.pages} oldal)")
+    last: Games = all_games[-1]
+    print(f"#3.2: A legutóbbi: {last.year}, {last.city} ({last.country})")
 
-    count: int = 0
-    for book in books:
-        if book.year < LIMIT_YEAR:
-            count += 1
-    print(f"#3.3: {LIMIT_YEAR} előtt megjelent: {count} könyv")
+    total_gold: int = 0
+    for games in all_games:
+        total_gold += games.gold
+    print(f"#3.3: A magyar aranyérmek száma: {total_gold}")
 
-    author: str = input("#3.4: Szerző: ").strip()
-    author_count: int = 0
-    for book in books:
-        if book.author == author:
-            print(f"      - {book.title} ({book.year})")
-            author_count += 1
-    if author_count == 0:
-        print("      Ettől a szerzőtől nincs könyv a listában.")
+    no_medal_count: int = 0
+    for games in all_games:
+        if games.medals() == 0:
+            no_medal_count += 1
+    print(f"#3.4: Magyar érem nélküli játékok száma: {no_medal_count}")
 
-    authors: list[str] = []
-    for book in books:
-        if book.author not in authors:
-            authors.append(book.author)
-    print("#3.5: Legalább két könyv szerzői:")
-    for name in authors:
-        book_count: int = 0
-        for book in books:
-            if book.author == name:
-                book_count += 1
-        if book_count >= 2:
-            print(f"      - {name}: {book_count} könyv")
+    best: Games = all_games[0]
+    for games in all_games:
+        if games.medals() > best.medals():
+            best = games
+    print(f"#3.5: A legtöbb magyar érem: {best.city}, {best.medals()} db")
+
+    year: int = int(input("#3.6: Év: "))
+    index: int = -1
+    for i in range(len(all_games)):
+        if all_games[i].year == year:
+            index = i
+            break
+    if index == -1:
+        print("      Ebben az évben nem volt nyári paralimpia.")
+    else:
+        found: Games = all_games[index]
+        print(f"      {found.city}: {found.gold} arany, "
+              f"{found.silver} ezüst, {found.bronze} bronz")
 
 
 print("--- 1. feladat ---")

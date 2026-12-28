@@ -7,6 +7,7 @@
 - a "**Szint:**" vagy "**Megoldható:**" kezdetű sor (a kiegészítők feladatfeje) .meta jelölést kap
 - a "| **Becsült idő** |" táblázatsort elhagyja: az időbecslés a tanárnak szól, a .md-ben marad, a diák-PDF-be nem kerül
 - az "## Összefoglalás" és a "## Mit ír ki?" blokk .summary jelölést kap: a kódblokkjuk két oldalra törhet
+- a "> **Háttér" kezdetű doboz .aside jelölést kap (más háttérszín)
 - az első "# " sort (a dokumentum címe) elhagyja, mert a PDF-ben a címblokk váltja ki
 - logikai blokkokra bont, és mindegyiket ::: {.keep} divbe teszi (CSS: break-inside: avoid),
   hogy táblázat, lista vagy összetartozó szöveg ne törjön két oldalra.
@@ -54,6 +55,9 @@ def keep_blocks(text):
         elif body.startswith(("## Összefoglalás", "## Mit ír ki?")):
             # fejezetvégi összefoglaló és kódolvasás: a kódblokkjuk törhet (notes.css, .summary)
             out.append("::: {.keep .summary}\n" + body + "\n:::")
+        elif body.startswith("> **Háttér"):
+            # háttérdoboz: eltérő szín (notes.css, .aside)
+            out.append("::: {.keep .aside}\n" + body + "\n:::")
         else:
             out.append("::: {.keep}\n" + body + "\n:::")
     # a fejezetcím úgyis új oldalon kezdődik: az előtte álló elválasztó csak zavarná a tördelést

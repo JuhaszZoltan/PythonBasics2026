@@ -1,113 +1,114 @@
-REFERENCE_YEAR: int = 2026
-BASE_FEE: int = 1100
-KM_FEE: int = 440
-CONSUMPTION: float = 6.5
-FUEL_PRICE: int = 610
-FILE_NAME: str = "board_games.txt"
+MAX_LENGTH: int = 20
+FIRST_YEAR: int = 1801
+LAST_YEAR: int = 1900
+FILE_NAME: str = "moons.txt"
 
 
-class BoardGame:
+class Moon:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
-        self.title: str = parts[0]
-        self.min_players: int = int(parts[1])
-        self.max_players: int = int(parts[2])
-        self.minutes: int = int(parts[3])
-        self.price: int = int(parts[4])
-
-    def is_playable_by(self, count: int) -> bool:
-        return count >= self.min_players and count <= self.max_players
+        self.name: str = parts[0]
+        self.planet: str = parts[1]
+        self.discovery_year: int = int(parts[2])
+        self.diameter: int = int(parts[3])
 
 
 def task_1() -> None:
-    first: int = int(input("Az első testvér születési éve: "))
-    second: int = int(input("A második testvér születési éve: "))
-    if first > REFERENCE_YEAR or second > REFERENCE_YEAR:
-        print("Hibás adat!")
+    sentence: str = input("Írjon be egy rövid mondatot: ")
+    tag: str = "#" + sentence.replace(" ", "").lower()
+    print(f"A címke: {tag}")
+    print(f"A hossza: {len(tag)} karakter")
+    if len(tag) > MAX_LENGTH:
+        print("Túl hosszú!")
     else:
-        print(f"Életkoruk: {REFERENCE_YEAR - first} és "
-              f"{REFERENCE_YEAR - second} év")
-        if first < second:
-            print(f"Az első testvér {second - first} évvel idősebb.")
-        elif second < first:
-            print(f"A második testvér {first - second} évvel idősebb.")
-        else:
-            print("A testvérek ugyanabban az évben születtek.")
+        print("Megfelelő hosszúságú.")
 
 
-def trip_price(distance: float) -> float:
-    return BASE_FEE + distance * KM_FEE
+def read_positive(prompt: str) -> int:
+    number: int = int(input(prompt))
+    while number <= 0:
+        print("Pozitív egész számot adjon meg!")
+        number = int(input(prompt))
+    return number
 
 
-def fuel_cost(distance: float) -> float:
-    return distance * CONSUMPTION / 100 * FUEL_PRICE
+def greatest_common_divisor(a: int, b: int) -> int:
+    result: int = 1
+    for i in range(1, a + 1):
+        if a % i == 0 and b % i == 0:
+            result = i
+    return result
 
 
 def task_2() -> None:
-    count: int = 0
-    total_distance: float = 0
-    longest: float = 0
-    income: float = 0
-    distance: float = float(input("Távolság (km): "))
-    while distance != 0:
-        if distance < 0:
-            print("A távolság nem lehet negatív!")
-        else:
-            price: float = trip_price(distance)
-            print(f"A fuvar díja: {price:.0f} Ft")
-            count += 1
-            total_distance += distance
-            income += price
-            if distance > longest:
-                longest = distance
-        distance = float(input("Távolság (km): "))
+    numerator: int = read_positive("Számláló: ")
+    denominator: int = read_positive("Nevező: ")
+    divisor: int = greatest_common_divisor(numerator, denominator)
+    print(f"Legnagyobb közös osztó: {divisor}")
 
-    if count == 0:
-        print("Ma nem volt fuvar.")
+    if divisor == 1:
+        print("A tört nem egyszerűsíthető.")
     else:
-        cost: float = fuel_cost(total_distance)
-        print(f"Fuvarok száma: {count}")
-        print(f"A leghosszabb fuvar: {longest:.1f} km")
-        print(f"Bevétel: {income:.0f} Ft")
-        print(f"Üzemanyagköltség: {cost:.0f} Ft")
-        print(f"Eredmény: {income - cost:.0f} Ft")
+        numerator //= divisor
+        denominator //= divisor
+        print(f"Egyszerűsítve: {numerator}/{denominator}")
+
+    whole: int = numerator // denominator
+    rest: int = numerator % denominator
+    if rest == 0:
+        print(f"Az értéke egész szám: {whole}")
+    elif whole > 0:
+        print(f"Vegyes számként: {whole} egész {rest}/{denominator}")
+    else:
+        print("A tört értéke kisebb 1-nél.")
 
 
 def task_3() -> None:
-    games: list[BoardGame] = []
+    moons: list[Moon] = []
     with open(FILE_NAME, encoding="utf-8") as file:
         for line in file:
-            games.append(BoardGame(line))
+            moons.append(Moon(line))
 
-    print(f"#3.1: A kínálatban {len(games)} társasjáték van.")
+    print(f"#3.1: A fájlban {len(moons)} hold adatai szerepelnek.")
 
-    total: int = 0
-    for game in games:
-        total += game.price
-    print(f"#3.2: Az átlagos ár: {total / len(games):.0f} Ft")
+    smallest: Moon = moons[0]
+    for moon in moons:
+        if moon.diameter < smallest.diameter:
+            smallest = moon
+    print(f"#3.2: A legkisebb: {smallest.name} ({smallest.diameter} km)")
 
-    longest: BoardGame = games[0]
-    for game in games:
-        if game.minutes > longest.minutes:
-            longest = game
-    print(f"#3.3: A leghosszabb játék: {longest.title}")
-    print(f"      {longest.minutes} perc, {longest.price} Ft")
+    count: int = 0
+    for moon in moons:
+        year: int = moon.discovery_year
+        if year >= FIRST_YEAR and year <= LAST_YEAR:
+            count += 1
+    print(f"#3.3: A 19. században felfedezett holdak száma: {count}")
 
-    players: int = int(input("#3.4: Játékosok száma: "))
-    playable_count: int = 0
-    for game in games:
-        if game.is_playable_by(players):
-            playable_count += 1
-    print(f"      Ennyien {playable_count} játékkal játszhatnak.")
+    name: str = input("#3.4: A hold neve: ").strip()
+    index: int = -1
+    for i in range(len(moons)):
+        if moons[i].name == name:
+            index = i
+            break
+    if index == -1:
+        print("      Nincs ilyen nevű hold a fájlban.")
+    else:
+        found: Moon = moons[index]
+        print(f"      Bolygó: {found.planet}")
+        print(f"      Felfedezés: {found.discovery_year}")
+        print(f"      Átmérő: {found.diameter} km")
 
-    budget: int = int(input("#3.5: Keret (Ft): "))
-    affordable_count: int = 0
-    for game in games:
-        if game.price <= budget:
-            print(f"      - {game.title} ({game.price} Ft)")
-            affordable_count += 1
-    if affordable_count == 0:
-        print("      Ennyi pénzből egyik játék sem vehető meg.")
+    planets: list[str] = []
+    for moon in moons:
+        if moon.planet not in planets:
+            planets.append(moon.planet)
+    print("#3.5: Holdak bolygónként:")
+    for planet in planets:
+        moon_count: int = 0
+        for moon in moons:
+            if moon.planet == planet:
+                moon_count += 1
+        print(f"      - {planet}: {moon_count}")
 
 
 print("--- 1. feladat ---")

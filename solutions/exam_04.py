@@ -1,114 +1,122 @@
-MAX_LENGTH: int = 20
-FIRST_YEAR: int = 1801
-LAST_YEAR: int = 1900
-FILE_NAME: str = "moons.txt"
+from random import randint
+
+TIP_COUNT: int = 5
+MAX_NUMBER: int = 90
+REFERENCE_YEAR: int = 2026
+USD_RATE: int = 340
+FILE_NAME: str = "employees.txt"
 
 
-class Moon:
+class Employee:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
         self.name: str = parts[0]
-        self.planet: str = parts[1]
-        self.discovery_year: int = int(parts[2])
-        self.diameter: int = int(parts[3])
+        self.yearly_income: int = int(parts[1].replace("$", ""))
+        self.birth_year: int = int(parts[2])
+        self.country: str = parts[3]
+
+    def monthly_income(self) -> float:
+        return self.yearly_income / 12
 
 
 def task_1() -> None:
-    sentence: str = input("Írjon be egy rövid mondatot: ")
-    tag: str = "#" + sentence.replace(" ", "").lower()
-    print(f"A címke: {tag}")
-    print(f"A hossza: {len(tag)} karakter")
-    if len(tag) > MAX_LENGTH:
-        print("Túl hosszú!")
+    text: str = input("Szöveg: ")
+    count: int = int(input("Hányszor írja ki a program? "))
+    if count <= 0:
+        print("A szám legyen pozitív!")
     else:
-        print("Megfelelő hosszúságú.")
+        result: str = ""
+        for i in range(count):
+            result += text.upper() + " "
+        print(result.strip())
+        print(f"A szöveg hossza: {len(text)} karakter")
 
 
-def read_positive(prompt: str) -> int:
-    number: int = int(input(prompt))
-    while number <= 0:
-        print("Pozitív egész számot adjon meg!")
-        number = int(input(prompt))
-    return number
+def read_tips() -> list[int]:
+    tips: list[int] = []
+    while len(tips) < TIP_COUNT:
+        tip: int = int(input(f"{len(tips) + 1}. tipp: "))
+        if tip < 1 or tip > MAX_NUMBER:
+            print(f"A szám 1 és {MAX_NUMBER} közé essen!")
+        elif tip in tips:
+            print("Ezt a számot már megadta!")
+        else:
+            tips.append(tip)
+    return tips
 
 
-def greatest_common_divisor(a: int, b: int) -> int:
-    result: int = 1
-    for i in range(1, a + 1):
-        if a % i == 0 and b % i == 0:
-            result = i
+def draw_numbers() -> list[int]:
+    numbers: list[int] = []
+    while len(numbers) < TIP_COUNT:
+        number: int = randint(1, MAX_NUMBER)
+        if number not in numbers:
+            numbers.append(number)
+    numbers.sort()
+    return numbers
+
+
+def common_numbers(first: list[int], second: list[int]) -> list[int]:
+    result: list[int] = []
+    for number in first:
+        if number in second:
+            result.append(number)
     return result
 
 
 def task_2() -> None:
-    numerator: int = read_positive("Számláló: ")
-    denominator: int = read_positive("Nevező: ")
-    divisor: int = greatest_common_divisor(numerator, denominator)
-    print(f"Legnagyobb közös osztó: {divisor}")
-
-    if divisor == 1:
-        print("A tört nem egyszerűsíthető.")
+    tips: list[int] = read_tips()
+    winning_numbers: list[int] = draw_numbers()
+    print("A nyerőszámok:")
+    for number in winning_numbers:
+        print(f"    {number}")
+    hits: list[int] = common_numbers(winning_numbers, tips)
+    print(f"Találatok száma: {len(hits)}")
+    if len(hits) == 0:
+        print("Most nem nyert.")
     else:
-        numerator //= divisor
-        denominator //= divisor
-        print(f"Egyszerűsítve: {numerator}/{denominator}")
-
-    whole: int = numerator // denominator
-    rest: int = numerator % denominator
-    if rest == 0:
-        print(f"Az értéke egész szám: {whole}")
-    elif whole > 0:
-        print(f"Vegyes számként: {whole} egész {rest}/{denominator}")
-    else:
-        print("A tört értéke kisebb 1-nél.")
+        print("Az eltalált számok:")
+        for hit in hits:
+            print(f"    {hit}")
 
 
 def task_3() -> None:
-    moons: list[Moon] = []
+    employees: list[Employee] = []
     with open(FILE_NAME, encoding="utf-8") as file:
         for line in file:
-            moons.append(Moon(line))
+            employees.append(Employee(line))
 
-    print(f"#3.1: A fájlban {len(moons)} hold adatai szerepelnek.")
+    print(f"#3.1: Az alkalmazottak száma: {len(employees)}")
 
-    smallest: Moon = moons[0]
-    for moon in moons:
-        if moon.diameter < smallest.diameter:
-            smallest = moon
-    print(f"#3.2: A legkisebb: {smallest.name} ({smallest.diameter} km)")
+    total: float = 0
+    for employee in employees:
+        total += employee.monthly_income()
+    print(f"#3.2: Az átlagos havi jövedelem: ${total / len(employees):.0f}")
 
     count: int = 0
-    for moon in moons:
-        year: int = moon.discovery_year
-        if year >= FIRST_YEAR and year <= LAST_YEAR:
+    for employee in employees:
+        if employee.country == "Hungary":
             count += 1
-    print(f"#3.3: A 19. században felfedezett holdak száma: {count}")
+    print(f"#3.3: Magyarországon dolgozik: {count} fő")
 
-    name: str = input("#3.4: A hold neve: ").strip()
+    youngest: Employee = employees[0]
+    for employee in employees:
+        if employee.birth_year > youngest.birth_year:
+            youngest = employee
+    print(f"#3.4: A legfiatalabb: {youngest.name} ({youngest.birth_year})")
+
+    name: str = input("#3.5: Név: ").strip()
     index: int = -1
-    for i in range(len(moons)):
-        if moons[i].name == name:
+    for i in range(len(employees)):
+        if employees[i].name == name:
             index = i
             break
     if index == -1:
-        print("      Nincs ilyen nevű hold a fájlban.")
+        print("      Nincs ilyen nevű alkalmazott.")
     else:
-        found: Moon = moons[index]
-        print(f"      Bolygó: {found.planet}")
-        print(f"      Felfedezés: {found.discovery_year}")
-        print(f"      Átmérő: {found.diameter} km")
-
-    planets: list[str] = []
-    for moon in moons:
-        if moon.planet not in planets:
-            planets.append(moon.planet)
-    print("#3.5: Holdak bolygónként:")
-    for planet in planets:
-        moon_count: int = 0
-        for moon in moons:
-            if moon.planet == planet:
-                moon_count += 1
-        print(f"      - {planet}: {moon_count}")
+        found: Employee = employees[index]
+        age: int = REFERENCE_YEAR - found.birth_year
+        income: float = found.monthly_income() * USD_RATE
+        print(f"      {age} éves, {found.country}, havonta {income:.0f} Ft")
 
 
 print("--- 1. feladat ---")

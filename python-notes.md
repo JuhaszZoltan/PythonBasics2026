@@ -25,16 +25,16 @@ Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed
 
 ## A jegyzetről: célok és elvek
 
-**Mi a cél?** Aki végigdolgozza, meg tudja oldani az ágazati alapvizsga „Programozás Pythonban” feladatát. Ez három, egyre nehezebb részfeladat (8, 14 és 18 pont): egy rövid számolós vagy szöveges program, egy több lépésből álló program (gyakran játék), és egy adatfájl feldolgozása saját osztállyal (class). A jegyzet nulláról indul: az első fejezet a fájlokkal, a mappákkal és a munkakörnyezettel kezd.
+**Mi a cél?** Aki végigdolgozza, meg tudja oldani az ágazati alapvizsga „Programozás Pythonban” feladatát. Ez három, egyre nehezebb részfeladat (8, 14 és 18 pont): egy rövid számolós vagy szöveges program, egy több lépésből álló program (gyakran játék), és egy adatfájl feldolgozása saját osztállyal (class). A jegyzet nulláról indul: a 00. fejezet az alapfogalmakkal, a telepítéssel és az első beállításokkal kezd.
 
 **Programozni tanulsz, nem csak Pythont.** A Python jó első nyelv, mert kevés benne a kötelező formaság. A vizsga után más nyelv jön (C#), ezért a jegyzet azt tanítja, ami minden nyelvben ugyanúgy működik: változó, típus, elágazás, ciklus, lista, függvény, osztály, fájl. A nevezetes algoritmusokat (összegzés, megszámlálás, maximumkeresés, keresés) kézzel írjuk meg, mert így érted meg, mit csinál a gép. A Python saját, kényelmes megoldásairól a kiegészítők D függeléke szól.
 
 **Hogyan épül fel?**
 
-- **Egy fejezet egy alkalom.** Az első hét fejezet az eszközöket adja a kezedbe, a 08–11. fejezet az algoritmusokat és az adatfájlok feldolgozását, a 12. fejezet teljes vizsgafeladatsorokkal zár.
+- **Egy fejezet egy alkalom.** Kivétel a 00.: azt saját gépen, az első alkalom előtt érdemes elvégezni. Az első hét fejezet az eszközöket adja a kezedbe, a 08–11. fejezet az algoritmusokat és az adatfájlok feldolgozását, a 12. fejezet a vizsgára készít fel. A 13. és a 14. fejezet ráadás: akkor kerül sorra, ha marad idő.
 - Minden feladat **egy-két új elemet** hoz, minden más már ismert.
 - A feladatok hétköznapi helyzetekről szólnak, és **kevés bennük a matematika**. A matekos és a versenyjellegű feladatok a kiegészítők A függelékében vannak.
-- A feladatokhoz nincs mintamegoldás: a leírás, a minta kimenet és az **Ellenőrizd** táblázat együtt megmutatja, mikor jó a program. Kivétel a 12. fejezet három vizsgafeladatsora (a megoldásuk a kiegészítők E függelékében van) és a kiegészítők F függelékének tizenkét további feladatsora.
+- A feladatokhoz nincs mintamegoldás: a leírás, a minta kimenet és az **Ellenőrizd** táblázat együtt megmutatja, mikor jó a program. Kivétel a kiegészítők F függelékének tizenöt vizsgafeladatsora: a megoldásuk az E függelékben van.
 - **Honnan töltöd le az adatfájlokat és a kapott programokat?** A jegyzet [kiadási oldaláról](https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest): a PDF mellett ott van a `PythonBasicsFiles2026ByJZ` kezdetű zip fájl. Kicsomagolva a `data` mappát találod benne: a feladatok erre hivatkoznak.
 
 **Milyen eszközökkel?** Python, Visual Studio Code, és semmi más. A programok a terminálba írnak és onnan olvasnak. Külön telepítendő csomag (package) egyik feladathoz sem kell.
@@ -49,30 +49,31 @@ Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed
 
 | Fejezet | Téma | Állapot |
 |---|---|---|
-| 01 | Első lépések: mappa, VS Code, első program | lektorálásra vár |
-| 02 | Változók, bekérés, számolás | lektorálásra vár |
-| 03 | Elágazások | lektorálásra vár |
-| 04 | Ismétlés feltétellel: `while` és a véletlen | lektorálásra vár |
-| 05 | Számlálós ciklus és szövegek: `for`, `range()`, `str` | lektorálásra vár |
-| 06 | Listák | lektorálásra vár |
-| 07 | Függvények és modulok | lektorálásra vár |
-| 08 | Nevezetes algoritmusok I.: összegzés, átlag, megszámlálás, kiválogatás | lektorálásra vár |
-| 09 | Nevezetes algoritmusok II.: minimum, maximum, eldöntés, keresés | lektorálásra vár |
-| 10 | Saját típus: osztály és objektum | lektorálásra vár |
-| 11 | Fájlkezelés | lektorálásra vár |
-| 12 | Vizsgafelkészítés: teljes feladatsorok | lektorálásra vár |
+| 00 | Kezdés: alapfogalmak, telepítés, első beállítások | lektorálásra vár |
+| 01 | Első lépések: az első program | lektorálva |
+| 02 | Változók, bekérés, számolás | lektorálva |
+| 03 | Elágazások | lektorálva |
+| 04 | Ismétlés feltétellel: `while` és a véletlen | lektorálva |
+| 05 | Számlálós ciklus és szövegek: `for`, `range()`, `str` | lektorálva |
+| 06 | Listák | lektorálva |
+| 07 | Függvények és modulok | lektorálva |
+| 08 | Nevezetes algoritmusok I.: összegzés, átlag, megszámlálás, kiválogatás | lektorálva |
+| 09 | Nevezetes algoritmusok II.: minimum, maximum, eldöntés, keresés | lektorálva |
+| 10 | Saját típus: osztály és objektum | lektorálva |
+| 11 | Fájlkezelés | lektorálva |
+| 12 | Vizsgafelkészítés | lektorálva |
+| 13 | Ráadás: szótár (`dict`) | lektorálásra vár |
+| 14 | Ráadás: kivételkezelés (`try`–`except`) | lektorálásra vár |
 
 Kiegészítők (külön dokumentum): A – Kihívások, B – Klasszikus programozási példák, C – Teknőcgrafika (`turtle`), D – Pythonosabban, E – A vizsgafeladatsorok megoldása, F – Vizsgafeladat-gyűjtemény.
 
 ## Hogyan használd?
 
-Minden feladat **egy-két új dolgot** hoz. Ezeket az **„Új elem”** dobozban találod rövid magyarázattal és egy kis kódmintával. Ha előrébb jársz, mint az óra, olvasd el a dobozt, és már haladhatsz is.
-
 Egy feladat felépítése:
 
 1. **Cél**: mit tud majd a program.
 2. **Minta kimenet**: ezt látod a terminálban, ha a program kész. A kiírásnak nem kell betűre egyeznie, de az adatoknak igen.
-3. **Új elem**: amit ebben a feladatban tanulsz.
+3. **Új elem**: amit ebben a feladatban tanulsz. A **Háttér** doboz arról szól, honnan jön egy fogalom: a megoldáshoz nem kell.
 4. **Működés**: lépésről lépésre, mit csináljon a program.
 5. **Ellenőrizd**: próbáld ki ezeket az eseteket. Ha mind jól működik, kész vagy.
 6. **Továbbfejlesztési lehetőségek**: ötletek a program bővítésére, ha maradt időd.
@@ -93,77 +94,331 @@ A feladatokban szereplő nevek és adatok kitaláltak, és csak példák: a saj�
 
 ---
 
-# 01 – Első lépések: mappa, VS Code, első program
+# 00 – Kezdés: alapfogalmak, telepítés, első beállítások
 
 | | |
 |---|---|
-| **Témakör** | fájl és mappa; a Python és a Visual Studio Code telepítése; az első program; kiírás (`print()`); megjegyzés; a hibaüzenetek olvasása; egész szám, valós szám, szöveg |
+| **Témakör** | program, programozási nyelv, szintaxis és szemantika; fájl és mappa; a Python és a Visual Studio Code telepítése és beállítása |
 | **Előfeltétel** | semmi: elég, ha tudsz gépelni és egeret használni |
-| **Törzsfeladatok** | 1.1, 1.2, 1.3, 1.5, 1.6 |
-| **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+| **Törzsfeladatok** | 0.1, 0.2, 0.5 (saját gépen a 0.3 és a 0.4 is) |
+| **Becsült idő** | saját gépen kb. 1 óra, az első alkalom előtt otthon is elvégezhető |
 
-Egy program utasítások (statement) sorozata, amelyeket a számítógép sorban, felülről lefelé végrehajt. Az utasításokat egy egyszerű szövegfájlba írod: ez a forráskód (source code). Ebben a fejezetben előkészíted a gépedet, megírod az első programjaidat, és megtanulod elolvasni, mit üzen a Python, ha valamit elrontottál. Hibázni fogsz, mindenki hibázik: a programozás nagy része a hibák megkeresése és kijavítása.
+Ez a fejezet azoknak szól, akik még soha nem programoztak. Először néhány alapfogalmat tisztázunk, utána felkerül a gépedre a két program, amelyre szükséged lesz. Ha iskolai gépen dolgozol, a Python és a VS Code már fent van: a 0.3 és a 0.4 kimarad.
 
 ---
 
-## 1.1 Munkakörnyezet
+## 0.1 Mi az a program, és mi az a programozási nyelv?
 
-**Cél:** a gépeden fut a Python és a Visual Studio Code, és van egy mappád, ahová a programjaid kerülnek.
+**Cél:** tudod, mit jelent a program, a forráskód, a szintaxis és a szemantika, és meg tudod különböztetni a programhibák három fajtáját.
 
-**Minta kimenet** (a VS Code termináljában):
+> **Új elem: program, programozási nyelv, forráskód**
+>
+> A **program** utasítások (statement) sorozata, amelyeket a számítógép pontosan végrehajt. Olyan, mint egy recept, csak a szakács most nem gondolkodik: ha a receptből kimaradt, hogy a tojást fel kell törni, akkor héjastul kerül a tésztába.
+>
+> A számítógép processzora csak számokból álló utasításokat ért. Ezt embernek írni és olvasni nagyon nehéz, ezért születtek a **programozási nyelvek** (programming language): szigorú szabályú, emberek számára is olvasható nyelvek, amelyeket egy másik program fordít le a gépnek. Ilyen nyelv a Python, a C#, a Java és a JavaScript.
+>
+> Amit te írsz, az a **forráskód** (source code): egyszerű szöveg egy fájlban.
 
-```text
-PS C:\Users\boglarka\Documents\python\ch01> «python --version»
-Python 3.15.2      ← nálad más szám is állhat itt
-```
+> **Új elem: szintaxis és szemantika**
+>
+> - A **szintaxis** (syntax) a nyelv írásszabályait jelenti: hová kell zárójel, vessző, idézőjel. Olyan, mint a helyesírás és a nyelvtan.
+> - A **szemantika** (semantics) a leírtak jelentése: mi történik, ha a gép végrehajtja az utasítást.
+>
+> A magyar nyelvben is két külön dolog: „A szék megitta a reggelit.” nyelvtanilag hibátlan mondat, csak nincs értelme. A „Reggeli a megitta szék” viszont már mondatnak sem jó.
+>
+> A különbség azért fontos, mert egy ember a hibás mondatot is megérti, a számítógép nem: egyetlen hiányzó zárójel miatt az egész program el sem indul.
+
+> **Új elem: háromféle hiba**
+>
+> | Hiba | Mi történik? | Példa |
+> |---|---|---|
+> | szintaktikai hiba (syntax error) | a program el sem indul | lemaradt egy záró idézőjel |
+> | futás közbeni hiba (runtime error) | a program elindul, aztán megáll | nullával akarsz osztani |
+> | logikai, más néven szemantikai hiba (logic error) | a program lefut, de rossz eredményt ad | az átlaghoz összeadás helyett szoroztál |
+>
+> Az első kettőnél a gép hibaüzenettel segít. A harmadikat neked kell észrevenned: ezért van minden feladat végén **Ellenőrizd** táblázat.
+
+> **Háttér: honnan kapta a nevét a Python?**
+>
+> Nem a kígyóról. Guido van Rossum holland programozó 1989 karácsonyán, amikor zárva volt az irodája, szabadidős munkaként kezdett új nyelvet írni. Rajongott a *Monty Python Repülő Cirkusza* című angol humoros sorozatért, a nyelvet pedig kissé tiszteletlen kedvében erről nevezte el. A kígyós logó később született.
+>
+> A nyelv első nyilvános változata 1991-ben jelent meg. Ma a világ egyik legtöbbet használt programozási nyelve: adatelemzéshez, webes alkalmazásokhoz, tudományos számításokhoz és oktatáshoz is ezt választják.
+
+**Működés:**
+
+Ehhez a feladathoz nem kell gép. Döntsd el az alábbi hibákról, melyik fajtába tartoznak:
+
+1. A program a bruttó ár helyett a nettó árat írja ki.
+2. A `print("Szia"` sorból hiányzik a záró zárójel.
+3. A program bekér egy számot, de a felhasználó azt írja be, hogy `tíz`, és a program hibaüzenettel leáll.
+4. A program a téglalap területét kérdezi, de a kerületét számolja ki.
+
+**Ellenőrizd:**
+
+| Kérdés | Válasz |
+|---|---|
+| 1. | logikai: a program lefut, csak nem azt adja, amit kell |
+| 2. | szintaktikai: a program el sem indul |
+| 3. | futás közbeni: az indulás és a bekérés még rendben volt |
+| 4. | logikai: a képlet szabályosan van leírva, de mást jelent |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Írj egy pontos „programot” egy ismerősödnek: hogyan készül a szendvics? Ő csak azt tegye meg, ami szó szerint le van írva. Hányadik lépésnél akadt el?
+- Nézz utána, milyen nyelven készült a kedvenc játékod vagy alkalmazásod.
+
+---
+
+## 0.2 Fájlok és mappák
+
+**Cél:** látod a fájlok kiterjesztését, és van egy mappád, amelybe a programjaid kerülnek.
 
 > **Új elem: fájl, mappa, kiterjesztés, útvonal**
 >
 > - A **fájl** (file) egy névvel ellátott adatcsomag a gépen: egy kép, egy dokumentum vagy éppen a programod.
-> - A **mappa** (folder, más néven könyvtár, directory) fájlokat és további mappákat tartalmaz. Arra való, hogy rend legyen.
-> - A fájl nevének vége a **kiterjesztés** (extension): a pont utáni rész. Ebből tudja a gép, mi van a fájlban. A Python-programok kiterjesztése `.py`, például `hello.py`.
-> - Az **útvonal** (path) megmondja, hol van a fájl: `C:\Users\boglarka\Documents\python\ch01\hello.py`. A `\` jel (backslash) választja el a mappákat.
+> - A **mappa** (folder, más néven könyvtár, directory) fájlokat és további mappákat tartalmaz.
+> - A fájl nevének vége, a pont utáni rész a **kiterjesztés** (extension). Ebből tudja a gép, mi van a fájlban. A Python-programok kiterjesztése `.py`, például `hello.py`.
+> - Az **útvonal** (path) megmondja, hol van a fájl: `C:\Users\boglarka\Documents\python\ch01\hello.py`. A mappákat a `\` jel (backslash) választja el.
 >
-> A Windows alapból elrejti a kiterjesztéseket. Kapcsold be őket: *Fájlkezelő → Megtekintés → Megjelenítés → Fájlnévkiterjesztések*.
->
-> **Névadás:** a mappák és a fájlok nevében ne legyen ékezet és szóköz. Használj angol betűket, számokat és aláhúzást: `business_card.py`, nem `névjegy kártya.py`. A program így minden gépen ugyanúgy megtalálja a fájljait.
-
-> **Új elem: a Python és a Visual Studio Code**
->
-> Két programra van szükséged:
->
-> - A **Python** maga a nyelv „motorja”: az értelmező (interpreter), amely elolvassa és végrehajtja a programodat. Innen töltheted le: [python.org/downloads](https://www.python.org/downloads/).
-> - A **Visual Studio Code** (röviden VS Code) a szerkesztő, amelyben a programot írod: [code.visualstudio.com](https://code.visualstudio.com/). Színezi a kódot, jelzi a hibákat, és egy kattintással futtat.
->
-> A VS Code-nak egy bővítmény (extension) kell ahhoz, hogy értse a Pythont: a neve **Python**, a kiadója a Microsoft.
->
-> A **terminál** (terminal) egy ablak, amelybe parancsokat gépelsz, és amelybe a programod ír. A VS Code-ban a szerkesztő alatt nyílik meg (*Terminal → New Terminal*). A sor eleje azt a mappát mutatja, amelyben éppen állsz.
+> Névadás: a mappák és a fájlok nevében ne legyen ékezet és szóköz. Használj angol kisbetűket, számokat és aláhúzást: `business_card.py`, nem `névjegy kártya.py`.
 
 **Működés:**
 
-1. Telepítsd a Pythont. Windowson a legegyszerűbb a Microsoft Store-ból: keresd meg a **Python Install Manager** alkalmazást, és kattints a *Telepítés* gombra. (A python.org letöltési oldala is ezt ajánlja.)
-2. Telepítsd a Visual Studio Code-ot a honlapjáról letöltött telepítővel. Az alapbeállítások jók.
-3. A *Dokumentumok* mappában hozz létre egy `python` nevű mappát, benne egy `ch01` nevűt (chapter 01, vagyis 1. fejezet). Minden fejezetnek saját mappája lesz.
-4. Indítsd el a VS Code-ot, és nyisd meg a `ch01` mappát: *File → Open Folder…* Ha a VS Code megkérdezi, megbízol-e a mappa szerzőiben, válaszd a *Yes, I trust the authors* gombot: ez a saját mappád.
-5. Telepítsd a Python bővítményt: a bal oldali sávban kattints az *Extensions* ikonra (négy kis négyzet), írd be a keresőbe, hogy `Python`, és a Microsoft bővítményénél kattints az *Install* gombra.
-6. Kapcsold be az automatikus mentést: *File → Auto Save*.
-7. Kapcsold be a típusellenőrzést: *File → Preferences → Settings* (vagy **Ctrl + ,**), a keresőbe írd be, hogy `type checking mode`, és a *Python › Analysis: Type Checking Mode* beállítást állítsd `basic` értékre. Ettől kezdve a VS Code már gépelés közben aláhúzza, ha egy adatot nem a típusának megfelelően használsz (például szöveget adnál össze számmal).
-8. Nyiss terminált (*Terminal → New Terminal*), írd be: `python --version`, és nyomj Entert. Az első alkalommal a Python telepítője letöltheti a legfrissebb változatot: várd meg, amíg végez.
+1. Nyisd meg a Fájlkezelőt (**Windows + E**).
+2. A Windows alapból elrejti a kiterjesztéseket. Kapcsold be őket: *Megtekintés → Megjelenítés → Fájlnévkiterjesztések*.
+
+   <p class="figure screenshot"><img src="img/screens/explorer_extensions.png" alt="A Fájlkezelő Megtekintés menüjében a Megjelenítés almenü; bekeretezve a Fájlnévkiterjesztések" width="460"></p>
+
+3. A *Dokumentumok* mappában hozz létre egy új mappát `python` néven (jobb gomb → *Új → Mappa*). Ebbe kerül majd minden fejezet saját mappája.
 
 **Ellenőrizd:**
 
 | Mit csinálsz? | Mi az elvárt eredmény? |
 |---|---|
-| A terminálba beírod: `python --version` | megjelenik a verziószám, például `Python 3.15.2` |
-| Megnézed a terminál sorának elejét | a `ch01` mappád útvonalát mutatja |
-| A Fájlkezelőben megnézel egy tetszőleges fájlt | a nevében látszik a kiterjesztés (például `.txt`, `.pdf`) |
-| A VS Code bal oldali sávjában az *Extensions* ikonra kattintasz | a telepített bővítmények között ott a **Python** |
-| A beállítások keresőjébe beírod: `type checking mode` | a beállítás értéke `basic` |
+| Megnézel egy tetszőleges fájlt a Fájlkezelőben | a nevében látszik a kiterjesztés (például `.txt`, `.pdf`, `.jpg`) |
+| Megnyitod a *Dokumentumok* mappát | ott van benne a `python` mappa, csupa kisbetűvel |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Ha a *Dokumentumok* mappádat a OneDrive szinkronizálja, az nem baj: a programjaidról így másolat is készül. Ha viszont internet nélkül is dolgoznál, a mappára jobb gombbal kattintva válaszd a *Mindig megőrizve ezen az eszközön* lehetőséget.
+
+---
+
+## 0.3 A Python telepítése
+
+**Cél:** a gépeden fut a Python.
+
+**Minta kimenet** (a terminálban):
+
+```text
+PS C:\Users\boglarka> «python --version»
+Python 3.15.3      ← nálad más szám is állhat itt
+```
+
+> **Új elem: értelmező és terminál**
+>
+> - A Python az **értelmező** (interpreter): az a program, amely elolvassa és végrehajtja, amit írtál. Ablaka nincs, a háttérben dolgozik.
+> - A **terminál** (terminal) egy ablak, amelybe parancsokat gépelsz, és amelybe a programod ír. A parancsot Enterrel indítod. A sor eleje azt a mappát mutatja, amelyben éppen állsz.
+
+**Működés:**
+
+1. Nyisd meg a Microsoft Store-t, és keresd meg a **Python Install Manager** alkalmazást, vagy kattints erre a hivatkozásra: [Python Install Manager](https://apps.microsoft.com/detail/9NQ7512CXL7T). A kiadója a Python Software Foundation.
+
+   <p class="figure screenshot"><img src="img/screens/store_python_install_manager.png" alt="A Python Install Manager oldala a Microsoft Store-ban" width="460"></p>
+
+2. Kattints a *Beszerzés* (vagy *Telepítés*) gombra, és várd meg, amíg végez. Ha a Store nálad nem működik, a [python.org/downloads](https://www.python.org/downloads/) oldalról ugyanezt a telepítőt töltheted le. A kettő közül csak az egyikre van szükség.
+3. Nyiss egy terminált: kattints a Start gombra, írd be, hogy `terminál`, és nyomj Entert.
+4. Írd be, hogy `python`, és nyomj Entert. Az első alkalommal a telepítő letölti a legfrissebb Pythont: várd meg, amíg végez. Közben beállítási kérdéseket is feltehet: válaszolj `y`-nal (yes).
+5. Ha megjelent a `>>>` jel, a Python elindult, és utasításra vár. Írd be, hogy `exit()`, és nyomj Entert: ezzel kilépsz.
+6. Írd be, hogy `python --version`.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| `python --version` | megjelenik a verziószám: 3.12 vagy nagyobb |
+| `python`, majd a `>>>` után `2 + 3` | `5`; a kilépés: `exit()` |
+
+> **Ha nem működik**
+>
+> | Mit látsz? | Mit tegyél? |
+> |---|---|
+> | „Python was not found”, vagy megnyílik a Store | a Gépházban keress rá: *Alkalmazás-végrehajtási aliasok* (App execution aliases), és kapcsold be a *Python* nevű sorokat; utána nyiss új terminált |
+> | a `python` nem indul, de a `py` igen | ugyanez a megoldás; addig is használhatod a `py` parancsot |
+> | régi verzió jelenik meg | a gépen már volt Python: írd be, hogy `py list`, ez felsorolja a telepített változatokat; a legfrissebbet a `py install 3` parancs telepíti |
+> | macOS-t vagy Linuxot használsz | a python.org telepítője vagy a rendszered csomagkezelője kell; a parancs neve `python3` |
+
+---
+
+## 0.4 A Visual Studio Code telepítése
+
+**Cél:** a gépeden van egy szerkesztő, amelyben a programjaidat írod.
+
+> **Jó tudni: miért kell külön szerkesztő?**
+>
+> Programot a Jegyzettömbben is lehetne írni, hiszen a forráskód egyszerű szöveg. A **Visual Studio Code** (röviden VS Code) viszont színezi a kódot, már gépelés közben jelzi a hibákat, és egy kattintással futtatja a programot. Ingyenes. A hasonló nevű Visual Studio egy másik, jóval nagyobb program: a C# tanulásakor találkozol majd vele.
+
+**Működés:**
+
+1. Töltsd le a telepítőt innen: [code.visualstudio.com](https://code.visualstudio.com/). Windowson a kék *Download for Windows* gomb a megfelelő.
+2. Indítsd el a letöltött fájlt, és fogadd el a felajánlott beállításokat. Rendszergazdai jog nem kell hozzá.
+3. Indítsd el a VS Code-ot. Az első alkalommal üdvözlőablak fogad, és GitHub-bejelentkezést kínál. Erre most nincs szükséged: kattints jobb alul a *Continue without Signing In* feliratra.
+4. A következő lapon válassz színtémát, majd kattints a *Get Started* gombra. A jegyzet képein a *Light 2026* téma látszik; a sötét téma is jó, válaszd azt, amelyik nem fárasztja a szemed.
+5. Ha jobb oldalon megjelenik egy *Chat* panel, zárd be a sarkában lévő ✕ gombbal. A 0.5 feladatban végleg kikapcsolod.
+
+> **Jó tudni: miért nincs most szükség a Chat panelre?**
+>
+> A panel mögött egy mesterséges intelligencia van, amely kódot ír helyetted. Később hasznos segítség lehet, de most éppen az a cél, hogy **te** tanulj meg programozni: a vizsgán segítség nélkül kell megoldanod a feladatokat. Aki az elején a géppel íratja a megoldást, az nem tudja megítélni, jó-e, amit kapott.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Elindítod a VS Code-ot a Start menüből | megnyílik, a menüsorában *File*, *Edit*, *Selection*, *View* áll |
 
 **Továbbfejlesztési lehetőségek:**
 
 - A VS Code felülete magyarra állítható, de maradj az angolnál: a hibaüzenetek, a leírások és a későbbi munkahelyed eszközei is angolul beszélnek.
-- Nézd meg a színtémákat: *File → Preferences → Theme → Color Theme*. Válassz olyat, amelyik nem fárasztja a szemed.
+- A színtémát később is lecserélheted: *File → Preferences → Themes → Color Theme*.
+
+---
+
+## 0.5 A VS Code beállítása
+
+**Cél:** a VS Code érti a Pythont, magától ment, és szól, ha elrontod a típusokat. Ezt a beállítást egyszer kell elvégezned, utána minden fejezetben érvényes.
+
+**Működés:**
+
+1. Nyisd meg a 0.2 feladatban készített `python` mappát: *File → Open Folder…*, keresd meg a mappát, és kattints a *Mappa kiválasztása* gombra.
+2. Jelöld megbízhatónak a mappát. Ha felül a *Restricted Mode* kezdetű szürke sáv látszik, kattints benne a *Manage* feliratra, majd a *Trust* gombra. (Régebbi változatban felugró ablak kérdez rá: ott a *Yes, I trust the authors* a jó válasz.) A bizalom a mappában lévő összes almappára is érvényes, ezért elég egyszer megtenned.
+
+<p class="figure screenshot"><img src="img/screens/vscode_trust.png" alt="A Workspace Trust lap két oszlopa; a bal oldaliban bekeretezve a Trust gomb" width="560"></p>
+
+3. Telepítsd a Python bővítményt (extension). Kattints a bal oldali sávban az *Extensions* ikonra (négy kis négyzet), írd be a keresőbe, hogy `Python`, és annál, amelyiknek a kiadója a **Microsoft**, kattints az *Install* gombra. Ha már megnyitottál egy `.py` fájlt, a VS Code magától is felajánlja ezt a bővítményt.
+
+<p class="figure screenshot"><img src="img/screens/vscode_python_extension.png" alt="Az Extensions panel a Python bővítménnyel; bekeretezve az Extensions ikon és az Install gomb" width="560"></p>
+
+4. A telepítés után megnyílhat egy *Get Started with Python Development* lap: bezárhatod.
+5. Kapcsold be az automatikus mentést: *File → Auto Save*. Ha bekapcsoltad, a menüben pipa áll előtte.
+6. Kapcsold be a típusellenőrzést: *File → Preferences → Settings* (vagy **Ctrl + ,**), a keresőbe írd be, hogy `type checking mode`, és a *Python › Analysis: Type Checking Mode* beállítást állítsd `basic` értékre. A kereső alatt a *User* fül legyen kiválasztva, mert az minden mappára érvényes.
+
+<p class="figure screenshot"><img src="img/screens/vscode_type_checking.png" alt="A beállítások között a Type Checking Mode; bekeretezve a User fül és a basic érték" width="400"></p>
+
+7. Ugyanitt kapcsold ki a mesterséges intelligenciát: a keresőbe írd be, hogy `disable ai features`, és tegyél pipát a *Chat: Disable AI Features* elé. Eltűnik a *Chat* panel, és a VS Code nem ajánl fel kész kódot gépelés közben.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Megnézed az ablak tetejét | nincs ott a *Restricted Mode* sáv |
+| Az *Extensions* ikonra kattintasz | a telepített bővítmények között ott a **Python** |
+| Lenyitod a *File* menüt | az *Auto Save* előtt pipa áll |
+| A beállítások keresőjébe beírod: `type checking mode` | a beállítás értéke `basic` |
+| A beállítások keresőjébe beírod: `disable ai features` | a beállítás előtt pipa áll, *Chat* panel nincs |
+
+---
+
+## 0.6 Az első próba
+
+**Cél:** meggyőződsz róla, hogy minden a helyén van: a gépeden lefut egy egysoros program. Azt, hogy mit jelent, az 1.2 feladatban tanulod meg.
+
+**Minta kimenet:**
+
+```text
+Működik!
+```
+
+**Működés:**
+
+1. Az *Explorer* panelen (a bal oldali sáv legfelső ikonja) vidd az egeret a `python` mappanév fölé, és kattints a *New File…* ikonra.
+2. A fájl neve legyen `test.py`. A kiterjesztést is írd be.
+3. Gépeld be ezt az egy sort: `print("Működik!")`
+4. Kattints jobb felül a ▷ gombra (*Run Python File*). Alul megnyílik a terminál, és megjelenik a kimenet.
+
+<p class="figure screenshot"><img src="img/screens/vscode_window.png" alt="A VS Code ablaka az első programmal, négy számozott résszel" width="600"></p>
+
+A kép számai: ① a fájljaid listája (*Explorer*), ② a szerkesztő, ide írod a programot, ③ a futtatás gombja, ④ a terminál, itt jelenik meg a kimenet. A terminálban a kimenet előtt mindig ott áll egy hosszú sor: ez az a parancs, amellyel a VS Code elindította a programodat (a képen a felhasználó neve ki van takarva). Nem kell vele foglalkoznod.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Futtatod a programot | a terminálban megjelenik: `Működik!` |
+| Átírod a szöveget, és újra futtatod | az új szöveg jelenik meg |
+
+> **Ha nem működik**
+>
+> | Mit látsz? | Mit tegyél? |
+> |---|---|
+> | nincs ▷ gomb a jobb felső sarokban | nincs telepítve a Python bővítmény (0.5), vagy a fájl neve nem `.py` végű |
+> | felül szürke sáv: *Restricted Mode* | a mappa nem megbízható: *Manage → Trust* (0.5) |
+> | az ékezetes betűk körül kis keret van | ugyanez az ok, és ugyanez a megoldás |
+> | a VS Code azt kéri, válassz értelmezőt (*Select Interpreter*) | válaszd a listából a legnagyobb számú Pythont; ha üres a lista, a 0.3 maradt ki |
+> | a kimenet a régi szöveg | nem mentetted el a fájlt: **Ctrl + S**, és kapcsold be az *Auto Save*-et |
+
+---
+
+## Összefoglalás
+
+| Fogalom | Mit jelent? |
+|---|---|
+| program | utasítások sorozata, amelyet a gép pontosan végrehajt |
+| forráskód | a program szövege, ahogy te megírod |
+| szintaxis | az írásszabályok: hogyan kell leírni |
+| szemantika | a jelentés: mit csinál |
+| értelmező | a program, amely a forráskódodat végrehajtja: nálunk ez a Python |
+| terminál | ablak, amelybe parancsokat gépelsz, és amelybe a programod ír |
+
+Ha a 0.6 programja lefutott, a géped készen áll. Jöhet az első fejezet.
+
+---
+
+# 01 – Első lépések: az első program
+
+| | |
+|---|---|
+| **Témakör** | munkakörnyezet; az első program; kiírás (`print()`); megjegyzés; a hibaüzenetek olvasása; egész szám, valós szám, szöveg |
+| **Előfeltétel** | 00. fejezet: a Python és a VS Code telepítve és beállítva |
+| **Törzsfeladatok** | 1.1, 1.2, 1.3, 1.5, 1.6 |
+| **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+
+A program utasításait a számítógép sorban, felülről lefelé hajtja végre. Ebben a fejezetben megírod az első programjaidat, és megtanulod elolvasni, mit üzen a Python, ha valamit elrontottál. Hibázni fogsz, mindenki hibázik: a programozás nagy része a hibák megkeresése és kijavítása.
+
+---
+
+## 1.1 Munkakörnyezet
+
+**Cél:** megvan az első fejezet mappája, nyitva van a VS Code-ban, és a terminál is ebben a mappában áll.
+
+**Minta kimenet** (a VS Code termináljában):
+
+```text
+PS C:\Users\boglarka\Documents\python\ch01> «python --version»
+Python 3.15.3      ← nálad más szám is állhat itt
+```
+
+> **Jó tudni: miért kell minden fejezetnek saját mappa?**
+>
+> A VS Code mindig egy mappával dolgozik: annak a fájljait mutatja, és a terminálja is ott indul. A programod is innen keresi majd az adatfájlokat (11. fejezet). Ha rossz mappa van nyitva, a program nem találja a fájlt. Szokd meg: minden óra elején az aznapi fejezet mappáját nyitod meg.
+
+**Működés:**
+
+1. A *Dokumentumok* `python` mappájában hozz létre egy `ch01` nevű mappát (chapter 01, vagyis 1. fejezet).
+2. Nyisd meg a VS Code-ban: *File → Open Folder…* Ha felül megjelenik a *Restricted Mode* sáv, tedd megbízhatóvá a mappát (0.5 feladat). Ha a `python` mappát már megbízhatónak jelölted, ez a sáv nem jelenik meg.
+3. Nyiss terminált: *Terminal → New Terminal*.
+4. Írd be: `python --version`, és nyomj Entert.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| A terminálba beírod: `python --version` | megjelenik a verziószám, például `Python 3.15.3` |
+| Megnézed a terminál sorának elejét | a `ch01` mappád útvonalát mutatja |
+| Megnézed az *Explorer* panel tetejét | a mappa neve `ch01` |
+
+**Továbbfejlesztési lehetőségek:**
+
+- A terminálban a `dir` parancs kilistázza a mappa tartalmát. Most még üres.
 
 ---
 
@@ -185,16 +440,22 @@ Helló, világ!
 >
 > - A `print` egy **függvény** (function): egy névvel ellátott, kész művelet. A `print` azt írja ki a terminálba, amit a zárójelek között megadsz neki.
 > - A zárójelek közé írt adat neve **argumentum** (argument).
-> - A szöveget **idézőjelek** közé kell tenni. A programozók a szöveget **stringnek** hívják (magyarul karakterlánc); a Pythonban a típus neve `str`.
+> - A szöveget idézőjelek közé kell tenni. A programozók a szöveget **stringnek** hívják (magyarul karakterlánc); a Pythonban a típus neve `str`.
 > - A Python megkülönbözteti a kis- és a nagybetűt: a `print` működik, a `Print` nem.
 
 > **Új elem: a program futtatása**
 >
 > - Új fájl: a VS Code bal oldalán, az *Explorer* panelen kattints a *New File…* ikonra, és add meg a nevet kiterjesztéssel együtt: `hello.py`.
 > - Futtatás: a szerkesztő jobb felső sarkában kattints a ▷ gombra (*Run Python File*). Alul megnyílik a terminál, és megjelenik a kimenet.
-> - A futtatás mindig a **lemezre mentett** fájlt futtatja. Ha a fájl nevénél a fülön egy pötty látszik, még nincs elmentve (**Ctrl+S**). Bekapcsolt *Auto Save* mellett ezzel nincs dolgod.
+> - A futtatás mindig a lemezre mentett fájlt futtatja. Ha a fájl nevénél a fülön egy pötty látszik, még nincs elmentve (**Ctrl+S**). Bekapcsolt *Auto Save* mellett ezzel nincs dolgod.
 >
 > **Hogyan fut a programod?** A Python **értelmezett** (interpreted) nyelv: az értelmező fogja a `.py` fájlt, és sorról sorra végrehajtja. A **fordított** (compiled) nyelveknél, mint amilyen a C#, egy fordítóprogram (compiler) előbb az egész forráskódból futtatható fájlt készít, és azt indítod el.
+
+> **Háttér: honnan jön a „Hello, World!”?**
+>
+> Szinte minden nyelv tanulása ezzel a programmal kezdődik. A szokás Brian Kernighan nevéhez fűződik: az első ismert változat az ő 1972-es oktatóanyagában szerepel, igazán ismertté pedig az 1978-as *The C Programming Language* című könyv tette, amelyet Dennis Ritchie-vel írt.
+>
+> A program azóta próba is. Ha lefut, akkor a szerkesztő és az értelmező is rendben van a gépeden.
 
 **Működés:**
 
@@ -287,7 +548,7 @@ Kelt: Budapest
 |---|---|
 | Futtatod a programot | a keret jobb oldala egyenes: minden sor ugyanolyan hosszú |
 | Megszámolod a kimenet sorait | a névjegy hat sor, utána egy üres sor, majd a keltezés |
-| Megnézed a kimenetet | a megjegyzések szövege **nem** jelenik meg |
+| Megnézed a kimenetet | a megjegyzések szövege nem jelenik meg |
 | Az egyik `print` elé `#` jelet írsz, és futtatod | az a sor hiányzik a kimenetből |
 
 **Továbbfejlesztési lehetőségek:**
@@ -360,7 +621,7 @@ Szo 11-14
 4. Egy üres sor után írd ki a ház kedvencét: a neve idézőjelek között jelenjen meg.
 5. A menü árát három argumentummal írd ki: szöveg, szám, szöveg.
 6. A telefonszámot négy darabból rakd össze a `sep` segítségével. Az „Asztalfoglalás:” felirat külön `print()` legyen, és a telefonszám ugyanabban a sorban folytatódjon.
-7. A nyitvatartás három sorát **egyetlen** `print()` írja ki.
+7. A nyitvatartás három sorát egyetlen `print()` írja ki.
 
 **Ellenőrizd:**
 
@@ -422,9 +683,9 @@ print(5. vaj)
 >
 > Alulról felfelé olvasd:
 >
-> 1. **Az utolsó sor** a hiba fajtája és rövid leírása.
+> 1. Az utolsó sor a hiba fajtája és rövid leírása.
 > 2. Fölötte a hibás sor, alatta egy `^` jel mutatja, hol akadt el a Python.
-> 3. A `line 3` a **sor száma** a fájlban. A VS Code a sorok elé írja a sorszámot.
+> 3. A `line 3` a sor száma a fájlban. A VS Code a sorok elé írja a sorszámot.
 >
 > | Hiba | Mit jelent? | Tipikus ok |
 > |---|---|---|
@@ -433,9 +694,15 @@ print(5. vaj)
 > | `NameError` | a Python nem ismeri ezt a nevet | elgépelt név, nagybetű kisbetű helyett, lemaradt idézőjel |
 > | `TypeError` | a művelet nem végezhető el ilyen típusú adatokkal | szöveg és szám összeadása |
 >
-> **A Python egyszerre csak egy hibát mutat.** Javítsd ki, futtasd újra, és jön a következő. A hiba néha nem abban a sorban van, amelyet az üzenet mutat, hanem az előzőben: ha egy sorban nem találod, nézd meg a fölötte lévőt is.
+> A Python egyszerre csak egy hibát mutat. Javítsd ki, futtasd újra, és jön a következő. A hiba néha nem abban a sorban van, amelyet az üzenet mutat, hanem az előzőben: ha egy sorban nem találod, nézd meg a fölötte lévőt is.
 >
 > A VS Code már gépelés közben piros hullámvonallal jelzi a gyanús részeket. Vidd fölé az egeret, és megmutatja az okát.
+
+> **Háttér: az első „bug”**
+>
+> A programhibát az egész világon *bug*nak, vagyis bogárnak hívják, a hibakeresés ezért *debugging*. A szó a mérnökök nyelvében régi: Thomas Edison már az 1870-es években így nevezte az elektromos berendezések hibáit.
+>
+> A leghíresebb bogár azonban igazi volt. 1947-ben a Harvard Egyetem Mark II számítógépe hibázott, és a kezelői az egyik relében egy beszorult molylepkét találtak. Beragasztották a gép naplójába ezzel a megjegyzéssel: „az első eset, amikor tényleg bogarat találtunk”. A történetet Grace Hopper, a programozás egyik úttörője tette ismertté.
 
 **Működés:**
 
@@ -482,10 +749,10 @@ Fejenként (4 fő): 1371.25 Ft
 
 > **Új elem: számok és műveletek**
 >
-> Az idézőjel nélkül írt szám **szám**, és számolni lehet vele. A Python kétféle számot ismer:
+> Az idézőjel nélkül írt szám szám, és számolni lehet vele. A Python kétféle számot ismer:
 >
 > - **egész szám** (integer), a típus neve `int`: `3`, `899`, `-12`
-> - **valós szám**, más néven lebegőpontos szám (floating-point number), a típus neve `float`: `2.5`, `1371.25`. A tizedesjel **pont**, nem vessző!
+> - **valós szám**, más néven lebegőpontos szám (floating-point number), a típus neve `float`: `2.5`, `1371.25`. A tizedesjel pont, nem vessző!
 >
 > | Művelet | Jel | Példa | Eredmény |
 > |---|---|---|---|
@@ -644,7 +911,7 @@ Vác szép hely. Üdv a tanfolyamon!
 > ```
 >
 > - Az `=` jel itt nem egyenlőséget jelent, hanem **értékadást** (assignment): a jobb oldalon álló érték bekerül a bal oldalon álló változóba. Úgy olvasd: „a `name` legyen `"Boglárka"`”.
-> - A változó neve idézőjel **nélkül** áll. A `print(name)` a változó tartalmát írja ki, a `print("name")` magát a `name` szót.
+> - A változó neve idézőjel nélkül áll. A `print(name)` a változó tartalmát írja ki, a `print("name")` magát a `name` szót.
 >
 > **Névadás:**
 >
@@ -661,7 +928,7 @@ Vác szép hely. Üdv a tanfolyamon!
 > name = input("Hogy hívnak? ")
 > ```
 >
-> Az `input()` függvény kiírja a zárójelben megadott kérdést, megvárja, amíg a felhasználó begépel valamit és **Entert** nyom, majd a begépelt szöveget **visszaadja**. Az értékadás ezt teszi el a `name` változóba. A kérdés végére tegyél szóközt, hogy a válasz ne tapadjon hozzá.
+> Az `input()` függvény kiírja a zárójelben megadott kérdést, megvárja, amíg a felhasználó begépel valamit és **Entert** nyom, majd a begépelt szöveget visszaadja. Az értékadás ezt teszi el a `name` változóba. A kérdés végére tegyél szóközt, hogy a válasz ne tapadjon hozzá.
 >
 > A futó program a terminálban vár rád: kattints a terminálba, ott gépeld be a választ.
 
@@ -710,7 +977,7 @@ Havi bruttó fizetés (Ft): «450000»
 
 > **Új elem: típuskonverzió (`int()`)**
 >
-> Az `input()` **mindig szöveget** (`str`) ad vissza, akkor is, ha számjegyeket gépeltél be. Próbáld ki:
+> Az `input()` mindig szöveget (`str`) ad vissza, akkor is, ha számjegyeket gépeltél be. Próbáld ki:
 >
 > ```python
 > salary = input("Havi bruttó fizetés (Ft): ")
@@ -736,11 +1003,21 @@ Havi bruttó fizetés (Ft): «450000»
 > name: str = input("Hogy hívnak? ")
 > ```
 >
-> A Python futás közben nem ellenőrzi a jelölést, de a VS Code igen: ha bekapcsoltad a típusellenőrzést (1.1 feladat), aláhúzza, ha a változóba más típusú adat kerülne. A jelölés tehát nem alakít át semmit, csak kimondja a szándékodat, hogy a szerkesztő számon kérhesse.
+> A Python futás közben nem ellenőrzi a jelölést, de a VS Code igen: ha bekapcsoltad a típusellenőrzést (0.5 feladat), aláhúzza, ha a változóba más típusú adat kerülne. A jelölés tehát nem alakít át semmit, csak kimondja a szándékodat, hogy a szerkesztő számon kérhesse.
 >
-> Mostantól **minden változót type hinttel** hozunk létre. Sok más nyelvben, például a C#-ban, ez nem választható, hanem kötelező.
+> <p class="figure screenshot"><img src="img/screens/vscode_type_error.png" alt="A quantity: int = &quot;3&quot; sorban a VS Code pirossal aláhúzza a szöveget" width="400"></p>
+>
+> A képen a `quantity` egész számnak van szánva, de szöveget kapna: a hibás rész piros aláhúzást kap, még a futtatás előtt.
+>
+> Mostantól minden változót type hinttel hozunk létre. Sok más nyelvben, például a C#-ban, ez nem választható, hanem kötelező.
 >
 > Az interneten és más könyvekben talált Python-kódban a változók mellől a típusjelölés többnyire hiányzik. Ez nem hiba: a Python nem követeli meg, a program nélküle is ugyanúgy fut. Mi azért írjuk ki, mert segít a szerkesztőnek és az olvasónak, és előkészíti a következő nyelvet.
+
+> **Háttér: kinek szól a típus?**
+>
+> A nyelvek két táborra oszlanak aszerint, mikor derül ki, hogy rossz típusú adat van egy változóban. A **statikusan típusos** nyelvekben (C#, Java) a változó típusa rögzített, és a fordító a program indítása előtt ellenőrzi. A **dinamikusan típusos** nyelvekben (Python, JavaScript) a típus az értékhez tartozik, ugyanaz a változó később mást is tárolhat, és a hiba csak futás közben jön elő.
+>
+> A type hint a kettő között van: a Python átugorja, a szerkesztő viszont ellenőrzi helyetted. A gyakorlott Python-fejlesztők nagyobb programban ezért használják, te pedig így könnyebben váltasz majd C#-ra.
 
 **Működés:**
 
@@ -779,8 +1056,8 @@ Hány eurót váltasz? «120.5»
 
 > **Új elem: valós szám bekérése és kiírása**
 >
-> - A `float()` függvény a szövegből valós számot készít: `eur: float = float(input("Hány eurót váltasz? "))`. A tizedesjel itt is **pont**: a `120,5` hibát okoz.
-> - Az f-stringben a változó neve után kettősponttal megadhatod a kiírás formáját. A `:.2f` jelentése: valós szám, **két tizedesjegyre** kerekítve.
+> - A `float()` függvény a szövegből valós számot készít: `eur: float = float(input("Hány eurót váltasz? "))`. A tizedesjel itt is pont: a `120,5` hibát okoz.
+> - Az f-stringben a változó neve után kettősponttal megadhatod a kiírás formáját. A `:.2f` jelentése: valós szám, két tizedesjegyre kerekítve.
 >
 > ```python
 > price: float = 1234.5678
@@ -795,7 +1072,7 @@ Hány eurót váltasz? «120.5»
 
 > **Új elem: konstans**
 >
-> Azt az értéket, amely a program futása közben nem változik, a program elején adjuk meg, **csupa nagybetűs** névvel. Ez a **konstans** (constant):
+> Azt az értéket, amely a program futása közben nem változik, a program elején adjuk meg, csupa nagybetűs névvel. Ez a **konstans** (constant):
 >
 > ```python
 > EUR_RATE: float = 392.5    # 1 euró ára forintban
@@ -859,7 +1136,7 @@ Két réteghez 13.7 liter festék kell.
 > print((2 + 3) * 4)    # 20
 > ```
 >
-> **Hosszú számítást bonts lépésekre**, és minden részeredménynek adj beszédes nevet. Így könnyebb megtalálni a hibát, és a kód magától elmondja, mit számol.
+> Hosszú számítást bonts lépésekre, és minden részeredménynek adj beszédes nevet. Így könnyebb megtalálni a hibát, és a kód magától elmondja, mit számol.
 
 **Működés:**
 
@@ -958,7 +1235,7 @@ Felvenni kívánt összeg (Ft): «87000»
 > amount = amount % 10000    # az amount új értéke 7000
 > ```
 >
-> Matematikában ez a sor értelmetlen lenne, programban mindennapos: előbb kiszámolódik a jobb oldal a **régi** értékkel, az eredmény pedig bekerül a változóba.
+> Matematikában ez a sor értelmetlen lenne, programban mindennapos: előbb kiszámolódik a jobb oldal a régi értékkel, az eredmény pedig bekerül a változóba.
 >
 > Mivel ez nagyon gyakori, van rövidebb írásmódja:
 >
@@ -1015,7 +1292,7 @@ Szükséges üzemanyag: 13.76 liter
 
 > **Új elem: kerekítés (`round()`)**
 >
-> A `round()` függvény **magát az értéket** kerekíti, nem csak a kiírást:
+> A `round()` függvény magát az értéket kerekíti, nem csak a kiírást:
 >
 > ```python
 > print(round(8462.4))       # 8462    egészre kerekít, az eredmény int
@@ -1025,7 +1302,7 @@ Szükséges üzemanyag: 13.76 liter
 > Mikor melyiket használd?
 >
 > - Ha csak a kiírás legyen rövidebb: `f"{value:.2f}"`.
-> - Ha a kerekített értékkel akarsz **tovább számolni**, vagy egész számra van szükséged (forint, darab): `round()`.
+> - Ha a kerekített értékkel akarsz tovább számolni, vagy egész számra van szükséged (forint, darab): `round()`.
 
 **Működés:**
 
@@ -1046,7 +1323,7 @@ Szükséges üzemanyag: 13.76 liter
 
 - Négyen utaztok: írd ki az egy főre jutó költséget egész forintra kerekítve.
 - Oda-vissza útra számolj.
-- Próbáld ki: `round(2.5)` és `round(3.5)`. A Python a pontosan félre végződő számot a legközelebbi **páros** egész felé kerekíti, ezért az első eredménye `2`, a másodiké `4`.
+- Próbáld ki: `round(2.5)` és `round(3.5)`. A Python a pontosan félre végződő számot a legközelebbi páros egész felé kerekíti, ezért az első eredménye `2`, a másodiké `4`.
 
 ---
 
@@ -1075,7 +1352,7 @@ Testtömegindex: 22.7
 
 **Működés:**
 
-1. Új fájl: `bmi.py`. Kérd be a tömeget kilogrammban és a magasságot **centiméterben**.
+1. Új fájl: `bmi.py`. Kérd be a tömeget kilogrammban és a magasságot centiméterben.
 2. Váltsd át a magasságot méterre egy új változóba. Jó szokás a mértékegységet a változó nevébe írni: `height_cm`, `height_m`.
 3. Számold ki a testtömegindexet, és írd ki egy tizedesjegyre.
 
@@ -1271,7 +1548,13 @@ print(f"{'Összesen':<16}{total:>8} Ft")
 8. **Hordó és kancsó.** Kérd be egy hordó és egy kancsó térfogatát literben, egész számként. Hány teli kancsó mérhető ki a hordóból, és mennyi marad benne?
 9. **Utolsó számjegyek.** Kérj be egy legalább háromjegyű egész számot, és írd ki külön az utolsó számjegyét, majd az utolsó két számjegyéből álló számot.
 
-> **Vizsgaszemmel.** Az ágazati alapvizsga első részfeladata (8 pont) jellemzően ennyit kér: egy-két bekérés, típuskonverzió, egy számítás, formázott kiírás. A korábbi évek feladatsorainak átdolgozott változata a kiegészítők F függelékében van. Az F.12 első feladatát már most meg tudod oldani.
+> **Vizsgaszemmel.** Az ágazati alapvizsga első részfeladata (8 pont) jellemzően ennyit kér:
+>
+> - egy-két bekérés és típuskonverzió;
+> - egy számítás;
+> - formázott kiírás.
+>
+> A kiegészítők F függelékében tizenöt teljes gyakorló feladatsor van. Az F.1 és az F.15 első feladatát már most meg tudod oldani.
 
 ---
 
@@ -1330,11 +1613,11 @@ Jó utat!
 > | `==` | egyenlő | `5 == 5` |
 > | `!=` | nem egyenlő | `5 != 3` |
 >
-> Az egyenlőség jele a **dupla** egyenlőségjel. Az egyszeres (`=`) az értékadás: az nem kérdez, hanem beállít.
+> Az egyenlőség jele a dupla egyenlőségjel. Az egyszeres (`=`) az értékadás: az nem kérdez, hanem beállít.
 
 > **Új elem: `if` és a behúzás**
 >
-> Az `if` (ha) után egy **feltétel** (condition) áll, a sor végén kettőspont. Az alatta lévő, **beljebb húzott** sorok csak akkor futnak le, ha a feltétel igaz:
+> Az `if` (ha) után egy **feltétel** (condition) áll, a sor végén kettőspont. Az alatta lévő, beljebb húzott sorok csak akkor futnak le, ha a feltétel igaz:
 >
 > ```python
 > if temperature < 0:
@@ -1345,7 +1628,13 @@ Jó utat!
 >
 > Az összetartozó, egyformán behúzott sorok egy **blokkot** (block) alkotnak. A Pythonban a behúzás nem díszítés: ebből tudja a program, mi tartozik az `if`-hez. A blokk ott ér véget, ahol a sorok újra a margón kezdődnek.
 >
-> A behúzás mindig **négy szóköz**. Nem kell számolgatnod: a kettőspont utáni **Enter** után a VS Code magától beljebb kezd, a **Tab** négy szóközt ír be, a **Shift+Tab** egy szinttel kijjebb hoz.
+> A behúzás mindig négy szóköz. Nem kell számolgatnod: a kettőspont utáni **Enter** után a VS Code magától beljebb kezd, a **Tab** négy szóközt ír be, a **Shift+Tab** egy szinttel kijjebb hoz.
+
+> **Háttér: igaz vagy hamis: George Boole**
+>
+> Az igaz–hamis értékekkel való számolást George Boole angol matematikus írta le, a fő műve 1854-ben jelent meg. Nála az „és”, a „vagy” és a „nem” ugyanolyan művelet, mint a számoknál az összeadás. Az ő nevét őrzi a `bool` típus.
+>
+> A számítógéppel C. E. Shannon amerikai mérnök kapcsolta össze 1937-ben: megmutatta, hogy a kapcsolókból épített áramkörök éppen Boole szabályai szerint működnek. A mai processzorok is ilyen kapcsolók milliárdjaiból állnak.
 
 **Működés:**
 
@@ -1513,7 +1802,7 @@ A díjszabás: 6 éves kor alatt ingyenes; 6 és 17 év között diákjegy, 1900
 >     print("…")
 > ```
 >
-> A Python **felülről lefelé** vizsgálja a feltételeket, és **az első igaz ágnál megáll**: azt végrehajtja, a többit meg sem nézi. Ezért a második feltételbe nem kell beleírni, hogy az életkor legalább 6: ha a program odáig eljutott, az első feltétel biztosan hamis volt.
+> A Python felülről lefelé vizsgálja a feltételeket, és **az első igaz ágnál megáll**: azt végrehajtja, a többit meg sem nézi. Ezért a második feltételbe nem kell beleírni, hogy az életkor legalább 6: ha a program odáig eljutott, az első feltétel biztosan hamis volt.
 >
 > Ebből következik, hogy **a feltételek sorrendje számít**. Ha az `age < 18` állna elöl, a négyéves gyerek is diákjegyet kapna. Az `else` ág a végén minden maradék esetet elkap; el is hagyható, ha nincs rá szükség.
 
@@ -1532,7 +1821,7 @@ A díjszabás: 6 éves kor alatt ingyenes; 6 és 17 év között diákjegy, 1900
 | `64`, majd `65` | felnőttjegy, majd nyugdíjasjegy |
 | Felcseréled az első két ágat (`age < 18` kerül előre) | az 5 éves is diákjegyet kap: a sorrend számít |
 
-Az elágazásokat mindig a **határokon** próbáld ki: ott derül ki, hogy `<` vagy `<=` kell-e. A legtöbb hiba éppen egy ilyen eggyel elcsúszott határ.
+Az elágazásokat mindig a határokon próbáld ki: ott derül ki, hogy `<` vagy `<=` kell-e. A legtöbb hiba éppen egy ilyen eggyel elcsúszott határ.
 
 **Továbbfejlesztési lehetőségek:**
 
@@ -1557,7 +1846,7 @@ A ponthatárok: 40 pont alatt elégtelen (1), 40-től elégséges (2), 50-től k
 
 > **Új elem: értékadás az ágakban, kiírás a végén**
 >
-> Az előző feladatban minden ágban külön `print()` állt. Ha később változtatnál a kiírás szövegén, négy helyen kellene átírnod. Jobb, ha az ágak csak **kiszámolják** az eredményt, és a kiírás egyetlen helyen, az elágazás után történik:
+> Az előző feladatban minden ágban külön `print()` állt. Ha később változtatnál a kiírás szövegén, négy helyen kellene átírnod. Jobb, ha az ágak csak kiszámolják az eredményt, és a kiírás egyetlen helyen, az elágazás után történik:
 >
 > ```python
 > grade: int = 0
@@ -1573,7 +1862,7 @@ A ponthatárok: 40 pont alatt elégtelen (1), 40-től elégséges (2), 50-től k
 > print(f"Érdemjegy: {grade} ({text})")
 > ```
 >
-> A változókat az elágazás **előtt** hozd létre kezdőértékkel: a type hintet így csak egyszer kell kiírni, és a változó akkor is létezik, ha egyik ág sem adna neki értéket. Az `""` az **üres szöveg**: nulla karakterből áll.
+> A változókat az elágazás előtt hozd létre kezdőértékkel: a type hintet így csak egyszer kell kiírni, és a változó akkor is létezik, ha egyik ág sem adna neki értéket. Az `""` az **üres szöveg**: nulla karakterből áll.
 >
 > Egy ágban több utasítás is állhat. Mindegyik ugyanolyan mélyen van behúzva.
 
@@ -1622,7 +1911,7 @@ Nem jó, a helyes válasz: ly (golyó).
 
 > **Új elem: szövegek összehasonlítása**
 >
-> Szövegeket is össze lehet hasonlítani az `==` és a `!=` operátorral. Két szöveg akkor egyenlő, ha **karakterre** megegyezik. A kis- és a nagybetű különböző karakter, és a szóköz is számít:
+> Szövegeket is össze lehet hasonlítani az `==` és a `!=` operátorral. Két szöveg akkor egyenlő, ha karakterre megegyezik. A kis- és a nagybetű különböző karakter, és a szóköz is számít:
 >
 > ```python
 > print("ly" == "ly")     # True
@@ -1632,7 +1921,7 @@ Nem jó, a helyes válasz: ly (golyó).
 
 > **Új elem: `lower()`, az első metódus**
 >
-> A `lower()` a szöveg csupa kisbetűs változatát adja vissza. Nem a zárójelébe írod a szöveget, mint a `print()` esetén, hanem **a szöveg után, ponttal** hívod meg:
+> A `lower()` a szöveg csupa kisbetűs változatát adja vissza. Nem a zárójelébe írod a szöveget, mint a `print()` esetén, hanem a szöveg után, ponttal hívod meg:
 >
 > ```python
 > answer: str = input("Válasz: ")
@@ -1684,8 +1973,8 @@ A szabály: szökőév az az év, amely osztható 4-gyel, de 100-zal nem; a 400-
 >
 > | Operátor | Jelentés | Mikor igaz? |
 > |---|---|---|
-> | `and` | és | ha **mindkét** oldala igaz |
-> | `or` | vagy | ha **legalább az egyik** oldala igaz |
+> | `and` | és | ha mindkét oldala igaz |
+> | `or` | vagy | ha legalább az egyik oldala igaz |
 > | `not` | nem | ha az utána álló feltétel hamis |
 >
 > ```python
@@ -1695,15 +1984,21 @@ A szabály: szökőév az az év, amely osztható 4-gyel, de 100-zal nem; a 400-
 > print(not age < 18)              # True
 > ```
 >
-> Mindkét oldalra **teljes feltételt** kell írni: az `age >= 18 and < 65` hibás. A hétköznapi „vagy” gyakran kizáró (kávé vagy tea); az `or` akkor is igaz, ha mindkét oldala teljesül.
+> Mindkét oldalra teljes feltételt kell írni: az `age >= 18 and < 65` hibás. A hétköznapi „vagy” gyakran kizáró (kávé vagy tea); az `or` akkor is igaz, ha mindkét oldala teljesül.
 >
-> A műveleti sorrend: előbb a `not`, utána az `and`, végül az `or`. Ha `and` és `or` keveredik, tedd ki a **zárójelet**, akkor is, ha a sorrend miatt nem volna kötelező: így az olvasónak nem kell fejben tartania a szabályt.
+> A műveleti sorrend: előbb a `not`, utána az `and`, végül az `or`. Ha `and` és `or` keveredik, tedd ki a zárójelet, akkor is, ha a sorrend miatt nem volna kötelező: így az olvasónak nem kell fejben tartania a szabályt.
+
+> **Háttér: a szökőév és egy híres hiba**
+>
+> A szabály 1582 óta érvényes, amikor XIII. Gergely pápa bevezette a ma is használt naptárat. A Föld valamivel kevesebb, mint 365 és negyed nap alatt kerüli meg a Napot, ezért marad ki néhány századforduló: 1900 nem volt szökőév, 2000 az volt.
+>
+> A szabály második felét könnyű elfelejteni. A nyolcvanas évek népszerű táblázatkezelője, a Lotus 1-2-3 az 1900-as évet szökőévnek vette, és az Excel a kompatibilitás miatt átvette ezt. Az Excelben ezért ma is létezik 1900. február 29.
 
 **Működés:**
 
 1. Új fájl: `leap_year.py`.
 2. Kérd be az évszámot egész számként.
-3. Írd fel a szabályt egyetlen feltételként: (osztható 4-gyel **és** nem osztható 100-zal) **vagy** osztható 400-zal.
+3. Írd fel a szabályt egyetlen feltételként: (osztható 4-gyel és nem osztható 100-zal) vagy osztható 400-zal.
 4. Írd ki az eredményt.
 
 **Ellenőrizd:**
@@ -1748,7 +2043,7 @@ Nullával nem lehet osztani.
 
 > **Új elem: egymásba ágyazott elágazás**
 >
-> Egy ág belsejében újabb elágazás is állhat. A belső elágazás **egy szinttel beljebb**, nyolc szóközzel kezdődik:
+> Egy ág belsejében újabb elágazás is állhat. A belső elágazás egy szinttel beljebb, nyolc szóközzel kezdődik:
 >
 > ```python
 > if operation == "/":
@@ -1838,7 +2133,7 @@ A szükséges geometria:
 
 > **Jó tudni: miért egész számok az oldalak?**
 >
-> A 2.3 feladatban láttad, hogy a valós számokkal végzett számítás a sokadik tizedesjegyben pontatlan lehet: a `0.1 + 0.2 == 0.3` feltétel hamis. Ezért valós számok **egyenlőségét** nem szokás vizsgálni, a Pitagorasz-tétel pedig éppen egyenlőséget kérdez. Egész számokkal a számítás pontos.
+> A 2.3 feladatban láttad, hogy a valós számokkal végzett számítás a sokadik tizedesjegyben pontatlan lehet: a `0.1 + 0.2 == 0.3` feltétel hamis. Ezért valós számok egyenlőségét nem szokás vizsgálni, a Pitagorasz-tétel pedig éppen egyenlőséget kérdez. Egész számokkal a számítás pontos.
 
 **Működés:**
 
@@ -1896,7 +2191,7 @@ Ilyen kávénk nincs.
 >
 > Az `if`–`elif` lánc ágai **kizárják egymást**: legfeljebb egy fut le közülük. A kávé fajtája ilyen, hiszen egyszerre csak egyfélét választasz.
 >
-> A cukor és a saját pohár viszont **független** egymástól: lehet, hogy mindkettő kell, lehet, hogy egyik sem. Ezekhez két külön `if` tartozik, `elif` nélkül, és mindkettőt megvizsgálja a program:
+> A cukor és a saját pohár viszont független egymástól: lehet, hogy mindkettő kell, lehet, hogy egyik sem. Ezekhez két külön `if` tartozik, `elif` nélkül, és mindkettőt megvizsgálja a program:
 >
 > ```python
 > if sugar == "i":
@@ -2080,7 +2375,11 @@ print(f"Fizetendő: {order_value + fee} Ft")
 10. **Hány napos a hónap?** Kérd be egy hónap sorszámát (1–12) és az évszámot, és írd ki, hány napos az a hónap. A februárhoz használd fel a szökőév szabályát.
 11. **Kő, papír, olló.** Két játékos egymás után begépeli a választását (`kő`, `papír` vagy `olló`). A program írja ki, ki nyert, vagy azt, hogy döntetlen. Az érvénytelen választást jelezze.
 
-> **Vizsgaszemmel.** Az alapvizsga második részfeladatában (14 pont) jellemzően elágazás is van: a program besorol, ellenőriz vagy kiértékel egy választ. Javításkor az számít, hogy **minden ág** jól működik-e, ezért a kész programot a határokon és a hibás adatokkal is próbáld ki, ahogy az „Ellenőrizd” táblázatokban láttad. Ami a teljes feladatokhoz még hiányzik, az az ismétlés és a véletlen: a következő fejezet erről szól.
+> **Vizsgaszemmel.** Az alapvizsga második részfeladatában (14 pont) jellemzően elágazás is van: a program besorol, ellenőriz vagy kiértékel egy választ.
+>
+> - Javításkor az számít, hogy **minden ág** jól működik-e.
+> - A kész programot a határokon és a hibás adatokkal is próbáld ki, ahogy az „Ellenőrizd” táblázatokban láttad.
+> - Ami még hiányzik a teljes feladatokhoz: az ismétlés és a véletlen. A következő fejezet erről szól.
 
 ---
 
@@ -2141,6 +2440,12 @@ Kilövés!
 > **Új elem: végtelen ciklus**
 >
 > Ha a léptetés kimarad, a feltétel örökre igaz marad, és a program soha nem áll le. Ez a **végtelen ciklus** (infinite loop). A futó programot a terminálban a **Ctrl+C** billentyűkombinációval állíthatod le: előbb kattints a terminálba, utána nyomd meg. A terminálban ilyenkor `KeyboardInterrupt` üzenet jelenik meg, ez nem hiba, csak a megszakítás jele.
+
+> **Háttér: meg lehet mondani előre, hogy egy program leáll-e?**
+>
+> Hasznos volna egy eszköz, amely minden programról megmondja, végtelen ciklusba kerül-e. Ilyen nem létezik, és nem azért, mert még senki nem írta meg: bizonyítható, hogy **nem is lehet** megírni. Az alapgondolat Alan Turing angol matematikusé, aki 1936-ban, az első számítógépek előtt, egy képzeletbeli gépen vizsgálta, mit lehet egyáltalán kiszámolni. A kérdést később *halting problem* (megállási probléma) néven ismerték meg.
+>
+> Egy-egy konkrét ciklusról persze te el tudod dönteni: nézd meg, változik-e valami a ciklusmagban, ami a feltételt hamissá teheti.
 
 **Működés:**
 
@@ -2222,7 +2527,7 @@ Terület: 20.25 cm2
 - Kérj be egy téglalapot: mindkét oldalára külön ciklus vigyázzon.
 - Írd át a 3.5 feladatot (érdemjegy pontszámból) úgy, hogy a pontszámot addig kérje, amíg az 0 és 100 közé nem esik.
 
-*Pythonosabban: kiegészítők, D.10 (kivételkezelés: `try`–`except`).*
+*Folytatása: 14.2 (bekérés kivételkezeléssel).*
 
 ---
 
@@ -2326,6 +2631,12 @@ A te kimeneted más lesz, és minden futtatáskor változik: éppen ez a lényeg
 >
 > A saját fájlodat soha ne nevezd el `random.py`-nak. A Python ilyenkor a te fájlodat tölti be a modul helyett, és a program hibaüzenettel leáll. Ugyanez igaz a többi modul nevére is (`math.py`, `time.py`).
 
+> **Háttér: mennyire véletlen a véletlen?**
+>
+> A számítógép szabályokat követ, magától nem tud véletlent kitalálni. A `random` modul egy kezdőszámból (seed, vagyis mag) bonyolult számolással állítja elő a következő számot, abból a következőt. Az eredmény véletlennek **látszik**, ezért a neve álvéletlen (pseudorandom).
+>
+> Ha a programod elejére beírod, hogy `random.seed(1)`, minden futásnál ugyanazokat a számokat kapod. Hibakereséskor ez hasznos, jelszóhoz viszont a `random` nem való: arra a Pythonban a `secrets` modul készült.
+
 **Működés:**
 
 1. Új fájl: `dice.py`. Az első sora az `import`.
@@ -2398,7 +2709,7 @@ Bedobott összeg (0 = vége): «0»
 > 5. Az **F10** (*Step Over*) végrehajtja a kiemelt sort, és a következőn áll meg. Lépkedj, és figyeld, hogyan változik a `total` és a `count`. Amikor a program bekérésnél vár, a terminálba kell gépelned.
 > 6. Az **F5** (*Continue*) a következő töréspontig futtatja a programot, a **Shift+F5** (*Stop*) leállítja.
 >
-> A végén kapcsold ki a töréspontot: kattints újra a piros pöttyre. A hibakereső nem csak hibás programhoz jó: ha egy ciklus működését nem érted, léptesd végig vele.
+> A végén kapcsold ki a töréspontot: kattints újra a piros pöttyre. A futtatás gombja megjegyzi az utolsó választást: ha hibakereső nélkül futtatnál, a kis nyílnál válaszd újra a *Run Python File* parancsot. A hibakereső nem csak hibás programhoz jó: ha egy ciklus működését nem érted, léptesd végig vele.
 
 **Működés:**
 
@@ -2835,7 +3146,11 @@ print(f"Megvan! {weeks} hét alatt {saved} Ft-ot gyűjtöttél.")
 9. **Felezés.** Egy 1024 lapos papírköteget addig felezel, amíg egyetlen lap nem marad. Írd ki minden felezés után a lapok számát, a végén a felezések számát. Használj egész osztást.
 10. **Kő, papír, olló a gép ellen.** A gép véletlenül választ (sorsolj 1 és 3 között, és elágazással rendelj hozzá szöveget), te begépeled a választásod. A játék addig tart, amíg valaki három kört meg nem nyer.
 
-> **Vizsgaszemmel.** Az alapvizsga második részfeladata (14 pont) az utóbbi években jellemzően egy rövid játék: véletlen érték, ismétlés, amíg a játékos nem nyer vagy el nem fogynak a próbálkozásai, a végén kiértékelés. Ilyen játék a kiegészítők F.10, F.11 és F.12 feladatsorának második feladata is; ezekhez már saját függvény is kell, ezért a 07. fejezet után vedd elő őket. Mielőtt egy játékot késznek tekintesz, próbáld ki rajta a 4.7 „Ellenőrizd” táblázatának eseteit: hibás bevitel, győzelem, vereség.
+> **Vizsgaszemmel.** Az alapvizsga második részfeladata (14 pont) az utóbbi években jellemzően egy rövid játék.
+>
+> - A váza: véletlen érték; ismétlés, amíg a játékos nem nyer, vagy el nem fogynak a próbálkozásai; a végén kiértékelés.
+> - Mielőtt egy játékot késznek tekintesz, próbáld ki rajta a 4.7 „Ellenőrizd” táblázatának eseteit: hibás bevitel, győzelem, vereség.
+> - Ilyen játék a kiegészítők F.1, F.13, F.14 és F.15 feladatsorának második feladata. A többséghez saját függvény is kell: a 07. fejezet után vedd elő őket.
 
 ---
 
@@ -3237,6 +3552,12 @@ A L M A
 >
 > A második alak rövidebb, és nem lehet benne elrontani az indexet. Amikor csak teheted, ezt használd.
 
+> **Háttér: az ASCII-tól a Unicode-ig**
+>
+> A számítógép a betűket is számként tárolja; hogy melyik szám melyik betű, azt egy kódtábla mondja meg. Az 1963-as amerikai ASCII tábla 128 jelet ismert, ékezetes betű nem fért bele. Később minden nyelvterület saját kiegészítést kapott: a nyugat-európaiból hiányzott az ő és az ű, ezért áll régi feliratokon néha „õ” és „û”.
+>
+> A megoldás a **Unicode** (1991): egyetlen közös tábla a világ minden írásának, az emojikkal együtt. A Python szövegei ezt használják. Egy betű számát az `ord("ű")`, a számhoz tartozó betűt a `chr(369)` adja meg.
+
 **Működés:**
 
 1. Új fájl: `spelling_out.py`.
@@ -3623,7 +3944,11 @@ print(f"Szóközök száma: {spaces}")
 10. **Fájlnevek.** Kérj be egy fájlnevet, és írd ki, kép-e (`.png` vagy `.jpg` a vége), Python-program-e (`.py`), vagy egyéb. A kis- és nagybetű ne számítson.
 11. **Számjegyek összege.** Kérj be egy pozitív egész számot **szövegként**, és add össze a számjegyeit: járd be a szöveget, és minden karaktert alakíts számmá.
 
-> **Vizsgaszemmel.** Az alapvizsga első részfeladatában több évben szöveggel kellett dolgozni: a 2022-es feladatsorban például egy legalább kilenc karakterből álló szöveget kellett kisbetűssé alakítva, visszafelé kiírni (kiegészítők, F.3). A harmadik részfeladatban pedig minden sort szét kell szedni és meg kell tisztítani: a `strip()` ott is az első lépés lesz. A `range()` felső határát és a szeletek záróindexét mindig ellenőrizd egy olyan esettel, ahol éppen a határ a kérdés.
+> **Vizsgaszemmel.** Szöveggel az alapvizsgán két helyen is dolgozol.
+>
+> - Az első részfeladatban több évben szöveget kellett átalakítani: 2022-ben például egy legalább kilenc karakteres szöveget kisbetűssé tenni és visszafelé kiírni (kiegészítők, F.6).
+> - A harmadik részfeladatban minden sort szét kell szedni és meg kell tisztítani: a `strip()` ott is az első lépés.
+> - A `range()` felső határát és a szeletek záróindexét mindig ellenőrizd egy olyan esettel, ahol éppen a határ a kérdés.
 
 ---
 
@@ -3693,6 +4018,12 @@ Az első: kenyér, az utolsó: sajt
 > ```
 >
 > Ha a teljes listát adod a `print()` függvénynek, a Python a szögletes zárójelekkel és az idézőjelekkel együtt írja ki. Ez ellenőrzésre jó; a felhasználónak szánt kiíráshoz járd be a listát.
+
+> **Háttér: miért 0 az első index?**
+>
+> Az index azt mondja meg, **hány elemnyit kell lépni** a lista elejétől. Az első elemhez nem kell lépni, ezért az indexe 0, az utolsóé pedig eggyel kisebb az elemek számánál. A szokást a C nyelv terjesztette el.
+>
+> Van egy kényelmes következménye: a `range(len(numbers))` pontosan a lista indexeit adja, se többet, se kevesebbet. Nem minden nyelv számol így: a Lua és a MATLAB első indexe 1.
 
 **Működés:**
 
@@ -4377,7 +4708,11 @@ for i in range(len(names)):
 10. **Tombola.** Kérd be a résztvevők nevét üres sorig, majd sorsolj ki közülük három nyertest úgy, hogy egy ember csak egyszer nyerhessen: a kihúzott nevet vedd ki a listából (`remove()`). A 6.7 feladat `not in` módszere itt végtelen ciklus lehet, ha két résztvevőnek ugyanaz a neve. Ha háromnál kevesebb a résztvevő, mindenki nyer.
 11. **Jegyek.** Kérj be osztályzatokat 0 végjelig egy listába. Írd ki a jegyek számát, az átlagukat két tizedesjegyre, és azt, hány ötös van köztük.
 
-> **Vizsgaszemmel.** Az alapvizsga harmadik, legtöbb pontot érő részfeladata (18 pont) elejétől a végéig listával dolgozik: a fájl sorait szét kell darabolni (6.6 feladat), listába kell gyűjteni (6.3), és a kérdésekre a lista bejárásával kell válaszolni (6.4, 6.8). A második részfeladatban is gyakran van a programban előre megadott lista, amelyből véletlenül kell választani: a 2025-ös feladatsorban például szavak listájából (6.9). Ha ennek a fejezetnek a feladatai mennek, a vizsga nagyobbik fele már ismerős terep.
+> **Vizsgaszemmel.** Az alapvizsga harmadik, legtöbb pontot érő részfeladata (18 pont) az elejétől a végéig listával dolgozik.
+>
+> - A fájl sorait szét kell darabolni (6.6) és listába gyűjteni (6.3).
+> - A kérdésekre a lista bejárásával válaszolsz (6.4, 6.8).
+> - A második részfeladatban is gyakori a programban megadott lista, amelyből véletlenül kell választani (6.9): 2025-ben például szavak közül.
 
 ---
 
@@ -4434,6 +4769,12 @@ tej               399 Ft
 > - A `-> None` a visszatérési érték típusjelölése. A `None` azt jelenti: ez a függvény csak csinál valamit, eredményt nem ad vissza. (Erről a 7.3 feladat szól.)
 > - A függvény neve kisbetűs, a szavakat aláhúzás választja el, és **igével kezdődik**, mert a függvény csinál valamit: `print_line`, `read_number`, `calculate_area`.
 > - A függvénydefiníció elé és mögé két üres sort szokás tenni.
+
+> **Háttér: az első alprogramok**
+>
+> Az ötlet majdnem egyidős a számítógéppel. Az 1949-ben elkészült cambridge-i EDSAC gép programozói észrevették, hogy ugyanazokat a részeket újra meg újra megírják. David Wheeler megoldása: a közös részt egyszer kell megírni, a program bárhonnan odaugorhat, a végén pedig visszatér oda, ahonnan jött.
+>
+> A kész részeket lyukszalagon gyűjtötték. A kész programrészek gyűjteményét ma is könyvtárnak (library) hívjuk: ilyen a Python *standard library*-je is.
 
 **Működés:**
 
@@ -4677,7 +5018,13 @@ Osztályzat: «4»
 >
 > Az `isdigit()` néhány különleges karakterre is igazat ad, amelyből az `int()` nem tud számot készíteni. Ilyen a felső indexbe írt kettes: a `"²".isdigit()` értéke `True`, az `int("²")` mégis `ValueError` hibával leáll. Ritka eset, a vizsgán nem kell vele számolnod.
 >
-> A teljes megoldás a **kivételkezelés** (exception handling): a program megpróbálja az átalakítást, és ha nem sikerül, nem áll le, hanem azt teszi, amit előírsz neki. Ez a `try`–`except` szerkezet; a kiegészítők D.10 szakasza mutatja be, ugyanezen a függvényen.
+> A teljes megoldás a **kivételkezelés** (exception handling): a program megpróbálja az átalakítást, és ha nem sikerül, nem áll le, hanem azt teszi, amit előírsz neki. Ez a `try`–`except` szerkezet: a 14. fejezet mutatja be, ugyanezen a függvényen.
+
+> **Háttér: DRY, vagyis ne ismételd önmagad**
+>
+> A programozók egyik legismertebb jelszava a **DRY**: *Don't Repeat Yourself*. Andrew Hunt és David Thomas fogalmazta meg *The Pragmatic Programmer* című, 1999-es könyvében.
+>
+> Miért baj az ismétlés? Ha ugyanaz az ellenőrzés három helyen áll, és változik a szabály, mindhármat át kell írni; amelyik kimarad, abból hiba lesz. A függvény és a konstans ugyanarra való: a szabályt egyszer írod le, és névvel hivatkozol rá.
 
 **Működés:**
 
@@ -4703,7 +5050,7 @@ Osztályzat: «4»
 - Tedd alkalmassá a `read_int()` függvényt negatív számok bekérésére is. Ötlet: ha a szöveg mínuszjellel kezdődik, a többi részét vizsgáld.
 - Cseréld le a 4.7 feladat (számkitaláló) bekérését erre a függvényre.
 
-*Pythonosabban: kiegészítők, D.10 (kivételkezelés: `try`–`except`).*
+*Folytatása: 14.2 (bekérés kivételkezeléssel).*
 
 ---
 
@@ -5081,7 +5428,11 @@ print_ticket("Lili", 4)
 9. **Saját eszköztár.** Gyűjtsd egy `my_tools.py` modulba a fejezetben megírt, máskor is használható függvényeidet (`read_int`, `print_line`), írd meg hozzájuk a 7.5 feladat végén ajánlott `read_yes_no()` függvényt, és készíts egy rövid programot, amely importálja őket.
 10. **Számológép függvényekkel.** A 3.8 feladatot írd át úgy, hogy a négy műveletet egy `calculate(a: float, b: float, operation: str) -> float` függvény végzi. A nullával osztást és az ismeretlen műveleti jelet a főprogram ellenőrizze a hívás előtt: ha a függvény egyik ága sem fut le, `None` lesz az eredmény.
 
-> **Vizsgaszemmel.** A vizsgakövetelmények között szerepel a saját függvény és a modul használata, és az is előfordulhat, hogy kapott programot kell kiegészíteni (7.7 feladat). A 12. fejezetben és a kiegészítők F függelékében minden megoldás így épül fel: a három részfeladat egy-egy függvény (`task_1()`, `task_2()`, `task_3()`), és a főprogram csak meghívja őket. A 2025-ös második feladat akasztófajáték volt, ahogy a 7.8; ha azt megoldottad, próbáld ki a rokonát, az F.11 kódfejtőjét. A vizsgán is az a jó sorrend, amit itt tanultál: előbb a függvény első sora a típusokkal, utána a törzse, és minden függvényt próbálj ki, mielőtt a következőbe kezdesz.
+> **Vizsgaszemmel.** A vizsgakövetelmények között szerepel a saját függvény és a modul használata, és kapott program kiegészítése is előfordulhat (7.7).
+>
+> - A 12. fejezetben és a kiegészítők E függelékében minden megoldás így épül fel: a három részfeladat egy-egy függvény (`task_1()`, `task_2()`, `task_3()`), és a főprogram csak meghívja őket.
+> - A jó sorrend: előbb a függvény első sora a típusokkal, utána a törzse. Minden függvényt próbálj ki, mielőtt a következőbe kezdesz.
+> - A 2025-ös második feladat akasztófajáték volt, ahogy a 7.8. Ha megoldottad, próbáld ki a rokonát, az F.14 kódfejtőjét.
 
 ---
 
@@ -5148,6 +5499,12 @@ A héten összesen 66200 lépést tettél meg.
 > | 7. | 4100 | 66200 |
 >
 > A fejezetvégi „Mit ír ki?” feladatokat is így érdemes megoldani.
+
+> **Háttér: honnan jön az „algoritmus” szó?**
+>
+> Egy ember nevéből. Muhammad ibn Músza al-Hvárizmi a 9. században élt perzsa matematikus volt. A könyvei lépésről lépésre írták le, hogyan kell egy feladatot kiszámolni, és ezekből ismerte meg Európa a tízes számrendszert a nullával együtt. A nevét latinul *algorismus* alakban írták, ebből lett az algoritmus.
+>
+> A „programozási tétel” viszont magyar szakszó: a hazai informatikaoktatásban így hívják a gyakori feladattípusok bevált megoldásait. Angolul nincs rá közös név, ott az egyes algoritmusokat a saját nevükön emlegetik.
 
 **Működés:**
 
@@ -5744,7 +6101,11 @@ Az 1–6. feladat adatai: egy webáruház tíz rendelésének értéke forintban
 10. **Termékek és árak.** Két párhuzamos lista: terméknevek és árak (legalább hat termék). Sorold fel az 1000 Ft-nál olcsóbb termékeket az árukkal, és írd ki a darabszámukat.
 11. **Saját függvények.** Írj `count_if_shorter(words: list[str], length: int) -> int` és `select_starting_with(words: list[str], letter: str) -> list[str]` függvényt, és próbáld ki őket a 8. feladat névsorán.
 
-> **Vizsgaszemmel.** A korábbi tizenkét feladatsor harmadik részfeladataiban a leggyakoribb kérdések: hány adat van a fájlban; mennyi az összeg vagy az átlag; hány elemre igaz valami; melyek azok (átdolgozott változatuk a kiegészítők F függelékében van). Ezt a négyet most már bármilyen számlistán meg tudod oldani. A javító nemcsak azt nézi, lefut-e a program, hanem azt is, jó-e az eredmény: a határeseteket (éppen a határon álló érték, üres eredmény) a vizsgán is próbáld ki. A kiírás formáját a feladatlap mintája adja meg; a tizedesjegyek számát és a mértékegységet mindig onnan vedd.
+> **Vizsgaszemmel.** A korábbi feladatsorok harmadik részfeladatainak leggyakoribb kérdései: hány adat van a fájlban; mennyi az összeg vagy az átlag; hány elemre igaz valami; melyek azok. Ezt a négyet most már bármilyen számlistán meg tudod oldani.
+>
+> - A javító nemcsak azt nézi, lefut-e a program, hanem azt is, jó-e az eredmény.
+> - Próbáld ki a határeseteket: éppen a határon álló érték, üres eredmény.
+> - A kiírás formáját, a tizedesjegyek számát és a mértékegységet mindig a feladatlap mintájából vedd.
 
 ---
 
@@ -6079,6 +6440,12 @@ Zsolt nem áll a sorban.
 >
 > A keresés eredményét használat előtt **mindig** meg kell vizsgálni. Pythonban a −1 érvényes index, az utolsó elemet jelenti (5.7 feladat), ezért ha a vizsgálat kimarad, a program nem áll le hibával, hanem a lista utolsó elemét adja ki találatként. A vizsgán ez pontot is ér: a 2026-os feladatsor javítási útmutatója a „nincs ilyen” ág kezelésére külön 2 pontot adott.
 
+> **Háttér: hány lépés egy keresés?**
+>
+> A lineáris keresés sorban nézi végig az elemeket. Ezer elemnél a legrosszabb esetben ezer összehasonlítás kell, egymilliónál egymillió: a lépések száma a lista hosszával **arányosan** nő.
+>
+> Ha a lista rendezett, van jobb módszer. A telefonkönyvben sem az elején kezded: középen kinyitod, és eldöntöd, melyik felében folytasd. Így egymillió elemhez legfeljebb húsz lépés elég. Ez a bináris keresés, a kiegészítők B.8 feladatában megírhatod. A programozók az algoritmusokat ilyen szempontból is összehasonlítják, nem csak azt nézik, jó-e az eredmény.
+
 **Működés:**
 
 1. Új fájl: `waiting_line.py`. A sor konstans lista: `Dóra, Bence, Lili, Máté, Anna, Gergő`.
@@ -6281,7 +6648,7 @@ Márka (üres: vége): «»
 - Új kérdés: melyik márkából van a legtöbb autó a kínálatban? (A 9.7 feladat első továbbfejlesztési ötlete segít.)
 - Az árat a 7.5 feladat `read_int()` függvényével kérd be, hogy a hibás bevitel ne állítsa le a programot.
 
-*Pythonosabban: kiegészítők, D.9 (szótár: `dict`, `Counter`).*
+*Folytatása: 13.4 és 13.5 (ugyanez szótárral).*
 
 ---
 
@@ -6462,7 +6829,17 @@ Az 1–6. feladat adatai: egy futóverseny nyolc indulójának neve és ideje pe
 10. **Bővülő modul.** Egészítsd ki a 8.8 feladat `list_tools` modulját: `max_index_of(numbers: list[int]) -> int`, `min_index_of(numbers: list[int]) -> int`, `index_of(numbers: list[int], value: int) -> int` (−1, ha nincs ilyen elem). Az első kettő feltételezi, hogy a lista nem üres. Próbáld ki őket a futóverseny idejein.
 11. **Ellenőrzés.** Az 1., a 2. és a 4. feladat eredményét ellenőrizd a beépített megfelelőkkel (`min()`, `max()`, `index()`, `in`).
 
-> **Vizsgaszemmel.** A 2026-os feladatsor harmadik részfeladatának 18 pontjából 7 ennek a fejezetnek az anyagára járt: a legtöbb oldalszámú könyv megkeresése 2 pont, a címének és az oldalszámának kiírása 1 pont; a bekért szerző könyveinek megszámlálásánál a „nincs ilyen szerző” ág 2 pont; az ismétlődések kiszűrése („minden név csak egyszer szerepeljen”) 2 pont. Az átdolgozott változatban (kiegészítők, F.12) ugyanezek a kérdések és ugyanezek a pontok szerepelnek. Három dologra figyelj: a szélsőérték kezdőértéke az első elem legyen, ne 0; a keresésnél írd meg a „nincs ilyen” ágat, és próbáld is ki; a kiírásban az ember számára érthető sorszám kell (index + 1), ha a feladat sorszámot kér.
+> **Vizsgaszemmel.** A 2026-os feladatsor harmadik részfeladatának 18 pontjából 7 ennek a fejezetnek az anyagára járt:
+>
+> - a legtöbb oldalszámú könyv megkeresése 2 pont, az adatainak kiírása 1 pont;
+> - a „nincs ilyen szerző” ág 2 pont;
+> - az ismétlődések kiszűrése 2 pont.
+>
+> Az átdolgozott változatban (kiegészítők, F.15) ugyanezek a pontok szerepelnek. Három dologra figyelj:
+>
+> - a szélsőérték kezdőértéke az első elem legyen, ne 0;
+> - a keresésnél írd meg a „nincs ilyen” ágat, és próbáld is ki;
+> - ha a feladat sorszámot kér, az ember számára érthető sorszám kell (index + 1).
 
 ---
 
@@ -6525,6 +6902,12 @@ Kiss Dóra új városa: Budapest
 > A változó típusa az osztály neve: a `Contact` mostantól ugyanolyan típus, mint az `int` vagy a `str`. Az attribútumokat **ponttal** éred el, és ugyanúgy olvashatod és módosíthatod őket, mint bármely változót. Minden objektumnak saját attribútumai vannak: az egyik módosítása a másikat nem érinti.
 
 <p class="figure diagram"><img src="img/figures/class_instances.svg" alt="A Contact osztály mint tervrajz, és két belőle készült példány, a first és a second, saját adatokkal" width="520"></p>
+
+> **Háttér: programozási stílusok**
+>
+> Ugyanazt a feladatot többféle szemlélettel is meg lehet oldani; ezeket **paradigmáknak** hívják. Az első kilenc fejezet stílusa az **imperatív**: utasítások sora mondja meg, mi történjen. Az **objektumorientált** programban az adatok és a rajtuk dolgozó függvények együtt, objektumokba csomagolva élnek. A **funkcionális** stílus függvények egymás után kapcsolásából építkezik.
+>
+> Az objektum gondolata Norvégiából jött: Ole-Johan Dahl és Kristen Nygaard Simula nevű nyelve a hatvanas években szimulációkhoz készült. A munkájukért 2001-ben Turing-díjat kaptak, ez az informatika legrangosabb elismerése. A Python mindhárom stílust támogatja, a C# is.
 
 **Működés:**
 
@@ -7182,7 +7565,11 @@ A feladatok egymásra épülnek: egy albérletkereső oldal hirdetéseivel dolgo
 9. **Keresés.** Kérj be egy kerületet, és írd ki az első ottani lakás adatait, vagy azt, hogy abban a kerületben nincs hirdetés.
 10. **Saját téma.** Találj ki saját adatsort (zeneszámok, receptek, edzések, filmek): legalább négy mező, köztük legalább két szám, és legalább nyolc sor. Írj hozzá osztályt, és fogalmazz meg öt kérdést úgy, hogy legalább négy különböző algoritmus kelljen hozzájuk. Cseréld ki a feladatodat egy társaddal.
 
-> **Vizsgaszemmel.** A 2026-os feladatsor javítási útmutatója a harmadik részfeladatban a sorok pontosvesszők mentén történő feldarabolására 1, az adatok megfelelő szerkezetben való tárolására 2 pontot adott; a jegyzet és a kiegészítők pontozótáblái is ezt követik. Az útmutató más szerkezetet is elfogad, de az objektumlistával minden kérdés ugyanarra a mintára megoldható, ezért a jegyzet ezt tanítja. A konstruktort írd meg a legnagyobb gonddal: számold meg a mezőket, a számokat alakítsd át, és az első objektum kiírásával ellenőrizd, mielőtt a kérdésekhez fogsz. Az osztály és az attribútumok neve legyen beszédes, angol, a kiírások szövege pedig pontosan az, amit a feladatlap kér.
+> **Vizsgaszemmel.** A 2026-os javítási útmutató a harmadik részfeladatban a sorok feldarabolására 1, az adatok megfelelő szerkezetben való tárolására 2 pontot adott. A jegyzet és a kiegészítők pontozótáblái is ezt követik.
+>
+> - Az útmutató más szerkezetet is elfogad, de objektumlistával minden kérdés ugyanarra a mintára megoldható.
+> - A konstruktort írd meg a legnagyobb gonddal: számold meg a mezőket, alakítsd át a számokat, és ellenőrizd az első objektum kiírásával, mielőtt a kérdésekhez fogsz.
+> - Az osztály és az attribútumok neve legyen beszédes, angol. A kiírás szövege pontosan az, amit a feladatlap kér.
 
 ---
 
@@ -7251,6 +7638,12 @@ A névsorban 8 név van.
 > Az `encoding="utf-8"` argumentumot mindig írd ki. Ha kimarad, a Python a rendszer beállítása szerint olvas, és Windowson, a Python régebbi verzióival az ékezetes betűk elromolhatnak: `Tóth` helyett `TĂłth` jelenik meg, vagy a program `UnicodeDecodeError` hibával leáll.
 >
 > Régebbi programokban a `with` nélküli alakkal is találkozol: `file = open(…)`, a végén pedig `file.close()`. Ugyanazt csinálja, de a lezárás könnyen kimarad, ezért a jegyzet mindenütt a `with` blokkot használja.
+
+> **Háttér: mi van egy fájlban?**
+>
+> Minden fájl számok sorozata. A legkisebb egység a **bit** (0 vagy 1), nyolc bitből áll egy **bájt** (byte), amely 256-féle értéket vehet fel. A szöveges fájlban ezek a számok betűket jelentenek, a kódolás szabályai szerint; egy kép vagy egy PDF bájtjai mást, ezért látsz zagyvaságot, ha szövegként nyitod meg őket.
+>
+> UTF-8 kódolásban az angol betűk egy, a magyar ékezetes betűk két bájtot foglalnak. A `names.txt` mérete ezért nagyobb, mint a benne lévő karakterek száma.
 
 **Működés:**
 
@@ -7944,21 +8337,27 @@ for trip in trips:
 9. **Menhely: örökbefogadás.** Kérj be egy nevet. Ha van ilyen nevű állat, írd ki az adatait, és mentsd az `animals_new.txt` fájlba a többi állatot az eredeti formában; ha nincs, közöld. Vigyázz az oltásra: a logikai értékből újra `igen` vagy `nem` legyen. Ha `True` kerül a fájlba, a következő beolvasás minden állatot oltatlannak lát.
 10. **Saját téma fájlból.** A 10. fejezet utolsó gyakorló feladatának adatsorait mentsd szöveges fájlba, és írd át a programodat úgy, hogy onnan olvasson. Az egyik kérdés válasza kerüljön fájlba.
 
-> **Vizsgaszemmel.** A 2026-os feladatsor javítási útmutatójában a fájl megnyitása és soronkénti beolvasása 1 pontot ért, de e nélkül a harmadik részfeladat többi kérdésére sem lehet válaszolni. Ezért a vizsgán ezzel kezdd: nyisd meg a VS Code-ban azt a mappát, amelyben az adatfájl van, oda mentsd a programodat, olvasd be a fájlt, és írd ki az objektumlista hosszát. Ha ez egyezik a fájl sorainak számával, mehetsz tovább. Az adatfájlt ne módosítsd, és ne nyisd meg írásra. A fájlnevet és a mezők sorrendjét a feladatlapról másold, ne emlékezetből írd. A követelmények között a szöveges fájl írása is szerepel: ha a feladat kimeneti fájlt kér, a neve és a sorok formája pontosan egyezzen a feladatlapéval.
+> **Vizsgaszemmel.** A 2026-os javítási útmutatóban a fájl megnyitása és beolvasása csak 1 pontot ért, de e nélkül a harmadik részfeladat többi kérdésére sem lehet válaszolni. Ezért ezzel kezdd:
+>
+> - nyisd meg a VS Code-ban azt a mappát, amelyben az adatfájl van, és oda mentsd a programodat;
+> - olvasd be a fájlt, és írd ki az objektumlista hosszát: ha egyezik a sorok számával, mehetsz tovább;
+> - a fájlnevet és a mezők sorrendjét a feladatlapról másold, ne emlékezetből írd;
+> - az adatfájlt ne módosítsd, és ne nyisd meg írásra;
+> - ha a feladat kimeneti fájlt kér, a neve és a sorok formája pontosan egyezzen a feladatlapéval.
 
 ---
 
-# 12 – Vizsgafelkészítés: teljes feladatsorok
+# 12 – Vizsgafelkészítés
 
 | | |
 |---|---|
-| **Témakör** | a vizsga menete és pontozása; munkamódszer: három részfeladat egy fájlban; ellenőrzőlista; a tíz leggyakoribb hiba; kapott kód kiegészítése; három teljes feladatsor (8 + 14 + 18 pont) önértékelő pontozótáblával |
+| **Témakör** | a vizsga menete és pontozása; munkamódszer: három részfeladat egy fájlban; ellenőrzőlista; a tíz leggyakoribb hiba; kapott kód kiegészítése; gyakorlás teljes feladatsorokkal |
 | **Előfeltétel** | 01–11. fejezet |
 | **Becsült idő** | 1 alkalom (kb. 3,5 óra) és otthoni gyakorlás |
 
-Új nyelvi elem ebben a fejezetben már nincs. Azt gyakorlod, amit a vizsgán kell: ismeretlen feladatot, kötött idő alatt, egyedül megoldani, és a megoldást leadható állapotba hozni. A fejezet első fele tanács, a második fele három teljes feladatsor. A feladatsorok szövege a vizsga stílusát követi, ezért magázó.
+Új nyelvi elem ebben a fejezetben már nincs. Azt gyakorlod, amit a vizsgán kell: ismeretlen feladatot, kötött idő alatt, egyedül megoldani, és a megoldást leadható állapotba hozni. A fejezet a módszert adja, a hozzá való tizenöt teljes feladatsor a kiegészítők F függelékében van. A 12.5 feladat szövege a vizsga stílusát követi, ezért magázó.
 
-Az adatfájlok és a kapott kódok a jegyzet `data` mappájában vannak: `ticket_office.py`, `race.txt`, `orders.txt`, `word_list.py`, `flights.txt`. Másold őket a `ch12` mappádba.
+A 12.5 kapott programja, a `ticket_office.py` a jegyzet `data` mappájában van. Másold a `ch12` mappádba.
 
 ---
 
@@ -8022,9 +8421,15 @@ A fájl elejére kerülnek az `import` sorok, a konstansok és a harmadik részf
 | 5. | Befejezed a 3. részfeladat kérdéseit | 15 perc |
 | 6. | Ellenőrzöl a 12.3 pont listája szerint | 5 perc |
 
-Ez a beosztás a begyakorlott tempó: a 12.6–12.8 feladatsorok megoldása után érdemes hozzá mérned magad. Ha az elején lassabban haladsz, az arányokat tartsd meg, ne a perceket.
+Ez a beosztás a begyakorlott tempó: az első két-három teljes feladatsor után érdemes hozzá mérned magad. Ha az elején lassabban haladsz, az arányokat tartsd meg, ne a perceket.
 
 A 3. lépés azért kerül előre, mert a beolvasás és az első kérdés a legnagyobb részfeladat legbiztosabb pontjai: a 2026-os javítási útmutatóban ez 18 pontból 5 volt.
+
+> **Háttér: hogyan készül a szoftver?**
+>
+> Egy igazi program nem egy ülésben születik. A lépések nagyjából mindig ugyanazok: követelmények (mit tudjon?), tervezés (hogyan épüljön fel?), megvalósítás (kódolás), tesztelés, üzembe helyezés, karbantartás. Régen ezeket egyszer, egymás után végezték el (vízesésmodell). Ma többnyire néhány hetes körökben dolgoznak, és mindegyik végén működő program áll (agilis fejlesztés).
+>
+> A jegyzet feladatai kicsiben ugyanezt járják be: a **Cél** a követelmény, a **Működés** a terv, az **Ellenőrizd** a teszt, a **Továbbfejlesztési lehetőségek** a következő kör. A vizsgán is így érdemes haladnod: kis, működő lépésekben.
 
 ---
 
@@ -8127,357 +8532,1041 @@ Nem vásárolt jegyet.
 
 ---
 
-## 12.6 „A” feladatsor
+## 12.6 Gyakorlás teljes feladatsorokkal
 
-A megoldást az `exam_a.py` fájlba készítse el.
+A kiegészítők F függeléke, a *Vizsgafeladat-gyűjtemény* tizenöt teljes, 8 + 14 + 18 pontos feladatsort tartalmaz, adatfájlokkal és pontozással. A megoldásuk az E függelékben van, ugyanazzal a számmal. Az első három a jegyzet saját feladatsora, a többi a 2021–2026-os vizsgák átdolgozott változata.
 
-### 1. feladat (8 pont)
+**Milyen sorrendben?**
 
-Kérje be egy autóút hosszát kilométerben és az autó fogyasztását (liter/100 km); mindkét adat lehet tört szám. Írja ki, hány liter üzemanyag kell az úthoz (egy tizedesjegyre), és mennyibe kerül ez, ha egy liter üzemanyag ára 615 Ft (egész forintra).
-
-### 2. feladat (14 pont)
-
-Készítsen kő–papír–olló játékot, amelyben a felhasználó a gép ellen játszik.
-
-- A játékos minden körben beírja a választását: `kő`, `papír` vagy `olló`. Más választ a program nem fogad el, és újra kéri.
-- A gép véletlenszerűen választ a három lehetőség közül; a program kiírja a gép választását.
-- A kő üti az ollót, az olló a papírt, a papír a követ. Egyforma választásnál a kör döntetlen.
-- A program minden kör után kiírja a kör eredményét és az állást.
-- A játék addig tart, amíg valamelyik fél **három** kört meg nem nyer. A végén a program kiírja: `NYERTÉL!` vagy `VESZTETTÉL!`
-
-### 3. feladat (18 pont)
-
-Adott a `race.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy futóverseny eredményeit tartalmazza. Egy sor például:
-
-```text
-101;Kiss Dóra;ifjúsági;27.4
-```
-
-Az adatok jelentése: rajtszám; név; korcsoport; időeredmény percben.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány futó indult a versenyen?
-2. Ki nyerte a versenyt? Írja ki a nevét és az idejét.
-3. Írja ki az ifjúsági korcsoport indulóinak nevét.
-4. Kérjen be egy rajtszámot, és írja ki a versenyző nevét, korcsoportját és idejét. Ha nincs ilyen rajtszám, írja ki: `Nincs ilyen rajtszámú versenyző.`
-5. Írja ki korcsoportonként az indulók számát és az átlagidőt egy tizedesjegyre. Minden korcsoport egyszer szerepeljen.
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Távolság (km): «185»
-Fogyasztás (liter/100 km): «6.4»
-Szükséges üzemanyag: 11.8 liter
-Az út költsége: 7282 Ft
---- 2. feladat ---
-Kő, papír vagy olló? «kő»
-A gép választása: papír
-Ezt a kört a gép nyerte.
-Állás: te 0, a gép 1
-Kő, papír vagy olló? «papír»
-A gép választása: kő
-Ezt a kört te nyerted.
-Állás: te 1, a gép 1
-Kő, papír vagy olló? «olló»
-A gép választása: papír
-Ezt a kört te nyerted.
-Állás: te 2, a gép 1
-Kő, papír vagy olló? «kő»
-A gép választása: olló
-Ezt a kört te nyerted.
-Állás: te 3, a gép 1
-NYERTÉL!
---- 3. feladat ---
-#3.1: A versenyen 15 futó indult.
-#3.2: A győztes: Molnár Zsófia (21.9 perc)
-#3.3: Az ifjúsági korcsoport indulói:
-    - Kiss Dóra
-    - Tóth Lili
-    - Balogh Ádám
-    - Papp Zalán
-    - Hegedűs Noel
-#3.4: Rajtszám: «112»
-    Vincze Olivér, felnőtt, 23.0 perc
-#3.5: Korcsoportok és átlagidők:
-    - ifjúsági: 5 fő, 26.4 perc
-    - felnőtt: 6 fő, 24.5 perc
-    - szenior: 4 fő, 30.6 perc
-```
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
+| Mikor? | Feladatsor | Hogyan? |
 |---|---|---|
-| 1. | a két adat bekérése | 1 |
-| | átalakítás valós számmá | 1 |
-| | az üzemanyag mennyiségének helyes kiszámítása | 2 |
-| | a költség helyes kiszámítása | 2 |
-| | kiírás a kért kerekítéssel | 2 |
-| 2. | a gép véletlenszerű választása | 2 |
-| | a játékos választásának bekérése a cikluson belül | 1 |
-| | az érvénytelen választás elutasítása és újrakérése | 2 |
-| | a kör nyertesének helyes megállapítása, a döntetlennel együtt | 3 |
-| | a pontszámok nyilvántartása és kiírása körönként | 2 |
-| | a játék a harmadik megnyert körig tart | 2 |
-| | a `NYERTÉL!` vagy a `VESZTETTÉL!` felirat a megfelelő esetben | 2 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben, helyes típusokkal | 2 |
-| | 3.1: az indulók száma | 1 |
-| | 3.2: a minimumkiválasztás logikája | 2 |
-| | 3.2: a név és az idő kiírása | 1 |
-| | 3.3: kiválogatás és felsorolás | 2 |
-| | 3.4: bekérés és keresés | 2 |
-| | 3.4: a „nincs ilyen” ág | 2 |
-| | 3.5: minden korcsoport egyszer szerepel | 2 |
-| | 3.5: létszám és átlagidő korcsoportonként | 2 |
+| ezen az alkalmon | F.1 | közösen vagy segítséggel; a cél a 12.2 munkamódszer kipróbálása |
+| az első önálló próba | F.8 vagy F.15 | egyedül, a jegyzet használható, az időt csak mérd |
+| utána | F.2–F.7, F.10–F.12 közül három-négy | egyedül, óra mellett, 60 perc alatt |
+| a vizsga előtti héten | F.9, F.13 vagy F.14 | ezek a legnehezebbek: a második részfeladatuk több függvényt és több esetet kér |
 
-*Megoldás: kiegészítők, E.1. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+**Hogyan értékeld magad?** A pontozótábla minden sorára adj magadnak pontot, de csak akkor, ha az a rész hibátlan. A 40-ből elért pontszám megmutatja, hol tartasz; a 0 pontos sorok megmutatják, melyik fejezetet kell átnézned. A megoldást csak ezután nyisd ki.
 
-*Pythonosabban: kiegészítők, D.15 (ez a harmadik részfeladat kétféle megoldásban).*
-
----
-
-## 12.7 „B” feladatsor
-
-A megoldást az `exam_b.py` fájlba készítse el.
-
-### 1. feladat (8 pont)
-
-Kérje be egy tanuló nevét és három dolgozatjegyét. Írja ki a nevét és a jegyek átlagát két tizedesjegyre. A tanuló akkor teljesítette a tantárgyat, ha az átlaga legalább 2,50, **és** egyik dolgozata sem elégtelen. Írja ki: `A tantárgyat teljesítette.` vagy `A tantárgyat nem teljesítette.`
-
-### 2. feladat (14 pont)
-
-Készítsen jelszógeneráló programot.
-
-- A program kérje be a jelszó hosszát, amely 6 és 12 közötti egész szám lehet. Ha a felhasználó nem számot ír be, a program írja ki: `Számot adjon meg!`; ha a szám nem megfelelő: `A megadott hossz nem megfelelő!` A program mindkét esetben kérje újra a hosszt.
-- A jelszó az angol ábécé kisbetűiből és számjegyekből áll, véletlenszerűen választva. A jelszót saját függvény állítsa elő, amely a hosszt paraméterként kapja, és a jelszót adja vissza.
-- A jelszóban legalább egy számjegynek lennie kell. Ezt saját, logikai értéket visszaadó függvény ellenőrizze. Ha az elkészült jelszóban nincs számjegy, a program készítsen újat, amíg megfelelőt nem kap.
-- A program három jelszót írjon ki sorszámozva, mindegyik mellé azt is, hányadik próbálkozásra sikerült előállítani.
-
-### 3. feladat (18 pont)
-
-Adott az `orders.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy webáruház rendeléseit tartalmazza. Egy sor például:
-
-```text
-R-1001;2026-11-02;Győr;12 990 Ft;kártya
-```
-
-Az adatok jelentése: rendelésazonosító; a rendelés dátuma; a szállítás városa; a rendelés értéke; fizetési mód.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány rendelés szerepel az állományban?
-2. Mennyi a rendelések összértéke, és mennyi egy rendelés átlagos értéke egész forintra?
-3. Melyik a legnagyobb értékű rendelés? Írja ki az azonosítóját, a dátumát, a városát és az értékét.
-4. Kérjen be egy várost, és írja ki, hány rendelés érkezett onnan, és mennyi ezek összértéke. Ha a városból nem érkezett rendelés, írja ki: `Ebből a városból nem érkezett rendelés.`
-5. Írja a `big_orders.txt` fájlba a legalább 20 000 Ft értékű rendeléseket soronként `azonosító;város;érték` formában (az érték egész szám, pénznem nélkül), és írja ki a képernyőre, hány rendelés került a fájlba.
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-A tanuló neve: «Kiss Dóra»
-1. jegy: «4»
-2. jegy: «3»
-3. jegy: «2»
-Kiss Dóra átlaga: 3.00
-A tantárgyat teljesítette.
---- 2. feladat ---
-A jelszó hossza (6-12): «hat»
-Számot adjon meg!
-A jelszó hossza (6-12): «5»
-A megadott hossz nem megfelelő!
-A jelszó hossza (6-12): «6»
-1. jelszó: qnck1z (próbálkozások: 2)
-2. jelszó: 6x826r (próbálkozások: 1)
-3. jelszó: cbx3uy (próbálkozások: 1)
---- 3. feladat ---
-#3.1: A rendelések száma: 14
-#3.2: A bevétel összesen: 211060 Ft
-      Az átlagos rendelés: 15076 Ft
-#3.3: A legnagyobb rendelés: R-1012
-      2026-11-09, Budapest, 41200 Ft
-#3.4: Város: «Budapest»
-      6 rendelés, összesen 111050 Ft
-#3.5: 4 rendelés került a big_orders.txt fájlba.
-```
-
-A létrejött `big_orders.txt` tartalma:
-
-```text
-R-1003;Szeged;25990
-R-1005;Pécs;31500
-R-1010;Budapest;22750
-R-1012;Budapest;41200
-```
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a név és a három jegy bekérése | 1 |
-| | a jegyek átalakítása egész számmá | 1 |
-| | az átlag helyes kiszámítása | 2 |
-| | az átlag kiírása két tizedesjegyre | 1 |
-| | az összetett feltétel helyes (átlag, és egyik jegy sem elégtelen) | 2 |
-| | a megfelelő szöveg kiírása | 1 |
-| 2. | a hossz bekérése | 1 |
-| | a nem szám bevitel elutasítása a kért üzenettel | 2 |
-| | a határon kívüli szám elutasítása, újrakérés | 2 |
-| | a jelszó előállítása saját függvénnyel, véletlen karakterekből | 3 |
-| | a számjegy meglétének ellenőrzése saját függvénnyel | 2 |
-| | újabb jelszó készítése, amíg nincs benne számjegy; a próbálkozások számolása | 2 |
-| | három jelszó kiírása sorszámozva | 2 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben; az érték számként | 2 |
-| | 3.1: a rendelések száma | 1 |
-| | 3.2: az összérték | 1 |
-| | 3.2: az átlag | 1 |
-| | 3.3: a maximumkiválasztás logikája | 2 |
-| | 3.3: a kért adatok kiírása | 1 |
-| | 3.4: bekérés, megszámlálás és összegzés | 2 |
-| | 3.4: a „nincs ilyen” ág | 2 |
-| | 3.5: a kiválogatás helyes | 2 |
-| | 3.5: a fájl létrejön a kért formában | 2 |
-
-*Megoldás: kiegészítők, E.2. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-## 12.8 „C” feladatsor
-
-A megoldást az `exam_c.py` fájlba készítse el. A 2. feladathoz a `word_list.py` modult készen kapja; a modult nem módosíthatja.
-
-### 1. feladat (8 pont)
-
-Kérjen be egy mondatot. Írja ki csupa nagybetűvel, majd írja ki, hány karakterből áll szóközök nélkül, és hány magánhangzó van benne (a kis- és a nagybetűs, az ékezetes és az ékezet nélküli magánhangzók egyaránt számítanak).
-
-### 2. feladat (14 pont)
-
-Készítsen szókitaláló játékot. A `word_list.py` modul `WORDS` listája tartalmazza a feladványokat; a listát importálással vegye át.
-
-- A játék három fordulóból áll. A program minden fordulóban véletlenszerűen választ egy szót.
-- A program a szóból először csak az első betűt mutatja, a többi helyén aláhúzásjel áll (például `v______`), és kiírja a szó hosszát. A szó megjelenítését saját függvény végezze.
-- A játékos fordulónként legfeljebb háromszor tippelhet. Minden hibás tipp után eggyel több betű látszik a szó elejéből.
-- Ha a játékos eltalálja a szót, a forduló véget ér, és pontot kap. Ha háromszor téved, a program kiírja a megfejtést.
-- A végén a program kiírja az eredményt (például `2 / 3`), és azt, hogy `NYERTÉL!` (legalább két pont) vagy `VESZTETTÉL!`
-
-### 3. feladat (18 pont)
-
-Adott a `flights.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy repülőtér egy napi induló járatait tartalmazza. Egy sor például:
-
-```text
-BP 2201;London;06:15;178;0
-```
-
-Az adatok jelentése: járatszám; célállomás; menetrend szerinti indulás (óra:perc); utasok száma; késés percben.
-
-Olvassa be a fájl tartalmát, tárolja megfelelő adatszerkezetben, majd válaszoljon a kérdésekre.
-
-1. Hány járat indult a nap folyamán?
-2. Hány utas utazott összesen?
-3. Melyik járat késett a legtöbbet? Írja ki a járatszámát, a célállomását és a késését.
-4. A járatok hány százaléka indult pontosan (késés nélkül)? Az eredményt egy tizedesjegyre írja ki.
-5. Hány járat indult dél előtt (12:00 előtt)?
-6. Kérjen be egy célállomást, és írja ki az oda induló járatok indulási idejét és járatszámát. Ha oda nem indult járat, írja ki: `Erre a célállomásra nem indult járat.`
-
-**Minta kimenet:**
-
-```text
---- 1. feladat ---
-Írjon be egy mondatot: «A programozás türelmet kíván.»
-A PROGRAMOZÁS TÜRELMET KÍVÁN.
-Karakterek száma szóközök nélkül: 26
-Magánhangzók száma: 10
---- 2. feladat ---
-1. forduló
-A szó: v______ (7 betű)
-1. tipp: «vonat»
-A szó: vá_____ (7 betű)
-2. tipp: «változó»
-Talált!
-2. forduló
-A szó: f___ (4 betű)
-1. tipp: «film»
-A szó: fá__ (4 betű)
-2. tipp: «fájl»
-Talált!
-3. forduló
-A szó: t_______ (8 betű)
-1. tipp: «telefon»
-A szó: te______ (8 betű)
-2. tipp: «televízió»
-A szó: ter_____ (8 betű)
-3. tipp: «termosz»
-Nem sikerült. A szó: terminál
-Eredmény: 2 / 3
-NYERTÉL!
---- 3. feladat ---
-#3.1: A járatok száma: 16
-#3.2: Az utasok száma összesen: 2701
-#3.3: A legtöbbet késő járat: BP 3214
-      Dublin, 65 perc
-#3.4: A járatok 50.0%-a indult pontosan.
-#3.5: Dél előtt 7 járat indult.
-#3.6: Célállomás: «London»
-      06:15 BP 2201
-      10:25 BP 4517
-      15:30 BP 2209
-```
-
-**Pontozás:**
-
-| Részfeladat | Értékelési elem | Pont |
-|---|---|---|
-| 1. | a mondat bekérése | 1 |
-| | kiírás csupa nagybetűvel | 1 |
-| | a karakterek száma szóközök nélkül | 2 |
-| | a magánhangzók megszámlálása (kis- és nagybetű, ékezetes is) | 3 |
-| | a két szám kiírása | 1 |
-| 2. | a kapott modul importálása | 1 |
-| | véletlenszerű szóválasztás fordulónként | 1 |
-| | a szó rejtett megjelenítése saját függvénnyel | 3 |
-| | tipp bekérése, fordulónként legfeljebb három | 2 |
-| | hibás tipp után eggyel több betű látszik | 2 |
-| | találat esetén a forduló véget ér | 1 |
-| | a pontszám számolása három fordulón át | 2 |
-| | az eredmény és a `NYERTÉL!` vagy a `VESZTETTÉL!` felirat | 2 |
-| 3. | a fájl megnyitása és soronkénti beolvasása | 1 |
-| | a sorok feldarabolása | 1 |
-| | az adatok tárolása megfelelő szerkezetben; az indulás órája számként is elérhető | 2 |
-| | 3.1: a járatok száma | 1 |
-| | 3.2: az utasok száma | 1 |
-| | 3.3: a maximumkiválasztás logikája | 2 |
-| | 3.3: a kért adatok kiírása | 1 |
-| | 3.4: a pontos járatok megszámlálása | 1 |
-| | 3.4: a százalék kiszámítása és kiírása | 1 |
-| | 3.5: megszámlálás az indulás órája alapján | 2 |
-| | 3.6: bekérés és felsorolás | 3 |
-| | 3.6: a „nincs ilyen” ág | 2 |
-
-*Megoldás: kiegészítők, E.3. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-## 12.9 Hogyan gyakorolj tovább?
-
-**Értékeld magad.** Egy feladatsorra 60 percet szánj, óra mellett, segítség nélkül. Utána a pontozótábla minden sorára adj magadnak pontot: csak akkor, ha az a rész hibátlan. A 40 pontból elért eredményed megmutatja, hol tartasz; a 0 pontos sorok megmutatják, melyik fejezetet kell átnézned. A három feladatsor megoldását a kiegészítők E függelékében találod: akkor nézd meg, amikor a pontozással végeztél.
-
-**Oldd meg az átdolgozott korábbi feladatsorokat.** A kiegészítők F függeléke, a *Vizsgafeladat-gyűjtemény* tizenkét teljes feladatsort tartalmaz: az iskola 2021–2026-os vizsgáinak átdolgozott változatát, adatfájlokkal, pontozással és a jegyzet stílusában írt megoldásokkal. Javasolt sorrend:
-
-1. a két könnyebb feladatsor (F.5, F.12);
-2. a közepesek (F.1–F.4, F.7–F.9);
-3. utoljára a három nehezebb (F.6, F.10, F.11): ezekben a második részfeladat több saját függvényt és több esetet kér.
+**Nyomtatható feladatlapok.** A jegyzet [kiadási oldalán](https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest) a tizenöt feladatlap megoldás nélkül is megvan, mindegyik külön PDF-ben, az adatfájlokkal együtt egyetlen zipben (`PythonBasicsExams2026ByJZ` kezdetű fájl). Próbavizsgához ezt használd: így nem látsz bele a megoldásba.
 
 **Írj saját feladatsort.** A 10. fejezet utolsó gyakorló feladata és a 11. fejezet adatfájljai jó kiindulópontok. Aki feladatot tud írni egy algoritmusra, az meg is tudja oldani.
 
-**Nézz bele a kiegészítőkbe.** A jegyzet párja, a *kiegészítők* füzete hat függelékből áll: A – kihívások (számolós és versenyjellegű feladatok pontgyűjtéssel), B – klasszikus programozási példák, C – teknőcgrafika, D – pythonosabban (ugyanaz rövidebben, a Python saját eszközeivel), E – a 12.6–12.8 feladatsorok megoldása, F – vizsgafeladat-gyűjtemény. A feladatok végén álló „Pythonosabban” sorok a D függelék megfelelő szakaszára mutatnak.
+**Ha maradt idő,** a 13. fejezet a szótárt, a 14. a kivételkezelést tanítja. A vizsgához egyik sem kell, de mindkettőt használni fogod, ha tovább programozol.
 
-> **Vizsgaszemmel.** A vizsga nem azt méri, tudsz-e valami újat kitalálni, hanem azt, hogy a begyakorolt mintákat hibátlanul le tudod-e írni idő alatt. A három részfeladat három minta: bekérés és számolás; ciklus, elágazás és véletlen; fájl, osztály, objektumlista, algoritmusok. Ha mindhármat megírtad néhányszor óra mellett, a vizsgán már csak az adatok lesznek mások.
+> **Vizsgaszemmel.** A vizsga nem azt méri, tudsz-e valami újat kitalálni, hanem azt, hogy a begyakorolt mintákat hibátlanul le tudod-e írni idő alatt. A három részfeladat három minta:
+>
+> - bekérés és számolás;
+> - ciklus, elágazás és véletlen;
+> - fájl, osztály, objektumlista, algoritmusok.
+>
+> Ha mindhármat megírtad néhányszor óra mellett, a vizsgán már csak az adatok lesznek mások.
+
+---
+
+# 13 – Szótár: kulcs és érték
+
+| | |
+|---|---|
+| **Témakör** | szótár (`dict`): kulcs–érték párok, új pár, módosítás, `in`, `KeyError`; bejárás az `items()` metódussal; `get()`; megszámlálás, összegzés és csoportosítás kulcs szerint |
+| **Előfeltétel** | 08–09. fejezet: a nevezetes algoritmusok; a 13.6 feladathoz a 10. és a 11. fejezet is |
+| **Törzsfeladatok** | 13.1, 13.2, 13.3, 13.4 |
+| **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+
+Ez a fejezet és a következő már nem kell a vizsgához: akkor vedd elő, ha a 12 alkalomba belefért a vizsgaanyag, és maradt idő. A 09. fejezet után bármikor sorra kerülhet.
+
+A listában egy elemet a **sorszámával** érsz el. Sokszor viszont nem sorszámod van, hanem neved, kódod, kategóriád: mennyibe kerül a *tej*, hány szavazatot kapott *Eger*. Eddig ilyenkor végig kellett keresned a listát. A **szótár** (dictionary) közvetlenül a névhez köti az adatot, ezért sok korábbi feladat megoldása rövidebb lesz vele. A C#-ban ugyanez `Dictionary` néven vár.
+
+**Olvasnivaló a fejezethez:** [Dictionaries](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) (a hivatalos Python-oktatóanyagból, angolul).
+
+---
+
+## 13.1 Árlista
+
+**Cél:** egy kisbolt árlistája, amelyben a termék neve alapján azonnal megvan az ár.
+
+**Minta kimenet:**
+
+```text
+Termékek száma: 3
+A tej ára: 449 Ft
+A tej új ára: 479 Ft
+Termékek száma: 4
+Van vaj? True
+Van túró? False
+{'kenyér': 890, 'tej': 479, 'sajt': 2190, 'vaj': 1290}
+```
+
+> **Új elem: szótár**
+>
+> A szótár **párokat** tárol: minden **kulcshoz** (key) egy **érték** (value) tartozik.
+>
+> ```python
+> prices: dict[str, int] = {"kenyér": 890, "tej": 449, "sajt": 2190}
+> print(prices["tej"])      # 449
+> prices["tej"] = 479       # a meglévő kulcs értéke megváltozik
+> prices["vaj"] = 1290      # új kulcs: új pár kerül a szótárba
+> ```
+>
+> - A szótárt kapcsos zárójel fogja közre; a kulcs és az érték között kettőspont, a párok között vessző áll.
+> - A típus a kulcs és az érték típusát is megadja: `dict[str, int]` szöveghez rendel egész számot. Az üres szótár: `{}`.
+> - Szögletes zárójelben nem sorszám áll, hanem a **kulcs**.
+> - Egy kulcs csak egyszer szerepelhet. Az értékek ismétlődhetnek.
+> - A `len()` a párok számát adja, az `in` azt mondja meg, van-e ilyen **kulcs**.
+
+> **Jó tudni: nincs ilyen kulcs**
+>
+> Ha olyan kulcsot olvasol ki, amely nincs a szótárban, a program `KeyError` hibával leáll. Ez a szótár megfelelője a lista `IndexError` hibájának. Védekezni az `in` vizsgálattal lehet.
+
+**Működés:**
+
+1. Új mappa: `ch13`, benne új fájl: `price_list.py`.
+2. Hozd létre az árlistát a három termékkel.
+3. Írd ki a termékek számát és a tej árát.
+4. A tej ára 479 Ft lesz, és bekerül a vaj 1290 Ft-ért. Írd ki az új árat és a termékek számát.
+5. Írd ki, van-e a boltban vaj és túró, végül az egész szótárt.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Lefuttatod | a minta kimenet; a szótár megőrzi a bekerülés sorrendjét |
+| Kiírod: `prices["túró"]` | `KeyError: 'túró'` |
+| Kiírod: `prices[0]` | `KeyError: 0`: a szótárnak nincs sorszáma, a 0 is csak egy (nem létező) kulcs |
+| A tej új árát a `prices["Tej"]` kulcshoz írod | a tej ára nem változik, és 5 termék lesz: a kis- és a nagybetű itt is számít |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Kérj be egy terméknevet, és írd ki az árát, vagy azt, hogy ilyen termék nincs.
+- A `prices.pop("sajt")` kiveszi a párt a szótárból. Próbáld ki, és nézd meg, mi történik, ha kétszer egymás után hívod.
+
+---
+
+## 13.2 Szótárgép
+
+**Cél:** magyar–angol szótár, amely menet közben tanul: az ismeretlen szó jelentését megkérdezi és megjegyzi.
+
+**Minta kimenet:**
+
+```text
+Magyar szó: «ciklus»
+Angolul: loop
+Magyar szó: «Lista»
+Angolul: list
+Magyar szó: «függvény»
+Ezt a szót még nem ismerem.
+Mi az angol megfelelője? «function»
+Magyar szó: «függvény»
+Angolul: function
+Magyar szó: «»
+A szótárban 4 szó van.
+```
+
+> **Új elem: bővülő szótár**
+>
+> A szótár futás közben is bővíthető, ahogy a lista az `append()` metódussal. Itt elég egy értékadás:
+>
+> ```python
+> if word in words:
+>     print(f"Angolul: {words[word]}")
+> else:
+>     words[word] = input("Mi az angol megfelelője? ")
+> ```
+>
+> Az `in` a kulcsot közvetlenül megtalálja, ezért nem kell hozzá a 9.6 feladat kereső ciklusa. Nagy szótárnál ez sokkal gyorsabb is.
+
+> **Háttér: hogyan találja meg ilyen gyorsan?**
+>
+> A szótár nem nézi végig a kulcsokat. A kulcsból egy rögzített számítással (hash) számot készít, és ez a szám mutatja meg, hol keresse a párt. Olyan, mintha a ruhatárban a neved alapján rögtön tudnák, melyik fogason van a kabátod.
+>
+> Ezért nem számít sokat, hogy a szótárban tíz vagy egymillió pár van: a keresés közel ugyanannyi ideig tart. Az ára az, hogy a kulcs nem változhat meg. Szöveg és szám lehet kulcs, lista nem.
+
+**Működés:**
+
+1. Új fájl: `translator.py`. A szótár három szóval indul: `változó` – `variable`, `ciklus` – `loop`, `lista` – `list`.
+2. Kérj be egy magyar szót. A bevitelt tisztítsd meg (`strip()`), és alakítsd kisbetűssé.
+3. Ha a szó szerepel a szótárban, írd ki a jelentését. Ha nem, kérd be, és tedd a szótárba.
+4. Ismételd üres sorig, a végén írd ki, hány szó van a szótárban.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| A minta bemenetei | a minta kimenet: a `függvény` másodszor már ismert |
+| `CIKLUS`, majd szóközök a szó elé | mindkettőt megtalálja, mert a bevitelt megtisztítottad |
+| Rögtön Entert nyomsz | `A szótárban 3 szó van.` |
+| Angol szót írsz be: `loop` | ismeretlen: az `in` csak a kulcsok között keres, az értékek között nem |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Kikérdező mód: a program véletlenszerűen kérdez a szótár szavaiból. A kulcsok listája: `list(words)`.
+- Az ismeretlen szónál az üres válasz ne kerüljön a szótárba.
+
+---
+
+## 13.3 Raktárkészlet
+
+**Cél:** egy papírbolt készletéből a program összesítést készít, megkeresi a legnagyobb készletet, és felsorolja, miből kell rendelni.
+
+**Minta kimenet:**
+
+```text
+toll: 48 db
+füzet: 15 db
+radír: 6 db
+ceruza: 52 db
+vonalzó: 9 db
+Összesen: 130 db
+A legtöbb: ceruza (52 db)
+Rendelni kell: radír, vonalzó
+```
+
+> **Új elem: a szótár bejárása**
+>
+> Az `items()` metódus a párokat adja sorban, ezért a ciklusnak **két változója** van:
+>
+> ```python
+> for name, count in stock.items():
+>     print(f"{name}: {count} db")
+> ```
+>
+> Ha csak a kulcs kell, elég ennyi: `for name in stock:`.
+>
+> A 08–09. fejezet algoritmusai ugyanúgy működnek, mint listán: kezdőérték, bejárás, frissítés. Szélsőértéknél a **kulcsot** is meg kell jegyezni, mert ez mondja meg, melyik termékről van szó.
+
+> **Jó tudni: mi legyen a maximum kezdőértéke?**
+>
+> A szótárnak nincs „első eleme”, amelyet sorszámmal kivehetnél. Darabszámnál a −1 biztonságos kezdőérték, mert minden valódi készlet nagyobb nála. Ha negatív érték is előfordulhat, indulj egy biztosan létező kulcsról, ahogy a 13.4 feladat teszi.
+
+**Működés:**
+
+1. Új fájl: `stock.py`. A készlet: toll 48, füzet 15, radír 6, ceruza 52, vonalzó 9. A rendelési határ (`MINIMUM`) 10.
+2. Írd ki a készletet, közben számold az összes darabot.
+3. Keresd meg, miből van a legtöbb.
+4. Gyűjtsd listába azokat, amelyekből a határnál kevesebb van, és írd ki őket vesszővel elválasztva.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Lefuttatod | a minta kimenet |
+| A radír készlete 10 lesz | csak a vonalzó kerül a rendelésbe: a 10 már elég |
+| Az `.items()` lemarad | `ValueError`: a kulcs egyetlen szöveg, nem bontható névre és darabszámra |
+| A `>` helyett `<` áll a maximumnál | üres név és −1: soha nem teljesül a feltétel |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Add meg a termékek árát egy másik szótárban, ugyanazokkal a kulcsokkal, és számold ki a készlet értékét.
+- Írj `lowest_of(stock: dict[str, int]) -> str` függvényt, amely a legkisebb készletű termék nevét adja vissza.
+
+---
+
+## 13.4 Osztálykirándulás
+
+**Cél:** az osztály tíz szavazata egy listában áll. A program megszámolja, melyik város hány szavazatot kapott, és kihirdeti a győztest.
+
+**Minta kimenet:**
+
+```text
+Eger: 4 szavazat, 40%
+Pécs: 3 szavazat, 30%
+Szeged: 2 szavazat, 20%
+Tihany: 1 szavazat, 10%
+A győztes: Eger
+```
+
+> **Új elem: megszámlálás szótárral**
+>
+> A 9.7 feladatban először a különböző városokat gyűjtötted ki, és mindegyikre külön megszámlálás kellett volna. Szótárral **egyetlen bejárás** elég: a kulcs a város, az érték az eddigi darabszám.
+>
+> ```python
+> counts: dict[str, int] = {}
+> for vote in VOTES:
+>     if vote in counts:
+>         counts[vote] += 1
+>     else:
+>         counts[vote] = 1
+> ```
+>
+> Az első szavazatnál a kulcs még nem létezik, ezért 1 értékkel létre kell hozni. Utána minden újabb szavazat eggyel növeli.
+
+**Működés:**
+
+1. Új fájl: `trip_votes.py`. A szavazatok: `Eger, Pécs, Eger, Szeged, Pécs, Eger, Tihany, Pécs, Eger, Szeged`.
+2. Számold meg a szavazatokat szótárba.
+3. Írd ki városonként a szavazatok számát és az arányukat egész százalékban.
+4. Keresd meg a győztest. A kezdőérték legyen az első szavazat városa: ez biztosan létező kulcs.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Lefuttatod | a minta kimenet; a darabszámok összege 10 |
+| Az `if`–`else` helyett csak `counts[vote] += 1` áll | `KeyError: 'Eger'`: nem létező értéket nem lehet növelni |
+| Pécs és Eger is 4 szavazatot kap (egy `Szeged` helyére `Pécs` kerül) | a győztes Eger: holtversenynél az marad, amelyik előbb bekerült |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Holtversenynél írd ki az összes győztest.
+- Kérj be egy mondatot, és számold meg, melyik betű hányszor szerepel benne.
+
+---
+
+## 13.5 Költségvetés
+
+**Cél:** a havi kiadások sorai `kategória;összeg` alakúak. A program kategóriánként összesít és átlagol, majd egy bekért kategóriára válaszol.
+
+**Minta kimenet:**
+
+```text
+élelmiszer: 3 tétel, 23000 Ft, átlagosan 7667 Ft
+utazás: 2 tétel, 11950 Ft, átlagosan 5975 Ft
+szórakozás: 2 tétel, 11000 Ft, átlagosan 5500 Ft
+ruha: 1 tétel, 15990 Ft, átlagosan 15990 Ft
+Melyik kategória? «utazás»
+Erre 11950 Ft-ot költöttél.
+```
+
+> **Új elem: a `get()` metódus**
+>
+> A `get()` a kulcshoz tartozó értéket adja, de hiányzó kulcsnál nem áll le, hanem a **második argumentumot** adja vissza:
+>
+> ```python
+> sums[category] = sums.get(category, 0) + amount
+> ```
+>
+> Olvasd így: „az eddigi összeg, vagy 0, ha még nem volt ilyen, plusz a mostani”. Ez az egy sor kiváltja a 13.4 feladat négysoros elágazását, összegzésnél és megszámlálásnál is (`counts.get(category, 0) + 1`).
+
+**Működés:**
+
+1. Új fájl: `expenses.py`. A sorok: `élelmiszer;4590`, `utazás;9500`, `élelmiszer;12300`, `szórakozás;3200`, `élelmiszer;6110`, `szórakozás;7800`, `utazás;2450`, `ruha;15990`.
+2. Két szótár kell: az egyik kategóriánként az összeget, a másik a tételek számát gyűjti.
+3. Darabold a sorokat (6.6 feladat), és frissítsd mindkét szótárt.
+4. Írd ki kategóriánként a tételek számát, az összeget és az átlagot.
+5. Kérj be egy kategóriát, és írd ki, mennyit költöttél rá.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| A bekért kategória `utazás` | a minta kimenet |
+| A bekért kategória `sport` | `Erre 0 Ft-ot költöttél.`: a `get()` miatt nincs `KeyError` |
+| Az összegek összege | 61940 Ft, ugyanannyi, mint a nyolc sor összege |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Melyik kategória vitte el a legtöbb pénzt, és ez az összes kiadás hány százaléka?
+- Adj meg kategóriánként keretet egy harmadik szótárban, és jelezd, melyiket lépted túl.
+
+---
+
+## 13.6 Telephelyek
+
+**Cél:** a 11.4 feladat bérlistájából a program telephelyenként csoportosítja a dolgozókat, kiírja a létszámot és az átlagbért, majd felsorolja egy bekért telephely dolgozóit.
+
+**Minta kimenet:**
+
+```text
+Telephelyek száma: 3
+Győr: 4 fő, átlagbér: 500000 Ft
+Budapest: 5 fő, átlagbér: 678000 Ft
+Szeged: 3 fő, átlagbér: 481667 Ft
+Melyik telephely? «Szeged»
+   - Szabó Anna
+   - Molnár Zsófia
+   - Papp Zalán
+```
+
+> **Új elem: a szótár értéke lista is lehet**
+>
+> Ha a csoport tagjaira is szükség van, nem csak a számukra, az érték legyen lista:
+>
+> ```python
+> sites: dict[str, list[Employee]] = {}
+> for employee in employees:
+>     if employee.site not in sites:
+>         sites[employee.site] = []
+>     sites[employee.site].append(employee)
+> ```
+>
+> Új telephelynél előbb egy üres lista kerül a szótárba, és a dolgozó mindkét esetben a telephelye listájának a végére kerül. A `sites["Szeged"]` ezután egy közönséges objektumlista: minden ismert algoritmus működik rajta.
+
+**Működés:**
+
+1. Másold a `payroll.txt` fájlt a `ch13` mappába. Új fájl: `sites.py`.
+2. Az `Employee` osztályba most elég a név, a bér és a telephely. Olvasd be a fájlt objektumlistába.
+3. Csoportosítsd a dolgozókat telephely szerint.
+4. Írd ki a telephelyek számát, majd mindegyik létszámát és átlagbérét egész forintra.
+5. Kérj be egy telephelyet, és sorold fel a dolgozóit, vagy írd ki: `Nincs ilyen telephely.`
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| A bekért telephely `Szeged` | a minta kimenet; a létszámok összege 12 |
+| A bekért telephely `Eger` | `Nincs ilyen telephely.` |
+| Kihagyod az üres listát létrehozó két sort | `KeyError: 'Győr'` |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Írd ki telephelyenként a legjobban kereső dolgozót.
+- Csoportosítsd a dolgozókat a belépés éve szerint: a kulcs ekkor `int`.
+- A kiegészítők F.4–F.15 feladatsoraiban több kérdés kér csoportonkénti számlálást. Oldd meg az F.15 utolsó kérdését szótárral.
+
+---
+
+## Összefoglalás
+
+- A szótár kulcs–érték párokat tárol: `prices: dict[str, int] = {"tej": 449}`. Az értéket a kulccsal éred el: `prices["tej"]`.
+- Értékadás új kulccsal: új pár. Értékadás meglévő kulccsal: az érték megváltozik.
+- Az `in` a kulcsok között keres. Hiányzó kulcs kiolvasása `KeyError`.
+- A `get(kulcs, alapérték)` hiányzó kulcsnál az alapértéket adja.
+- Bejárás párokkal: `for name, price in prices.items():`.
+- Megszámlálás és összegzés csoportonként egyetlen bejárással: `counts[x] = counts.get(x, 0) + 1`.
+- Ha a csoport tagjai is kellenek, az érték lista.
+
+A fejezet mintái egy programban:
+
+```python
+ORDERS: list[str] = ["pizza", "leves", "pizza", "saláta", "pizza", "leves"]
+prices: dict[str, int] = {"pizza": 2890, "leves": 1490}
+
+prices["saláta"] = 1990                          # új pár
+prices["leves"] += 100                           # meglévő kulcs új értéke
+print(f"{len(prices)} étel van az étlapon.")
+
+counts: dict[str, int] = {}                      # megszámlálás szótárral
+for order in ORDERS:
+    counts[order] = counts.get(order, 0) + 1
+
+income: int = 0
+for name, count in counts.items():               # bejárás párokkal
+    print(f"{name}: {count} adag, {count * prices[name]} Ft")
+    income += count * prices[name]
+print(f"Bevétel: {income} Ft")
+
+name: str = input("Melyik étel érdekel? ")
+if name in prices:                               # van-e ilyen kulcs?
+    print(f"{name}: {prices[name]} Ft")
+else:
+    print("Ilyen étel nincs.")
+```
+
+## Mit ír ki?
+
+Előbb írd le a szótár tartalmát papíron minden változás után, utána futtasd le.
+
+```python
+ages: dict[str, int] = {"Anna": 20, "Bence": 31, "Csilla": 27}
+
+ages["Anna"] = 21
+ages["Dávid"] = 40
+print("A:", len(ages))
+print("B:", ages["Anna"] + ages["Csilla"])
+print("C:", "Bence" in ages, 31 in ages)
+print("D:", ages.get("Emese", 0))
+
+names: str = ""
+for name in ages:
+    names += name[0]
+print("E:", names)
+
+counts: dict[str, int] = {}
+for letter in "banán":
+    counts[letter] = counts.get(letter, 0) + 1
+print("F:", counts)
+print("G:", len(counts))
+
+total: int = 0
+for name, age in ages.items():
+    if age > 25:
+        total += 1
+print("H:", total)
+```
+
+## Kapott program: kölcsönzések
+
+A `library_loans.py` fájl a jegyzet `data` mappájában van. Másold a `ch13` mappádba, és futtasd le, mielőtt bármit átírsz.
+
+```python
+# Kapott program a 13. fejezethez: könyvtári kölcsönzések olvasónként.
+LOANS: list[str] = [
+    "Kiss Dóra", "Nagy Bence", "Kiss Dóra", "Tóth Lili", "Nagy Bence", "Kiss Dóra",
+    "Varga Máté", "Tóth Lili", "Kiss Dóra",
+]
+
+counts: dict[str, int] = {}
+for reader in LOANS:
+    counts[reader] = counts.get(reader, 0) + 1
+
+for reader, count in counts.items():
+    print(f"{reader}: {count} könyv")
+```
+
+**Előbb értsd meg:**
+
+1. Mi a kulcs, és mi az érték a `counts` szótárban?
+2. Milyen sorrendben jelennek meg az olvasók? Miért?
+3. Mi történne, ha a `get()` második argumentuma 1 volna?
+
+**Módosítsd:**
+
+1. Írd ki az olvasók számát, és azt, ki kölcsönzött a legtöbbet.
+2. Hányan vittek kettőnél több könyvet? A határ konstans legyen.
+3. Kérj be egy nevet, és írd ki, hány könyvet kölcsönzött. Ha nem szerepel, ezt írd ki: `Nincs ilyen olvasó.`
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Lefuttatod | 4 olvasó; a legtöbbet Kiss Dóra kölcsönzött; kettőnél többet 1 fő vitt |
+| A bekért név `Tóth Lili` | 2 könyv |
+| A bekért név `Peti` | `Nincs ilyen olvasó.` |
+| A határt 1-re írod | 3 fő |
+
+## Gyakorló feladatok
+
+1. **Telefonkönyv.** Név–telefonszám szótár menüvel: keresés, felvétel, módosítás, kilépés. A telefonszám szöveg legyen, különben elvész az eleje.
+2. **Dobókocka.** Dobj 600-szor, és számold meg szótárban, melyik szám hányszor jött ki. A kulcs most `int`.
+3. **Morze.** Készíts szótárt tíz betű morzejelével (`"a": ".-"`), és fordíts le egy ezekből álló szót.
+4. **Szavak hossza.** Kérj be egy mondatot, és csoportosítsd a szavait a hosszuk szerint: a kulcs a hossz, az érték a szavak listája.
+5. **Könyvtár: szerzők.** Oldd meg újra a 11. fejezet 4. gyakorló feladatát szótárral, és hasonlítsd össze a két megoldást.
+6. **Korcsoportok.** A `race.txt` alapján írd ki korcsoportonként a létszámot és az átlagidőt. Az eredmény egyezzen a kiegészítők F.1 feladatsorának mintájával.
+7. **Bankjegyek.** A 2.6 feladat címleteit tedd szótárba (címlet és darabszám), és járd be a kiíráshoz.
+
+*Pythonosabban: kiegészítők, D.9 (`Counter`, szótárértelmezés).*
+
+> **Vizsgaszemmel.**
+>
+> - A vizsgafeladatok a szótár nélkül is megoldhatók: a 9.7 és a 9.9 feladat mintája mindenre elég.
+> - Ha biztosan megy, a „melyikből mennyi” kérdésre használhatod: rövidebb, és kevesebb benne a hibalehetőség.
+> - Ha bizonytalan vagy benne, a vizsgán maradj a listáknál.
+
+---
+
+# 14 – Kivételkezelés: ha valami rosszul sül el
+
+| | |
+|---|---|
+| **Témakör** | kivétel (exception), `try`–`except`; `ValueError`, `ZeroDivisionError`, `FileNotFoundError`, `IndexError`; bekérés negatív és tizedes számmal; hiányzó fájl; hibás sorok kihagyása; `raise`, a hiba üzenete (`as error`) |
+| **Előfeltétel** | 07. fejezet: függvények; a 14.3–14.6 feladathoz a 10. és a 11. fejezet is |
+| **Törzsfeladatok** | 14.1, 14.2, 14.3, 14.4 |
+| **Becsült idő** | 1 alkalom (kb. 3,5 óra) |
+
+A vizsgához ez a fejezet sem kell. A 11. fejezet után bármikor elővehető.
+
+Eddig kétféleképp bántál a hibákkal: vagy **megelőzted** őket (`isdigit()`, `if`), vagy a program piros hibaüzenettel leállt. Van olyan hiba, amelyet nem tudsz megelőzni: a felhasználó letörli a fájlt, vagy olyat gépel be, amire nem gondoltál. Ebben a fejezetben megtanulod **elkapni** a hibát, és eldönteni, mi történjen helyette. A C#-ban ugyanez a szerkezet `try`–`catch` néven szerepel.
+
+**Olvasnivaló a fejezethez:** [Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html) (a hivatalos Python-oktatóanyagból, angolul).
+
+---
+
+## 14.1 Közös számla
+
+**Cél:** a program elosztja az éttermi számlát, és rossz adatnál sem áll le hibaüzenettel.
+
+**Minta kimenet:**
+
+```text
+Mennyi a számla (Ft)? «12600»
+Hányan fizettek? «4»
+Fejenként 3150 Ft.
+Viszontlátásra!
+```
+
+Rossz adatokkal:
+
+```text
+Mennyi a számla (Ft)? «12600»
+Hányan fizettek? «négy»
+Egész számot kell megadni.
+Viszontlátásra!
+```
+
+```text
+Mennyi a számla (Ft)? «12600»
+Hányan fizettek? «0»
+Legalább egy ember kell a fizetéshez.
+Viszontlátásra!
+```
+
+> **Új elem: kivétel és `try`–`except`**
+>
+> Ha a Python futás közben olyasmihez ér, amit nem tud végrehajtani, **kivételt** (exception) dob. Ha senki nem kapja el, a program leáll: ezt láttad eddig piros hibaüzenetként. Az utolsó sor eleje a kivétel **típusa**, például `ValueError`.
+>
+> ```python
+> try:
+>     people: int = int(input("Hányan fizettek? "))
+>     print(12600 / people)
+> except ValueError:
+>     print("Egész számot kell megadni.")
+> except ZeroDivisionError:
+>     print("Legalább egy ember kell a fizetéshez.")
+> ```
+>
+> - A `try` blokkban az áll, ami **elromolhat**.
+> - Ha hiba történik, a blokk hátralévő része kimarad, és a hiba típusához tartozó `except` ág fut le.
+> - Ha nincs hiba, minden `except` ág kimarad.
+> - A program mindkét esetben a szerkezet **után** folytatódik.
+
+> **Jó tudni: mindig nevezd meg a hibát**
+>
+> A típus nélküli `except:` minden hibát elnyel, az elgépelt változónevet is. A program ilyenkor úgy tesz, mintha a felhasználó hibázott volna, és te hiába keresed, mi a baj. Csak azt a kivételt kapd el, amelyikre számítasz. A `try` blokk is legyen rövid.
+
+> **Háttér: a legdrágább kezeletlen kivétel**
+>
+> Az európai Ariane 5 rakéta 1996. június 4-én, az első útján, alig negyven másodperccel az indítás után letért a pályájáról, és megsemmisült. A vezérlőprogram egy nagy valós számot próbált túl kicsi egész típussá alakítani, az érték nem fért bele, és kivétel keletkezett. Erre az esetre a program nem volt felkészítve, a számítógép leállt. A tartalék ugyanígy járt, mert azon is ez a program futott.
+>
+> A programrészt a lassabb Ariane 4-ből vették át, ahol évekig hibátlanul működött. A tanulság nem az, hogy mindent `try` blokkba kell tenni, hanem az, hogy végig kell gondolni: mi történik, ha egy adat nem olyan, amilyenre számítottál.
+
+**Működés:**
+
+1. Új mappa: `ch14`, benne új fájl: `division.py`.
+2. A `try` blokkban kérd be a számla összegét és a létszámot, és írd ki az egy főre jutó összeget egész forintra.
+3. Írd meg a két `except` ágat a minta szerint.
+4. A szerkezet után a program minden esetben köszönjön el.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| `12600` és `4`; `12600` és `négy`; `12600` és `0` | a három minta kimenet |
+| Az összeg helyére írsz betűt | `Egész számot kell megadni.`; a létszámot már nem kérdezi meg |
+| Törlöd a `ZeroDivisionError` ágat, a létszám `0` | a program leáll: a `ValueError` ág más típusú hibára való |
+| A létszám `-4` | `Fejenként -3150 Ft.`: ez nem kivétel, ezt továbbra is neked kell `if`-fel kiszűrnöd |
+
+**Továbbfejlesztési lehetőségek:**
+
+- A negatív létszámra is a második üzenet jelenjen meg.
+- A borravaló százalékát is kérd be.
+
+---
+
+## 14.2 Bekérés, második kiadás
+
+**Cél:** olyan bekérő függvények, amelyek a negatív és a tizedes számot is elfogadják. A program egy nap időjárási adatait kéri be velük.
+
+**Minta kimenet:**
+
+```text
+Hány fok volt reggel? «mínusz három»
+Egész számot írj be!
+Hány fok volt reggel? «-3»
+Hány fok volt délben? «12»
+Hány milliméter eső esett? «sok»
+Számot írj be!
+Hány milliméter eső esett? «4,5»
+A felmelegedés: 15 fok, a csapadék: 4.5 mm
+```
+
+> **Új elem: próbáld meg, amíg nem sikerül**
+>
+> A 7.5 feladat `read_int()` függvénye az `isdigit()` miatt a `-3` szöveget is elutasította. Kivételkezeléssel nem kell kitalálnod, milyen a jó szöveg: az `int()` maga mondja meg.
+>
+> ```python
+> def read_int(prompt: str) -> int:
+>     while True:
+>         try:
+>             return int(input(prompt))
+>         except ValueError:
+>             print("Egész számot írj be!")
+> ```
+>
+> Ha az átalakítás sikerül, a `return` rögtön kilép a függvényből. Ha nem, az `except` ág üzenete után a ciklus újra kérdez.
+
+**Működés:**
+
+1. Új fájl: `read_number.py`.
+2. Írd meg a `read_int()` függvényt, és a mintájára a `read_float()` függvényt. Ez utóbbi az átalakítás előtt a tizedesvesszőt cserélje pontra (`replace()`).
+3. Kérd be a reggeli és a déli hőmérsékletet egész számként, az eső mennyiségét tizedes törtként.
+4. Írd ki a felmelegedést és a csapadékot egy tizedesjegyre.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| A minta bemenetei | a minta kimenet |
+| Reggel `4`, délben `-2` | a felmelegedés -6 fok |
+| `3.5` a hőmérsékletre | újra kérdez: az `int()` a tizedes törtet nem fogadja el |
+| `4.5` és `4,5` az esőre | mindkettő jó |
+| Csak Entert nyomsz | újra kérdez: az üres szöveg sem szám |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Kapjon a `read_int()` alsó és felső határt is, ahogy a 7.5 feladatban.
+- Tedd a két függvényt egy `safe_input` modulba (7.6), és használd a következő feladatokban.
+
+---
+
+## 14.3 Melyik fájl?
+
+**Cél:** a program bekéri egy szöveges fájl nevét, és kiírja a sorai számát meg az első sorát. Ha nincs ilyen fájl, nem áll le, hanem új nevet kér.
+
+**Minta kimenet:**
+
+```text
+A fájl neve: «nevek.txt»
+Nem találom: nevek.txt
+A fájl neve: «names»
+Nem találom: names
+A fájl neve: «names.txt»
+8 sor van a fájlban.
+Az első: Kiss Dóra
+```
+
+> **Új elem: a hívó kapja el a hibát**
+>
+> A kivételnek nem ott kell lekezelve lennie, ahol keletkezik. Ha a függvény nem kapja el, a kivétel **továbbmegy a hívóhoz**:
+>
+> ```python
+> try:
+>     rows = read_lines(file_name)
+>     is_loaded = True
+> except FileNotFoundError:
+>     print(f"Nem találom: {file_name}")
+> ```
+>
+> A `read_lines()` csak olvas. Azt, hogy hiányzó fájlnál mi történjen, a főprogram dönti el, mert ő tud új nevet kérni. Az `is_loaded = True` sor csak akkor fut le, ha a beolvasás sikerült.
+
+**Működés:**
+
+1. Másold a `names.txt` fájlt a `ch14` mappába. Új fájl: `open_file.py`.
+2. Írj `read_lines(file_name: str) -> list[str]` függvényt, amely a fájl megtisztított sorait adja vissza.
+3. A főprogram addig kérjen fájlnevet, amíg a beolvasás nem sikerül.
+4. Írd ki a sorok számát és az első sort.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| A minta bemenetei | a minta kimenet |
+| A programod nevét adod meg: `open_file.py` | működik: a programod is szöveges fájl |
+| Üres fájl nevét adod meg | `IndexError` az utolsó sornál: a beolvasás sikerült, de nincs első sor. Ezt `if`-fel előzd meg |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Három sikertelen próbálkozás után a program álljon le udvariasan.
+- Ha a név végéről hiányzik a `.txt`, tedd hozzá.
+
+---
+
+## 14.4 Hibás sorok
+
+**Cél:** egy időjárás-állomás naplójában néhány sor hibás. A program ezeket jelzi és kihagyja, a többiből átlagot számol.
+
+A `weather_log.txt` első öt sora:
+
+```text
+2026-03-01;6.5
+2026-03-02;8.1
+2026-03-03;hiba
+2026-03-04;7.4
+2026-03-05
+```
+
+**Minta kimenet:**
+
+```text
+Hibás sor (3.): 2026-03-03;hiba
+Hibás sor (5.): 2026-03-05
+Hibás sor (7.): 2026-03-07;9,8
+Hibás sor (9.): 2026-03-09;
+Hibás sor (10.):
+Jó sorok: 6, hibás sorok: 5
+Átlaghőmérséklet: 7.1 fok
+```
+
+> **Új elem: több hiba egy ágban, soronként**
+>
+> Ha két hibára ugyanaz a válasz, a típusokat zárójelben sorold fel:
+>
+> ```python
+> try:
+>     measurements.append(Measurement(line))
+> except (ValueError, IndexError):
+>     print(f"Hibás sor ({line_number}.): {line.strip()}")
+> ```
+>
+> A `ValueError` a számmá nem alakítható mező, az `IndexError` a hiányzó mező hibája. Mindkettő a konstruktorban keletkezik, és ott a sor feldolgozása félbeszakad: az `append()` már nem fut le, így hibás objektum nem kerülhet a listába.
+>
+> A `try` a cikluson **belül** áll. Ha kívülre kerülne, az első hibás sor után az egész beolvasás véget érne.
+
+**Működés:**
+
+1. Másold a `weather_log.txt` fájlt a `ch14` mappába. Új fájl: `weather_log.py`.
+2. Írj `Measurement` osztályt a dátummal és a hőmérséklettel.
+3. Olvasd be a fájlt; közben számold a sorokat, és a hibásakat írd ki a sorszámukkal.
+4. Írd ki a jó és a hibás sorok számát, majd az átlagot egy tizedesjegyre.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Lefuttatod | a minta kimenet |
+| Csak `except ValueError:` áll a programban | az 5. sornál leáll: `IndexError` |
+| A `try` a `for` elé kerül | egyetlen hibaüzenet, és csak az első két sor kerül a listába |
+
+**Továbbfejlesztési lehetőségek:**
+
+- A `9,8` csak a tizedesvessző miatt hibás: tisztítsd meg a konstruktorban, és nézd meg, hogyan változik az átlag.
+- Írd a hibás sorokat egy `bad_rows.txt` fájlba.
+
+---
+
+## 14.5 Bankszámla
+
+**Cél:** olyan számla osztály, amely nem hajt végre lehetetlen műveletet, hanem szól a hívónak.
+
+**Minta kimenet:**
+
+```text
+Az első kifizetés sikerült.
+Hiba: Nincs elég pénz a számlán, az egyenleg 30000 Ft.
+Kiss Dóra egyenlege: 30000 Ft
+```
+
+> **Új elem: `raise` és a hiba üzenete**
+>
+> Kivételt te is dobhatsz, ha a kapott adat megsérti a szabályaidat:
+>
+> ```python
+> def withdraw(self, amount: int) -> None:
+>     if amount > self.balance:
+>         raise ValueError(f"Nincs elég pénz a számlán, az egyenleg {self.balance} Ft.")
+>     self.balance -= amount
+> ```
+>
+> A `raise` azonnal kilép a metódusból, ezért az egyenleg nem változik. A hívó az `as` szóval kapja meg az üzenetet:
+>
+> ```python
+> except ValueError as error:
+>     print(f"Hiba: {error}")
+> ```
+>
+> Így az osztály nem ír a képernyőre, csak jelez. Hogy a hiba a terminálban, egy ablakban vagy egy weboldalon jelenik-e meg, az a hívó dolga.
+
+**Működés:**
+
+1. Új fájl: `account.py`. Az `Account` osztály a tulajdonos nevét kapja, az egyenleg 0-ról indul.
+2. Írd meg a `deposit()` és a `withdraw()` metódust. Mindkettő `ValueError` kivételt dob, ha az összeg nem pozitív; a kifizetés akkor is, ha nincs rá elég pénz.
+3. A főprogram fizessen be 50 000 Ft-ot, majd próbáljon kivenni 20 000, utána 45 000 forintot.
+4. A végén írd ki az egyenleget.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| Lefuttatod | a minta kimenet; a sikertelen kifizetés nem változtat az egyenlegen |
+| A második kifizetés 30 000 Ft | sikerül, az egyenleg 0 Ft: a teljes összeg kivehető |
+| `account.deposit(-500)` a `try` blokkban | `Hiba: Az összeg legyen pozitív.` |
+| `account.deposit(-500)` a `try` blokkon kívül | a program leáll, a hibaüzenet utolsó sorában a te szöveged áll |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Írj `transfer(source: Account, target: Account, amount: int) -> None` függvényt. Ha a kifizetés nem sikerül, a másik számlára se kerüljön pénz.
+- Írj menüt, amely a felhasználótól kéri az összegeket, a 14.2 feladat `read_int()` függvényével.
+
+---
+
+## 14.6 Kiadásnapló
+
+**Cél:** egy kis program, amelyet tényleg lehet használni: fájlban vezeti a kiadásaidat, és semmilyen bevitelre nem áll le.
+
+**Minta kimenet** (első indítás, a fájl még nem létezik):
+
+```text
+Még nincs mentett adat, üres listával indulok.
+Eddig 0 tétel, összesen 0 Ft.
+Új tétel (név;összeg): «kenyér;890»
+Mentve.
+Új tétel (név;összeg): «mozijegy 2400»
+A név és az összeg közé tegyél pontosvesszőt.
+Új tétel (név;összeg): «mozijegy;sok»
+Hibás összeg: invalid literal for int() with base 10: 'sok'
+Új tétel (név;összeg): «mozijegy;-5»
+Hibás összeg: Az összeg legyen pozitív.
+Új tétel (név;összeg): «mozijegy;2400»
+Mentve.
+Új tétel (név;összeg): «»
+Összesen 2 tétel, 3290 Ft.
+```
+
+Második indítás:
+
+```text
+Eddig 2 tétel, összesen 3290 Ft.
+Új tétel (név;összeg): «»
+Összesen 2 tétel, 3290 Ft.
+```
+
+> **Új elem: a hiányzó fájl nem mindig hiba**
+>
+> Az első indításkor természetes, hogy még nincs mentett adat. Ilyenkor az `except` ág nem hibát jelent, hanem egy normális kezdőállapotot: üres listát.
+>
+> ```python
+> expenses: list[Expense] = []
+> try:
+>     with open(FILE_NAME, encoding="utf-8") as file:
+>         for line in file:
+>             expenses.append(Expense(line))
+> except FileNotFoundError:
+>     print("Még nincs mentett adat, üres listával indulok.")
+> return expenses
+> ```
+
+**Működés:**
+
+1. Új fájl: `wallet.py`. Az `Expense` osztály a `név;összeg` alakú sort dolgozza fel; ha az összeg nem pozitív, `ValueError` kivételt dob.
+2. A `load_expenses()` a `wallet.txt` fájlból tölti be a tételeket, vagy üres listát ad vissza.
+3. A `save_expense()` egy tételt fűz a fájl végére (`"a"` mód).
+4. A főprogram kiírja az eddigi összeget, majd üres sorig új tételeket kér, és a jókat elmenti. A hiányzó pontosvesszőre és a hibás összegre külön üzenet jár.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| A minta bemenetei, majd újraindítás | a két minta kimenet |
+| Megnyitod a `wallet.txt` fájlt | két sor: `kenyér;890` és `mozijegy;2400`; hibás sor nem került bele |
+| Kézzel elrontasz egy sort a fájlban, és újraindítod | a program `ValueError` vagy `IndexError` hibával leáll: ezt a betöltés még nem kezeli |
+
+**Továbbfejlesztési lehetőségek:**
+
+- Az elrontott fájlt is kezeld: a hibás sorokat hagyd ki, ahogy a 14.4 feladatban.
+- A `ValueError` üzenete a `sok` szóra angol. Kapd el a konstruktorban, és dobj helyette magyar szövegűt.
+- Vegyél fel kategóriát harmadik mezőnek, és írd ki kategóriánként az összeget szótárral (13.5).
+
+---
+
+## Összefoglalás
+
+- A futás közbeni hiba neve **kivétel**. Ha senki nem kapja el, a program leáll.
+- A `try` blokkban az áll, ami elromolhat; az `except` ág a megnevezett hibára fut le. Utána a program folytatódik.
+- A gyakori típusok: `ValueError` (rossz érték), `IndexError` (nincs ilyen elem), `KeyError` (nincs ilyen kulcs), `ZeroDivisionError`, `FileNotFoundError`.
+- Bekérésnél a `try` egy `while True` cikluson belül áll, és siker esetén `return` lép ki belőle.
+- Beolvasásnál a `try` a cikluson belül van, így egy hibás sor nem viszi magával a többit.
+- A `raise ValueError("…")` saját szabály megsértését jelzi; az üzenetet az `except … as error` adja oda.
+- Amit egyszerű feltétellel meg tudsz előzni, azt továbbra is `if`-fel oldd meg.
+
+A fejezet mintái egy programban:
+
+```python
+ROWS: list[str] = ["alma;450", "körte;ötszáz", "szilva", "barack;890"]
+
+
+def read_int(prompt: str) -> int:
+    while True:                                  # addig kérdez, amíg nem sikerül
+        try:
+            return int(input(prompt))
+        except ValueError:
+            print("Egész számot írj be!")
+
+
+def unit_price(row: str) -> int:
+    price: int = int(row.split(";")[1])          # IndexError vagy ValueError is lehet
+    if price > 800:
+        raise ValueError("túl drága")            # saját szabály, saját üzenet
+    return price
+
+
+for row in ROWS:
+    try:
+        print(f"{row}: rendben, {unit_price(row)} Ft")
+    except IndexError:
+        print(f"{row}: hiányzik az ár")
+    except ValueError as error:
+        print(f"{row}: hiba ({error})")
+
+try:
+    with open("nincs_ilyen.txt", encoding="utf-8") as file:
+        print(len(file.readlines()))
+except FileNotFoundError:
+    print("Nincs ilyen fájl.")
+
+print(f"Rendben, {read_int('Darab: ')} darab.")
+```
+
+## Mit ír ki?
+
+Figyeld meg, melyik sornál szakad meg a `try` blokk.
+
+```python
+def convert(text: str) -> int:
+    try:
+        number: int = int(text)
+        print("jó", end=" ")
+        return number
+    except ValueError:
+        print("rossz", end=" ")
+        return -1
+
+
+print("A:", convert("12"))
+print("B:", convert("12.5"))
+print("C:", convert(" 7 "))
+
+numbers: list[int] = [4, 8]
+try:
+    print("D:", numbers[1])
+    print("E:", numbers[2])
+    print("F:", numbers[0])
+except IndexError:
+    print("G: nincs ilyen elem")
+
+total: int = 0
+for text in ["3", "x", "5", "", "2"]:
+    try:
+        total += int(text)
+    except ValueError:
+        total += 100
+print("H:", total)
+```
+
+## Kapott program: valutaváltó
+
+A `converter.py` fájl a jegyzet `data` mappájában van. Másold a `ch14` mappádba, és futtasd le jó és rossz adattal is.
+
+```python
+# Kapott program a 14. fejezethez: valutaváltó.
+EUR_RATE: float = 392.5
+
+amount: int = int(input("Hány forintot váltasz? "))
+print(f"{amount / EUR_RATE:.2f} eurót kapsz.")
+```
+
+**Előbb értsd meg:**
+
+1. Milyen bevitelnél áll le a program, és mi a kivétel típusa?
+2. Mi történik negatív összegnél? Ez is kivétel?
+
+**Módosítsd:**
+
+1. A program ne álljon le rossz adatnál, hanem írja ki: `Egész számot írj be!`, és kérdezzen újra.
+2. Az átváltás kerüljön `to_euro(amount: int) -> float` függvénybe, amely nem pozitív összegnél `ValueError` kivételt dob ezzel az üzenettel: `Az összeg legyen pozitív.` A főprogram ezt is írja ki, és kérdezzen újra.
+
+**Ellenőrizd:**
+
+| Mit csinálsz? | Mi az elvárt eredmény? |
+|---|---|
+| `sok`, `0`, `50000` | két hibaüzenet (mindkettő a saját szövegével), majd `127.39 eurót kapsz.` |
+| `-100` | `Az összeg legyen pozitív.` |
+| `50 000` | `Egész számot írj be!`: a szóköz miatt nem szám |
+
+## Gyakorló feladatok
+
+1. **Számológép.** Alakítsd át a 3.8 feladatot: a betűt és a nullával osztást is kivétel kezelje.
+2. **Hőmérséklet-napló.** Kérj be hőmérsékleteket üres sorig (negatív is lehet), és írd ki az átlagot. A rossz adat ne szakítsa meg a bevitelt.
+3. **Hányadik elem?** Írj ki egy ötelemű listát, kérj be egy sorszámot, és írd ki azt az elemet. A túl nagy sorszámot `IndexError` kivétellel kezeld. Mi történik a −1 bevitelnél, és miért?
+4. **Fájlmásoló.** Kérd be egy szöveges fájl nevét és a másolat nevét, és másold át a sorokat. Ha nincs ilyen fájl, a program közölje.
+5. **Életkor-ellenőrző.** Írj `check_age(age: int) -> None` függvényt, amely 0 alatt és 120 fölött `ValueError` kivételt dob a megfelelő üzenettel. Próbáld ki egy ciklusban öt értékkel.
+6. **Bérlista, hibatűrően.** Ronts el két sort a `payroll.txt` másolatában, és írd át a 11.4 programot úgy, hogy a jó sorokból így is kiszámolja az átlagbért.
+7. **Árlista.** A 13.1 feladat árlistájából kérj be terméket, és a hiányzó kulcsot `KeyError` kivétellel kezeld. Melyik változat olvashatóbb: ez, az `in` vagy a `get()`?
+
+*Pythonosabban: kiegészítők, D.10 (saját kivételtípus, `assert`).*
+
+> **Vizsgaszemmel.**
+>
+> - A vizsgán az `if` és az `isdigit()` teljes értékű megoldás: ha a feladat csak pozitív egész számot kér, több nem kell.
+> - A `try`–`except` akkor segít, ha negatív vagy tizedes szám is jöhet.
+> - Beolvasásnál ne nyeld el a hibát: ha a fájl nincs meg, a piros hibaüzenetből tudod meg a leggyorsabban, mi a baj.
 
 # Fogalomtár
 
@@ -8504,12 +9593,14 @@ A jegyzet legfontosabb fogalmai betűrendben. Az utolsó oszlop azt a feladatot 
 | **elem** | element | a lista egy tagja; indexszel érhető el | 6.1 |
 | **elválasztó** | separator | az adatokat tagoló karakter, például `;` az adatsorban | 1.4, 6.5 |
 | **értékadás** | assignment | `=`: a jobb oldal értéke a bal oldali változóba kerül | 2.1 |
-| **értelmező** | interpreter | a program, amely a `.py` fájlt sorról sorra végrehajtja | 1.1, 1.2 |
+| **érték (szótárban)** | value | a szótár párjának második fele, amely a kulcshoz tartozik | 13.1 |
+| **értelmező** | interpreter | a program, amely a `.py` fájlt sorról sorra végrehajtja | 0.3, 1.2 |
 | **escape karakter** | escape sequence | fordított perjellel kezdődő különleges jel a szövegben: `\n`, `\t` | 1.4 |
-| **fájl** | file | névvel ellátott adat a lemezen | 1.1 |
+| **fájl** | file | névvel ellátott adat a lemezen | 0.2 |
 | **feltétel** | condition | kifejezés, amelynek az értéke igaz vagy hamis | 3.1 |
 | **főprogram** | main program | a függvények és az osztályok alatt álló utasítások: itt indul a tényleges munka | 7.1 |
 | **f-string** | formatted string | `f"…{name}…"`: szöveg, amelybe a kapcsos zárójelek helyére érték kerül | 2.1 |
+| **forráskód** | source code | a program szövege, ahogy az ember megírja | 0.1 |
 | **függvény** | function | névvel ellátott, meghívható programrész | 1.2, 7.1 |
 | **gyűjtőváltozó** | accumulator | változó, amelyben a ciklus az eredményt gyűjti (összeg, darabszám) | 4.5 |
 | **hibakereső** | debugger | eszköz, amellyel a program megállítható és soronként léptethető | 4.5 |
@@ -8517,12 +9608,14 @@ A jegyzet legfontosabb fogalmai betűrendben. Az utolsó oszlop azt a feladatot 
 | **hívás** | call | a függvény elindítása a nevével és zárójelekkel: `greet("Anna")` | 7.1 |
 | **index** | index | az elem sorszáma a szövegben vagy a listában; 0-tól indul | 5.7, 6.1 |
 | **kifejezés** | expression | értékekből, változókból és műveletekből álló képlet, amelynek értéke van | 2.4 |
-| **kiterjesztés** | extension | a fájlnév pont utáni része: `.py`, `.txt` | 1.1 |
+| **kiterjesztés** | extension | a fájlnév pont utáni része: `.py`, `.txt` | 0.2 |
 | **kiválogatás** | filtering | algoritmus: a feltételnek megfelelő elemek új listába kerülnek | 5.5, 8.5 |
-| **kivételkezelés** | exception handling | a futás közbeni hiba elfogása, hogy a program ne álljon le (kiegészítők, D.10) | 7.5 |
+| **kivétel** | exception | a futás közben fellépő hiba, amely elkapható; ha senki nem kapja el, a program leáll | 14.1 |
+| **kivételkezelés** | exception handling | a futás közbeni hiba elfogása `try`–`except` szerkezettel, hogy a program ne álljon le | 14.1 |
 | **kódolás** | encoding | a szabály, amely szerint a karakterek a fájlban tárolódnak; a jegyzetben mindig UTF-8 | 11.1 |
 | **konstans** | constant | érték, amely a program futása alatt nem változik; a neve csupa nagybetű | 2.3 |
 | **konstruktor** | constructor | az `__init__` függvény: új objektum készítésekor fut le, és beállítja az attribútumokat | 10.1 |
+| **kulcs** | key | a szótár párjának első fele: ezzel érhető el az érték | 13.1 |
 | **kulcsszó** | keyword | a Python saját szava (`if`, `for`, `class`); névnek nem használható | 2.1 |
 | **léptetés** | update | a ciklusváltozó módosítása a ciklusmagban | 4.1 |
 | **lineáris keresés** | linear search | algoritmus: hol van a listában a keresett elem; ha nincs, az eredmény −1 | 9.6 |
@@ -8530,7 +9623,7 @@ A jegyzet legfontosabb fogalmai betűrendben. Az utolsó oszlop azt a feladatot 
 | **logikai érték** | Boolean | `True` vagy `False`; a típusa `bool` | 3.1 |
 | **logikai operátor** | logical operator | `and`, `or`, `not`: feltételek összekapcsolása és tagadása | 3.7 |
 | **lokális változó** | local variable | a függvényben létrehozott változó; csak ott létezik | 7.5 |
-| **mappa** | folder | fájlok és további mappák tárolója (könyvtár) | 1.1 |
+| **mappa** | folder | fájlok és további mappák tárolója (könyvtár) | 0.2 |
 | **maradék** | remainder | `%`: az egész osztás maradéka | 2.5 |
 | **maximumkiválasztás** | finding the maximum | algoritmus: melyik a legnagyobb elem, és hol van | 9.1, 9.2 |
 | **megjegyzés** | comment | a `#` utáni szöveg: az embernek szól, a Python átugorja | 1.3 |
@@ -8549,20 +9642,24 @@ A jegyzet legfontosabb fogalmai betűrendben. Az utolsó oszlop azt a feladatot 
 | **paraméter** | parameter | a függvény fejében megadott változó, amely híváskor megkapja az argumentum értékét | 7.2 |
 | **párhuzamos listák** | parallel lists | több lista, amelyekben az azonos indexű elemek tartoznak össze | 8.7 |
 | **példányosítás** | instantiation | objektum készítése az osztályból: `Contact(…)` | 10.1 |
+| **programozási nyelv** | programming language | szigorú szabályú nyelv, amelyen a gépnek szóló utasításokat leírjuk | 0.1 |
 | **relációs operátor** | comparison operator | összehasonlító jel: `==`, `!=`, `<`, `<=`, `>`, `>=` | 3.1 |
 | **rövidített értékadás** | augmented assignment | `+=`, `-=`, `*=`…: a változó új értéke a régiből számolódik | 2.6 |
 | **string** | string | szöveg (karakterlánc); a típusa `str` | 1.2 |
 | **számláló** | counter | változó, amely azt számolja, hányszor történt meg valami | 4.3 |
 | **szelet** | slice | a szöveg vagy a lista egy darabja: `word[1:4]` | 5.8 |
+| **szemantika** | semantics | a leírt utasítások jelentése: mit csinál a program | 0.1 |
 | **szignatúra** | signature | a függvény neve, paraméterei és visszatérési típusa együtt | 7.7 |
+| **szintaxis** | syntax | a nyelv írásszabályai: hogyan kell helyesen leírni az utasításokat | 0.1 |
 | **szöveges fájl** | text file | olvasható karaktereket tartalmazó fájl; a jegyzet adatfájljai ilyenek | 11.1 |
-| **terminál** | terminal | ablak, amelybe a program ír, és amelyben a bemenetet várja | 1.1 |
+| **szótár** | dictionary | kulcs–érték párokat tároló adatszerkezet; a típusa `dict` | 13.1 |
+| **terminál** | terminal | ablak, amelybe a program ír, és amelyben a bemenetet várja | 0.3 |
 | **típus** | type | megmondja, milyen adat van a változóban, és mit lehet vele csinálni: `int`, `float`, `str`, `bool` | 1.6, 2.2 |
 | **típuskonverzió** | type conversion | átalakítás egyik típusból a másikba: `int("12")`, `str(12)` | 2.2 |
 | **töréspont** | breakpoint | megjelölt sor, amelynél a hibakereső megállítja a programot | 4.5 |
 | **type hint** | type hint | típusjelölés: a változó neve után kettősponttal megadott típus (`age: int`) | 2.2 |
 | **utasítás** | statement | a program egy lépése; általában egy sor | 01 |
-| **útvonal** | path | megadja, melyik mappában van a fájl | 1.1 |
+| **útvonal** | path | megadja, melyik mappában van a fájl | 0.2 |
 | **valós szám** | floating-point number | tizedesjegyeket is tartalmazó szám, a típusa `float` | 1.6 |
 | **változó** | variable | névvel ellátott tároló a memóriában | 2.1 |
 | **végjel** | sentinel value | megbeszélt érték, amely a bevitel végét jelzi | 4.5 |

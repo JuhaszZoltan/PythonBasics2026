@@ -1,10 +1,28 @@
 # Változásnapló
 
-A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi; a verziószám az elkészült fejezetek számát mutatja (lásd a README „Verziószámozás” részét).
+A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi; a verziószámok jelentése a README „Verziószámozás” részében olvasható.
 
-## [Kiadás előtt]
+## [1.0.0] – 2026-12-28
+
+A jegyzet teljes: új kezdő fejezet a telepítéshez, két ráadásfejezet, és tizenöt nyomtatható vizsgafeladatsor.
+
+### Hozzáadva
+
+- 00. fejezet: *Kezdés*. Mi az a program és a programozási nyelv, szintaxis és szemantika, a hibák három fajtája; fájlok és mappák; a Python és a VS Code telepítése, első beállítások képernyőképekkel, hibaelhárító táblázatokkal.
+- 13. fejezet: szótár (`dict`), hat feladattal; 14. fejezet: kivételkezelés (`try`–`except`), hat feladattal. Mindkettő ráadás, a vizsgához nem szükséges.
+- „Háttér” dobozok a fejezetekben: honnan jön egy fogalom, és miért így működik valami. A feladatok megoldásához nem kellenek.
+- D függelék: szótárértelmezés és `Counter`, saját kivételtípus és `assert`.
+- Nyomtatható feladatlapok: a tizenöt vizsgafeladatsor megoldás nélkül, külön PDF-ekben, az adatfájlokkal egy zipben (`tools/exam_sheets.py`).
+- Új fájlok a `data` mappában: `library_loans.py`, `converter.py`, `weather_log.txt`.
 
 ### Módosítva
+
+- A 12. fejezet három feladatsora átkerült a kiegészítők F függelékébe, ahol így tizenöt feladatsor van (F.1–F.15). A megoldások az E függelékben állnak, azonos számmal (E.1–E.15). A `solutions` mappa fájljai ugyanezt a számozást követik (`exam_01.py`–`exam_15.py`). A korábbi F.1–F.12 új száma F.4–F.15.
+- 12. fejezet: a módszer, az ellenőrzőlista és a típushibák mellé gyakorlási ütemterv került.
+- 1.1: a telepítés és a beállítás a 00. fejezetbe került; a VS Code lépései a jelenlegi (1.151-es) változathoz igazodnak (bejelentkezés kihagyása, megbízható mappa).
+- 4.5: a hibakereső leírása megemlíti, hogy a futtatás gombja megjegyzi az utolsó választást.
+- A „Vizsgaszemmel” dobozok pontokba szedve; az első fejezetekben kevesebb a félkövér kiemelés.
+- A 01–12. fejezet és a függelékek állapota: lektorálva.
 
 - F függelék: a bevezető megmondja, mikor kell a keresésnél a kis- és nagybetűt azonosnak venni; az F.6 második feladatának szövege egyértelműbb.
 
@@ -99,6 +117,7 @@ Az első változat.
 - Adatfájlok és kapott kódok a `data` mappában (UTF-8, pontosvesszővel tagolt, fejléc nélküli, kitalált adatok), leírásuk a `data/README.md` fájlban.
 - PDF-építés: `tools/build.sh` (pandoc és Chromium), a teknőcgrafikás képekhez `tools/turtle_shot.py`.
 
+[1.0.0]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.0.0
 [0.12.2]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12.2
 [0.12.1]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12.1
 [0.12]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12

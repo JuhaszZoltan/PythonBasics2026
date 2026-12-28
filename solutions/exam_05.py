@@ -1,113 +1,102 @@
-DIVISOR: int = 7
-SMALL_LIMIT: int = 35
-MEDIUM_LIMIT: int = 60
-LARGE_LIMIT: int = 100
-REFERENCE_YEAR: int = 2026
-FILE_NAME: str = "handball_team.txt"
+PAPER_THICKNESS: float = 0.1
+HOURLY_FEE: int = 450
+COINS: list[int] = [10, 20, 50, 100, 200]
+FULL_COUNT: int = 12
+FILE_NAME: str = "vending.txt"
 
 
-class Player:
+class Product:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
-        self.number: int = int(parts[0])
+        size_parts: list[str] = parts[2].split(" ")
+        self.code: str = parts[0]
         self.name: str = parts[1]
-        self.position: str = parts[2]
-        self.birth_year: int = int(parts[3])
-        self.goals: int = int(parts[4])
-
-    def age(self) -> int:
-        return REFERENCE_YEAR - self.birth_year
+        self.size: int = int(size_parts[0])
+        self.unit: str = size_parts[1]
+        self.price: int = int(parts[3])
+        self.count: int = int(parts[4])
 
 
 def task_1() -> None:
-    first: int = int(input("Első szám: "))
-    second: int = int(input("Második szám: "))
-    smaller: int = first
-    larger: int = second
-    if first > second:
-        smaller = second
-        larger = first
-
-    count: int = 0
-    for number in range(smaller, larger + 1):
-        if number % DIVISOR == 0:
-            print(number)
-            count += 1
-    print(f"A {DIVISOR} többszöröseinek száma: {count}")
+    folds: int = int(input("Hajtások száma: "))
+    thickness: float = PAPER_THICKNESS
+    for i in range(folds):
+        thickness *= 2
+        print(f"{i + 1}. hajtás: {thickness:.1f} mm")
+    print(f"A végső vastagság: {thickness / 10:.2f} cm")
 
 
-def read_edge(prompt: str) -> float:
-    edge: float = float(input(prompt))
-    while edge <= 0:
-        print("Pozitív számot adjon meg!")
-        edge = float(input(prompt))
-    return edge
-
-
-def longest_edge(a: float, b: float, c: float) -> float:
-    longest: float = a
-    if b > longest:
-        longest = b
-    if c > longest:
-        longest = c
-    return longest
+def parking_fee(minutes: int) -> int:
+    hours: int = minutes // 60
+    if minutes % 60 > 0:
+        hours += 1
+    return hours * HOURLY_FEE
 
 
 def task_2() -> None:
-    a: float = read_edge("Hosszúság (cm): ")
-    b: float = read_edge("Szélesség (cm): ")
-    c: float = read_edge("Magasság (cm): ")
+    minutes: int = int(input("Parkolás (perc): "))
+    while minutes <= 0:
+        print("Pozitív számot adjon meg!")
+        minutes = int(input("Parkolás (perc): "))
 
-    volume: float = a * b * c / 1000
-    surface: float = 2 * (a * b + a * c + b * c) / 10000
-    print(f"Térfogat: {volume:.1f} liter")
-    print(f"Felszín: {surface:.2f} négyzetméter")
+    fee: int = parking_fee(minutes)
+    print(f"Fizetendő: {fee} Ft")
+    paid: int = 0
+    coin_count: int = 0
+    while paid < fee:
+        coin: int = int(input("Érme: "))
+        if coin not in COINS:
+            print("Ilyen érmét az automata nem fogad el.")
+        else:
+            paid += coin
+            coin_count += 1
+            if paid < fee:
+                print(f"Hátravan: {fee - paid} Ft")
 
-    longest: float = longest_edge(a, b, c)
-    if longest <= SMALL_LIMIT:
-        print("Méret: S, díj: 1290 Ft")
-    elif longest <= MEDIUM_LIMIT:
-        print("Méret: M, díj: 1690 Ft")
-    elif longest <= LARGE_LIMIT:
-        print("Méret: L, díj: 2290 Ft")
+    print(f"Bedobott érmék száma: {coin_count}")
+    if paid == fee:
+        print("Nincs visszajáró.")
     else:
-        print("A csomag túl nagy, automatában nem adható fel.")
+        print(f"Visszajáró: {paid - fee} Ft")
 
 
 def task_3() -> None:
-    players: list[Player] = []
+    products: list[Product] = []
     with open(FILE_NAME, encoding="utf-8") as file:
         for line in file:
-            players.append(Player(line))
+            products.append(Product(line))
 
-    print(f"#3.1: A csapat létszáma: {len(players)} fő")
+    print(f"#3.1: Az automatában {len(products)} féle termék kapható.")
 
-    total: int = 0
-    for player in players:
-        total += player.age()
-    print(f"#3.2: Az átlagéletkor: {total / len(players):.1f} év")
+    cheapest: Product = products[0]
+    for product in products:
+        if product.price < cheapest.price:
+            cheapest = product
+    print(f"#3.2: A legolcsóbb: {cheapest.name} ({cheapest.price} Ft)")
 
-    oldest: Player = players[0]
-    for player in players:
-        if player.age() > oldest.age():
-            oldest = player
-    print(f"#3.3: A legidősebb játékos: {oldest.name} ({oldest.age()} éves)")
+    volume: int = 0
+    for product in products:
+        if product.unit == "ml":
+            volume += product.size * product.count
+    print(f"#3.3: Az italok mennyisége: {volume / 1000:.2f} liter")
 
-    count: int = 0
-    for player in players:
-        if player.position == "átlövő":
-            count += 1
-    percent: float = count / len(players) * 100
-    print(f"#3.4: A játékosok {percent:.1f}%-a átlövő.")
+    income: int = 0
+    for product in products:
+        income += (FULL_COUNT - product.count) * product.price
+    print(f"#3.4: A bevétel a feltöltés óta: {income} Ft")
 
-    position: str = input("#3.5: Poszt: ").strip().lower()
-    found_count: int = 0
-    for player in players:
-        if player.position == position:
-            print(f"      {player.number}. {player.name}, {player.goals} gól")
-            found_count += 1
-    if found_count == 0:
-        print("      Ezen a poszton nem játszik senki.")
+    code: str = input("#3.5: Kód: ").strip().upper()
+    index: int = -1
+    for i in range(len(products)):
+        if products[i].code == code:
+            index = i
+            break
+    if index == -1:
+        print("      Nincs ilyen kódú termék.")
+    elif products[index].count == 0:
+        print(f"      {products[index].name}: elfogyott")
+    else:
+        print(f"      {products[index].name}: {products[index].price} Ft")
 
 
 print("--- 1. feladat ---")

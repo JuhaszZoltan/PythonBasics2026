@@ -40,3 +40,17 @@ p.figure.diagram img { border: none; max-width: 100%; }
 /* A fejezetvégi összefoglaló és a „Mit ír ki?” kódblokkja két oldalra törhet: így nem
    marad fél oldal üresen előtte. Legalább öt sor marad együtt a törés két oldalán. */
 .summary pre, .summary div.sourceCode { break-inside: auto; orphans: 5; widows: 5; }
+
+/* „Háttér” doboz: honnan származik egy fogalom, miért így működik. Homokszín, hogy elváljon
+   az „Új elem” és a „Jó tudni” doboztól: a feladat megoldásához nem kell. */
+.aside > blockquote { background: #fbf3df; border-left-color: #b98a2e; }
+.aside > blockquote > p:first-child > strong:first-child { color: #7a5612; }
+.aside > blockquote a { color: #7a5612; }
+
+/* képernyőképek: vékony kerettel, a megadott szélességben */
+p.figure.screenshot img { max-width: 100%; border-radius: 4px; }
+
+/* nyomtatható vizsgafeladatsor (tools/exam_sheets.py): név, dátum, pontszám */
+.sheet-fields { display: flex; gap: 14pt; margin: 4pt 0 10pt; }
+.sheet-fields span { flex: 1; border-bottom: 1px solid #5d6878; padding-bottom: 3pt; }
+.sheet-fields span:first-child { flex: 2; }

@@ -1,118 +1,113 @@
-MIN_LENGTH: int = 9
-PIZZAS: list[str] = ["margherita", "sonkás", "négysajtos", "vegetáriánus"]
-PRICES: list[int] = [2390, 2790, 3190, 2890]
-FREE_DELIVERY_LIMIT: int = 8000
-DELIVERY_FEE: int = 690
-FILE_NAME: str = "video_games.txt"
+from random import choice
+
+from word_list import WORDS
+
+VOWELS: str = "aáeéiíoóöőuúüű"
+ROUNDS: int = 3
+MAX_ATTEMPTS: int = 3
+FILE_NAME: str = "flights.txt"
 
 
-class Game:
+class Flight:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
-        self.title: str = parts[0]
-        self.phase: int = int(parts[1])
-        self.release: str = parts[2]
-        self.cost: int = int(parts[3])
-        self.income: int = int(parts[4])
-
-    def year(self) -> int:
-        return int(self.release.split("-")[0])
-
-    def ratio(self) -> float:
-        return self.income / self.cost
+        self.code: str = parts[0]
+        self.destination: str = parts[1]
+        self.departure: str = parts[2]
+        self.hour: int = int(parts[2].split(":")[0])
+        self.passengers: int = int(parts[3])
+        self.delay: int = int(parts[4])
 
 
 def task_1() -> None:
-    text: str = input(f"Legalább {MIN_LENGTH} karakteres szöveg: ")
-    if len(text) < MIN_LENGTH:
-        print(f"Túl rövid, hiányzik {MIN_LENGTH - len(text)} karakter.")
-    else:
-        print(f"Visszafelé: {text[::-1].lower()}")
+    sentence: str = input("Írjon be egy mondatot: ")
+    letters: int = len(sentence.replace(" ", ""))
+    vowels: int = 0
+    for char in sentence.lower():
+        if char in VOWELS:
+            vowels += 1
+    print(sentence.upper())
+    print(f"Karakterek száma szóközök nélkül: {letters}")
+    print(f"Magánhangzók száma: {vowels}")
 
 
-def price_of(name: str) -> int:
-    for i in range(len(PIZZAS)):
-        if PIZZAS[i] == name:
-            return PRICES[i]
-    return -1
+def mask(word: str, visible: int) -> str:
+    result: str = ""
+    for i in range(len(word)):
+        if i < visible:
+            result += word[i]
+        else:
+            result += "_"
+    return result
 
 
-def wants_more() -> bool:
-    while True:
-        answer: str = input("Kér még valamit? ").strip().lower()
-        if answer == "igen":
+def play_round(word: str) -> bool:
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        print(f"A szó: {mask(word, attempt)} ({len(word)} betű)")
+        guess: str = input(f"{attempt}. tipp: ").strip().lower()
+        if guess == word:
             return True
-        if answer == "nem":
-            return False
-        print("Igennel vagy nemmel válaszoljon!")
+    return False
 
 
 def task_2() -> None:
-    print("Étlap:")
-    for i in range(len(PIZZAS)):
-        print(f"    {PIZZAS[i]}: {PRICES[i]} Ft")
-
-    total: int = 0
-    is_ordering: bool = True
-    while is_ordering:
-        name: str = input("Melyik pizzát kéri? ").strip().lower()
-        price: int = price_of(name)
-        if price == -1:
-            print("Ilyen pizzánk nincs.")
+    score: int = 0
+    for i in range(ROUNDS):
+        word: str = choice(WORDS)
+        print(f"{i + 1}. forduló")
+        if play_round(word):
+            score += 1
+            print("Talált!")
         else:
-            count: int = int(input("Hány darabot? "))
-            while count <= 0:
-                print("Pozitív számot adjon meg!")
-                count = int(input("Hány darabot? "))
-            total += count * price
-            print(f"Eddig összesen: {total} Ft")
-        is_ordering = wants_more()
-
-    if total == 0:
-        print("Nem rendelt semmit.")
-    elif total >= FREE_DELIVERY_LIMIT:
-        print("A kiszállítás ingyenes.")
-        print(f"Fizetendő: {total} Ft")
+            print(f"Nem sikerült. A szó: {word}")
+    print(f"Eredmény: {score} / {ROUNDS}")
+    if score >= 2:
+        print("NYERTÉL!")
     else:
-        print(f"Kiszállítás: {DELIVERY_FEE} Ft")
-        print(f"Fizetendő: {total + DELIVERY_FEE} Ft")
+        print("VESZTETTÉL!")
 
 
 def task_3() -> None:
-    games: list[Game] = []
+    flights: list[Flight] = []
     with open(FILE_NAME, encoding="utf-8") as file:
         for line in file:
-            games.append(Game(line))
+            flights.append(Flight(line))
 
-    print(f"#3.1: A stúdió játékainak száma: {len(games)}")
+    print(f"#3.1: A járatok száma: {len(flights)}")
 
-    total: int = 0
-    for game in games:
-        total += game.cost
-    average: float = total / len(games)
-    print(f"#3.2: Az átlagos költség: {average:.2f} millió dollár")
+    passengers: int = 0
+    for flight in flights:
+        passengers += flight.passengers
+    print(f"#3.2: Az utasok száma összesen: {passengers}")
 
-    best: Game = games[0]
-    for game in games:
-        if game.ratio() > best.ratio():
-            best = game
-    print(f"#3.3: A legjobban megtérülő játék: {best.title}")
-    print(f"      A bevétel és a költség aránya: {best.ratio():.1f}")
+    latest: Flight = flights[0]
+    for flight in flights:
+        if flight.delay > latest.delay:
+            latest = flight
+    print(f"#3.3: A legtöbbet késő járat: {latest.code}")
+    print(f"      {latest.destination}, {latest.delay} perc")
 
-    loss_count: int = 0
-    for game in games:
-        if game.income < game.cost:
-            loss_count += 1
-    print(f"#3.4: Veszteséges játékok száma: {loss_count}")
+    on_time: int = 0
+    for flight in flights:
+        if flight.delay == 0:
+            on_time += 1
+    ratio: float = on_time / len(flights) * 100
+    print(f"#3.4: A járatok {ratio:.1f}%-a indult pontosan.")
 
-    year: int = int(input("#3.5: Év: "))
+    morning: int = 0
+    for flight in flights:
+        if flight.hour < 12:
+            morning += 1
+    print(f"#3.5: Dél előtt {morning} járat indult.")
+
+    destination: str = input("#3.6: Célállomás: ").strip()
     count: int = 0
-    for game in games:
-        if game.year() == year:
-            print(f"      - {game.title} ({game.release})")
+    for flight in flights:
+        if flight.destination == destination:
+            print(f"      {flight.departure} {flight.code}")
             count += 1
     if count == 0:
-        print("      Ebben az évben nem jelent meg játék.")
+        print("      Erre a célállomásra nem indult járat.")
 
 
 print("--- 1. feladat ---")
