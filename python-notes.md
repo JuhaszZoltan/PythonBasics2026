@@ -335,7 +335,7 @@ Működik!
 3. Gépeld be ezt az egy sort: `print("Működik!")`
 4. Kattints jobb felül a ▷ gombra (*Run Python File*). Alul megnyílik a terminál, és megjelenik a kimenet.
 
-<p class="figure screenshot"><img src="img/screens/vscode_window.png" alt="A VS Code ablaka az első programmal, négy számozott résszel" width="600"></p>
+<p class="figure screenshot"><img src="img/screens/vscode_window.png" alt="A VS Code ablaka az első programmal, négy számozott résszel" width="540"></p>
 
 A kép számai: ① a fájljaid listája (*Explorer*), ② a szerkesztő, ide írod a programot, ③ a futtatás gombja, ④ a terminál, itt jelenik meg a kimenet. A terminálban a kimenet előtt mindig ott áll egy hosszú sor: ez az a parancs, amellyel a VS Code elindította a programodat (a képen a felhasználó neve ki van takarva). Nem kell vele foglalkoznod.
 
