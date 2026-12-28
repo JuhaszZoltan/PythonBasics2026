@@ -2705,9 +2705,13 @@ Bedobott összeg (0 = vége): «0»
 > 1. Kattints a `total += amount` sor sorszámától balra: piros pötty jelenik meg. Ez a **töréspont** (breakpoint). Az **F9** is ki- és bekapcsolja abban a sorban, ahol a kurzor áll.
 > 2. A ▷ gomb melletti kis nyílra kattintva válaszd a *Python Debugger: Debug Python File* parancsot.
 > 3. Írd be a terminálba az első összeget. A program a töréspontnál megáll: a sor kiemelést kap, és **még nem hajtódott végre**.
-> 4. Bal oldalon, a *Run and Debug* panel *Variables* részében látod a változók pillanatnyi értékét. A szerkesztő is megmutatja, ha az egeret egy változó neve fölé viszed.
+> 4. Bal oldalon, a *Run and Debug* panel *Variables* részében nyisd ki a *Locals* sort: ott látod a változók pillanatnyi értékét. A szerkesztő a sorok végén, halványan is kiírja őket.
 > 5. Az **F10** (*Step Over*) végrehajtja a kiemelt sort, és a következőn áll meg. Lépkedj, és figyeld, hogyan változik a `total` és a `count`. Amikor a program bekérésnél vár, a terminálba kell gépelned.
 > 6. Az **F5** (*Continue*) a következő töréspontig futtatja a programot, a **Shift+F5** (*Stop*) leállítja.
+>
+> A képen a 200 beírása és egy **F10** utáni állapot látszik: a töréspont sora (1) már lefutott, a kiemelt sor (2) következik. A `total` értéke (3) ezért már 200, a `count` még 0. Az **F10** gombja a felső sávban is megvan (4).
+>
+> <p class="figure screenshot"><img src="img/screens/vscode_debugger.png" alt="A hibakereső egy lépés után: balra a változók, jobbra a kód a töréspont piros pöttyével és a kiemelt következő sorral" width="560"></p>
 >
 > A végén kapcsold ki a töréspontot: kattints újra a piros pöttyre. A futtatás gombja megjegyzi az utolsó választást: ha hibakereső nélkül futtatnál, a kis nyílnál válaszd újra a *Run Python File* parancsot. A hibakereső nem csak hibás programhoz jó: ha egy ciklus működését nem érted, léptesd végig vele.
 
