@@ -2,7 +2,7 @@
 
 Jegyzet és feladatgyűjtemény az ágazati alapvizsga „Programozás Pythonban” feladatához. Teljesen kezdőknek szól: az első fejezet a fájlokkal, a mappákkal és a munkakörnyezettel indul, a tizenkettedik teljes vizsgafeladatsorokkal zár. Egy fejezet egy alkalom anyaga.
 
-**Verzió:** [0.12.1](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12.1) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
+**Verzió:** [0.12.2](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12.2) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
 
 Legfrissebb verzió: https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest
 
@@ -94,7 +94,7 @@ Kell hozzá: Python 3, [pandoc](https://pandoc.org/), Node.js és [Playwright](h
 sh tools/build.sh
 ```
 
-Az eredmény a `python-notes.pdf` és a `python-appendices.pdf`, amelyeket a `.gitignore` kihagy a repóból. A kiadás letölthető fájljait a `sh tools/release.sh 0.12.1` parancs készíti el a `release` mappába.
+Az eredmény a `python-notes.pdf` és a `python-appendices.pdf`, amelyeket a `.gitignore` kihagy a repóból. A kiadás letölthető fájljait a `sh tools/release.sh 0.12.2` parancs készíti el a `release` mappába.
 
 A jegyzet ábráit a `tools/figures.py` állítja elő (`python tools/figures.py`, csak a standard library kell hozzá). A C függelék képei a feladatok programjaiból készültek a `tools/turtle_shot.py` szkripttel (Linux, képernyő nélkül: `python3-tk`, `xvfb` és Pillow kell hozzá). A használata a fájl elején olvasható.
 
@@ -103,7 +103,7 @@ A jegyzet ábráit a `tools/figures.py` állítja elő (`python tools/figures.py
 A verziószám az elkészült fejezetek számát mutatja:
 
 - **0.N:** N fejezet kész. A 0.12 tehát mind a tizenkét fejezetet tartalmazza. (Az első két kiadás, a 0.1 és a 0.2 még más szabály szerint kapott számot.)
-- **0.N.P:** javítás vagy bővítés ugyanennyi fejezettel (például 0.12.1).
+- **0.N.P:** javítás vagy bővítés ugyanennyi fejezettel (például 0.12.2).
 - **1.0:** mind a tizenkét fejezet és a hat függelék kész és lektorált.
 
 A változások részletei a [CHANGELOG.md](CHANGELOG.md) fájlban vannak.
