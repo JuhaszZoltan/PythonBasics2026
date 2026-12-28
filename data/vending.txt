@@ -1,0 +1,14 @@
+A1;ásványvíz;500 ml;290;7
+A2;szénsavas víz;500 ml;290;4
+A3;almalé;330 ml;420;3
+A4;jeges tea;500 ml;480;0
+B1;kóla;330 ml;450;6
+B2;narancslé;250 ml;390;5
+B3;kakaó;250 ml;410;2
+C1;csokoládészelet;45 g;350;9
+C2;mogyorós keksz;60 g;370;0
+C3;sós perec;50 g;260;8
+C4;müzliszelet;30 g;240;11
+D1;gumicukor;80 g;430;1
+D2;pattogatott kukorica;70 g;520;4
+D3;kesudió;40 g;690;6

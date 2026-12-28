@@ -1,0 +1,14 @@
+1;Kelemen Balázs;kapus;1993;1
+3;Bíró Marcell;szélső;2001;48
+5;Somogyi Kornél;beálló;1997;39
+7;Pintér Ákos;átlövő;1999;87
+8;Halász Benedek;irányító;1995;62
+9;Lengyel Tamás;átlövő;2003;54
+11;Szűcs Márton;szélső;1998;71
+12;Fodor Vince;kapus;2004;0
+14;Jakab Zsombor;átlövő;1996;66
+17;Dudás Levente;szélső;2005;23
+19;Bakos Gergő;beálló;1989;44
+22;Vörös Milán;irányító;2002;35
+24;Sándor Patrik;átlövő;2000;58
+27;Gál Nándor;szélső;1994;52

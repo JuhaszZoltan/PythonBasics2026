@@ -1,0 +1,16 @@
+1984;A hegyi vasút;Radnai Ilona;312
+1987;Az ezüst iránytű;Radnai Ilona;356
+1991;Kőszívű tél;Bartos Endre;248
+1995;Hajnal a kikötőben;Mészöly Tamás;421
+1996;A lámpás ház;Radnai Ilona;298
+1999;Az ötödik évszak;Csorba Vera;534
+2001;Üvegerdő;Ligeti Márta;187
+2003;A folyó emlékezete;Bartos Endre;465
+2006;Tizenhárom levél;Csorba Vera;276
+2009;Vaskor;Dallos Péter;892
+2012;A szomszéd bolygó;Ligeti Márta;344
+2015;Vaskor II.;Dallos Péter;1016
+2018;Csendes emelet;Szalai Noémi;219
+2019;Hazafelé;Bartos Endre;203
+2021;A térképész lánya;Csorba Vera;388
+2024;Mákszem;Halmi Zsófia;164

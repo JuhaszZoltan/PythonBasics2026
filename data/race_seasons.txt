@@ -1,0 +1,25 @@
+2001;8;Kárpáti Ernő;nem osztották ki
+2002;12;Kárpáti Ernő;nem osztották ki
+2003;14;Vadas Mihály;Turul
+2004;14;Kárpáti Ernő;Mecsek
+2005;16;Bánki Gyula;Turul
+2006;16;Bánki Gyula;Turul
+2007;18;Vadas Mihály;Zemplén
+2008;18;Halmos Rita;Mecsek
+2009;15;Halmos Rita;Mecsek
+2010;17;Bánki Gyula;Zemplén
+2011;19;Halmos Rita;Mecsek
+2012;21;Szentesi Pál;Bakony
+2013;20;Szentesi Pál;Bakony
+2014;20;Halmos Rita;Turul
+2015;20;Galambos Edit;Turul
+2016;18;Galambos Edit;Turul
+2017;18;Szentesi Pál;Zemplén
+2018;18;Galambos Edit;Turul
+2019;19;Morvai Zsolt;Bakony
+2020;9;Galambos Edit;Turul
+2021;17;Morvai Zsolt;Mecsek
+2022;18;Morvai Zsolt;Bakony
+2023;18;Halmos Rita;Mecsek
+2024;18;Kővári Lilla;Turul
+2025;18;Kővári Lilla;Turul

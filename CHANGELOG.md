@@ -2,6 +2,17 @@
 
 A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi; a verziószám az elkészült fejezetek számát mutatja (lásd a README „Verziószámozás” részét).
 
+## [Kiadás előtt]
+
+### Hozzáadva
+
+- Kiegészítők, F függelék: *Vizsgafeladat-gyűjtemény*. Tizenkét teljes, 8 + 14 + 18 pontos feladatsor a 2021–2026-os ágazati alapvizsgák, próba- és pótvizsgák nyomán, egységes, magázó szöveggel, minta kimenettel, pontozással és a jegyzet stílusában írt megoldással. Az ismétlődő feladatok helyén rokon témájú újak állnak.
+- Tizenkét adatfájl és egy kapott modul a `data` mappában, tizenkét futtatható megoldás a `solutions` mappában (`exam_01.py`–`exam_12.py`).
+
+### Módosítva
+
+- 12.9: a gyakorláshoz a kiegészítők F függelékét ajánlja, javasolt sorrenddel.
+
 ## [0.12.1] – 2026-12-25
 
 Javítások a gyakorló feladatok szövegében, és új nevek a letölthető fájloknak.

@@ -1,0 +1,15 @@
+Csillagőrség;1;2012-05-18;12;31
+Mélytengeri fények;1;2012-11-09;4;3
+Csillagőrség 2;1;2014-03-21;18;64
+Vasút a semmibe;1;2015-10-02;9;22
+Homokváros;2;2016-04-15;15;11
+A lámpagyújtó;2;2016-09-30;3;27
+Csillagőrség 3;2;2017-11-10;26;93
+Éjféli posta;2;2018-06-08;7;19
+Szélmalomháború;2;2019-02-22;11;8
+Jégkorona;3;2020-10-16;21;48
+Kertvárosi legendák;3;2021-05-07;6;35
+A lámpagyújtó 2;3;2021-11-19;8;41
+Csillagőrség: Hazatérés;3;2022-09-23;34;120
+Rozsdaöv;3;2023-03-31;17;14
+Az utolsó világítótorony;3;2023-10-27;10;29

@@ -1,0 +1,15 @@
+2026-01-08;Jupiter;bolygó;55;4
+2026-01-08;Orion-köd;köd;80;5
+2026-01-19;Hold;hold;30;5
+2026-02-03;Androméda-galaxis;galaxis;95;3
+2026-02-03;Jupiter;bolygó;40;5
+2026-02-17;Fiastyúk;csillaghalmaz;35;5
+2026-03-05;Hold;hold;25;2
+2026-03-05;Orion-köd;köd;70;3
+2026-03-22;Szaturnusz;bolygó;60;4
+2026-04-11;Örvény-galaxis;galaxis;110;4
+2026-04-11;Szaturnusz;bolygó;45;3
+2026-05-02;Herkules-halmaz;csillaghalmaz;65;5
+2026-05-16;Jupiter;bolygó;20;1
+2026-06-09;Gyűrűs-köd;köd;85;4
+2026-06-09;Hold;hold;15;4

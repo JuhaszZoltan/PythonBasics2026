@@ -1,0 +1,11 @@
+Kelemen Botond;Villám SE;3;1341.27;5
+Szabados Petra;Gyorskerék;1;1332.94;8
+Orbán Kristóf;Piros Rajt;6;1339.51;6
+Lukács Hanna;Villám SE;2;1328.46;10
+Fehér Bálint;Betyár Racing;5;1347.08;4
+Csonka Emma;Gyorskerék;9;1351.63;3
+Deák Olivér;Kanyar Kör;4;1368.92;0
+Veres Nóra;Piros Rajt;11;1356.75;1
+Hegyi Soma;Betyár Racing;7;1360.18;0
+Bognár Luca;Villám SE;8;1354.30;2
+Soós Gellért;Kanyar Kör;12;1373.44;0

@@ -2,7 +2,7 @@
 
 A jegyzet és a kiegészítők feladataihoz tartozó adatfájlok és kapott kódok. A tanuló a megfelelő fájlt a saját munkamappájába másolja (például `ch11`, `ch12`).
 
-Minden adatfájl **kitalált** adatokat tartalmaz. A formátum az ágazati alapvizsga adatfájljait követi: UTF-8 kódolás (BOM nélkül), a mezők között pontosvessző, fejléc nincs, a sorvég LF.
+Az adatfájlok **kitalált** adatokat tartalmaznak; két kivétel van, ezek a táblázatban jelölve vannak a forrásukkal. A formátum az ágazati alapvizsga adatfájljait követi: UTF-8 kódolás (BOM nélkül), a mezők között pontosvessző, fejléc nincs, a sorvég LF.
 
 | Fájl | Feladat | Sorok | Mezők | Mire jó? |
 |---|---|---|---|---|
@@ -30,5 +30,18 @@ Minden adatfájl **kitalált** adatokat tartalmaz. A formátum az ágazati alapv
 | `flights.txt` | 12.8 („C” feladatsor) | 16 | járatszám; célállomás; indulás; utasok száma; késés (perc) | hat kérdés |
 | `word_list.py` | 12.8 („C” feladatsor) | | kapott modul | importálandó szólista a 2. részfeladathoz |
 | `votes.txt` | A.33 (kiegészítők) | 23 | évfolyam; szavazatok száma; név; szervezet | holtverseny a legtöbb szavazatnál; csoportonkénti összegzés és szélsőérték |
+| `employees.txt` | F.1 (kiegészítők) | 18 | név; éves jövedelem (`$61200`); születési év; ország | pénznem eltávolítása, átszámítás |
+| `vending.txt` | F.2 (kiegészítők) | 14 | kód; név; kiszerelés (`500 ml`); ár; darabszám | a kiszerelés szétbontása, elfogyott termék (0 darab) |
+| `video_games.txt` | F.3 (kiegészítők) | 15 | cím; korszak; megjelenés dátuma; költség; bevétel (millió dollár) | számított hányados, év kinyerése dátumból |
+| `moons.txt` | F.4 (kiegészítők) | 22 | hold; bolygó; felfedezés éve; átmérő (km) | csoportonkénti megszámlálás. **Valós adatok**, forrás: [OpenStax Astronomy](https://openstax.org/books/astronomy/pages/g-selected-moons-of-the-planets) |
+| `handball_team.txt` | F.5 (kiegészítők) | 14 | mezszám; név; poszt; születési év; gólok | átlagéletkor, arány százalékban |
+| `observations.txt` | F.6 (kiegészítők) | 15 | dátum; égitest; fajta; idő (perc); láthatóság (1–5) | ismétlődő égitestek, fájlba írás |
+| `board_games.txt` | F.7 (kiegészítők) | 12 | név; legkevesebb és legtöbb játékos; idő (perc); ár | feltétel két határral |
+| `kart_race.txt` | F.8 (kiegészítők) | 11 | név; csapat; rajthely; idő (mp); pont | nem a befutás sorrendjében; pont nélküli csapat |
+| `paralympics.txt` | F.9 (kiegészítők) | 17 | év; ország; város; magyar arany; ezüst; bronz | érem nélküli játékok. **Valós adatok**, forrás: [IPC](https://db.ipc-services.org/hira/countries/profile/code/HUN) |
+| `dishes.py` | F.9 (kiegészítők) | | kapott modul | importálandó lista a 2. részfeladathoz |
+| `movies.txt` | F.10 (kiegészítők) | 15 | cím; év; műfajok | második darabolás: a műfajok között `, ` áll |
+| `race_seasons.txt` | F.11 (kiegészítők) | 25 | év; futamok száma; bajnok; gyártó | hiányzó adat szöveggel (`nem osztották ki`) |
+| `books.txt` | F.12 (kiegészítők) | 16 | év; cím; szerző; oldalszám | egy- és többkönyves szerzők |
 
-A programok kimenetei (`names_upper.txt`, `qualified.txt`, `log.txt`, `short_trips.txt`, `big_orders.txt`, `representatives.txt`) nem részei a mappának: a feladat megoldása hozza létre őket.
+A programok kimenetei (`names_upper.txt`, `qualified.txt`, `log.txt`, `short_trips.txt`, `big_orders.txt`, `representatives.txt`, `best_nights.txt`) nem részei a mappának: a feladat megoldása hozza létre őket.

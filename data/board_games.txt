@@ -1,0 +1,12 @@
+Sárkányhegy;2;4;45;8990
+Vasútépítők;2;5;90;14990
+Kamrapolc;2;6;20;3490
+A kincses sziget;1;4;60;10990
+Szóvihar;3;8;30;5490
+Hódok háza;2;4;25;4290
+Éjféli piac;3;6;75;12490
+Holdfény kolónia;1;5;120;18990
+Titkos küldetés;4;10;40;6990
+Kertészverseny;2;4;35;5990
+Méhkirálynő;2;2;30;4990
+Csapatépítő;4;12;25;7490

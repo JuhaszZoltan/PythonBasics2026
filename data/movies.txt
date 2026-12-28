@@ -1,0 +1,15 @@
+Az utolsó villamos;1987;dráma, krimi
+Holdfényes major;2004;romantikus, vígjáték
+A néma harang;1994;krimi, thriller
+Papírsárkányok;2011;animáció, kaland, családi
+Kettős kanyar;1999;akció, krimi
+A bodzafa titka;1978;dráma, családi
+Hétfő reggel;2016;vígjáték
+Tízezer lépés;2019;dráma, sport
+Vihar a Bakonyban;1983;kaland, történelmi, dráma
+Robotok a padláson;2008;animáció, vígjáték, családi, sci-fi
+Zéró óra;1996;akció, thriller
+A sötét oldal lakói;2001;sci-fi, thriller
+Mákos bejgli;2022;vígjáték, családi
+Hajnali ügyelet;1991;dráma, romantikus
+Kapitány a jégen;1985;kaland, sport

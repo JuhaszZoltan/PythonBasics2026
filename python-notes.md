@@ -34,7 +34,7 @@ Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed
 - **Egy fejezet egy alkalom.** Az első hét fejezet az eszközöket adja a kezedbe, a 08–11. fejezet az algoritmusokat és az adatfájlok feldolgozását, a 12. fejezet teljes vizsgafeladatsorokkal zár.
 - Minden feladat **egy-két új elemet** hoz, minden más már ismert.
 - A feladatok hétköznapi helyzetekről szólnak, és **kevés bennük a matematika**. A matekos és a versenyjellegű feladatok a kiegészítők A függelékében vannak.
-- A feladatokhoz nincs mintamegoldás: a leírás, a minta kimenet és az **Ellenőrizd** táblázat együtt megmutatja, mikor jó a program. Kivétel a 12. fejezet három vizsgafeladatsora: ezek megoldása a kiegészítők E függelékében van.
+- A feladatokhoz nincs mintamegoldás: a leírás, a minta kimenet és az **Ellenőrizd** táblázat együtt megmutatja, mikor jó a program. Kivétel a 12. fejezet három vizsgafeladatsora (a megoldásuk a kiegészítők E függelékében van) és a kiegészítők F függelékének tizenkét további feladatsora.
 - **Honnan töltöd le az adatfájlokat és a kapott programokat?** A jegyzet [kiadási oldaláról](https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest): a PDF mellett ott van a `PythonBasicsFiles2026ByJZ` kezdetű zip fájl. Kicsomagolva a `data` mappát találod benne: a feladatok erre hivatkoznak.
 
 **Milyen eszközökkel?** Python, Visual Studio Code, és semmi más. A programok a terminálba írnak és onnan olvasnak. Külön telepítendő csomag (package) egyik feladathoz sem kell.
@@ -62,7 +62,7 @@ Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed
 | 11 | Fájlkezelés | lektorálásra vár |
 | 12 | Vizsgafelkészítés: teljes feladatsorok | lektorálásra vár |
 
-Kiegészítők (külön dokumentum): A – Kihívások, B – Klasszikus programozási példák, C – Teknőcgrafika (`turtle`), D – Pythonosabban, E – A vizsgafeladatsorok megoldása.
+Kiegészítők (külön dokumentum): A – Kihívások, B – Klasszikus programozási példák, C – Teknőcgrafika (`turtle`), D – Pythonosabban, E – A vizsgafeladatsorok megoldása, F – Vizsgafeladat-gyűjtemény.
 
 ## Hogyan használd?
 
@@ -8467,18 +8467,17 @@ NYERTÉL!
 
 **Értékeld magad.** Egy feladatsorra 60 percet szánj, óra mellett, segítség nélkül. Utána a pontozótábla minden sorára adj magadnak pontot: csak akkor, ha az a rész hibátlan. A 40 pontból elért eredményed megmutatja, hol tartasz; a 0 pontos sorok megmutatják, melyik fejezetet kell átnézned. A három feladatsor megoldását a kiegészítők E függelékében találod: akkor nézd meg, amikor a pontozással végeztél.
 
-**Oldd meg a korábbi vizsgafeladatsorokat.** Az iskola eddigi tizenkét feladatsora adatfájlokkal együtt elérhető: [github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls). Javasolt sorrend:
+**Oldd meg a korábbi vizsgafeladatsorokat.** A kiegészítők F függeléke, a *Vizsgafeladat-gyűjtemény* tizenkét teljes feladatsort tartalmaz: az iskola 2021–2026-os vizsgáinak átdolgozott változatát, adatfájlokkal, pontozással és a jegyzet stílusában írt megoldásokkal. Javasolt sorrend:
 
-1. a 2026-os feladatsor (`12_AAV_2026`): átváltás, számkitaláló, könyvek;
-2. a két 2024-es feladatsor (`09_AAV_2024`, `10_AAPV_2024`);
-3. a 2021–2023-as feladatsorok: a második részfeladatuk inkább számolós, a harmadik felépítése ugyanaz, mint ma;
-4. utoljára a 2025-ös feladatsor (`11_AAV_2025`): a második részfeladata, az akasztófa, az eddigiek egyik legnehezebbje. Segít a 7.8 feladat.
+1. a két könnyebb feladatsor (F.5, F.12);
+2. a közepesek (F.1–F.4, F.7–F.9);
+3. utoljára a három nehezebb (F.6, F.10, F.11): ezekben a második részfeladat több saját függvényt és több esetet kér.
 
-A repóban található régebbi mintamegoldások stílusa helyenként eltér a jegyzetétől (például egy sorba írt elágazások, `with` nélküli fájlkezelés). A megoldásaidat a jegyzet szerint írd; az eredménynek kell egyeznie, nem a kód formájának.
+Az eredeti feladatlapok is elérhetők: [github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls). Az ott található régebbi mintamegoldások stílusa helyenként eltér a jegyzetétől (például egy sorba írt elágazások, `with` nélküli fájlkezelés), ezért a megoldásaidat a jegyzet szerint írd.
 
 **Írj saját feladatsort.** A 10. fejezet utolsó gyakorló feladata és a 11. fejezet adatfájljai jó kiindulópontok. Aki feladatot tud írni egy algoritmusra, az meg is tudja oldani.
 
-**Nézz bele a kiegészítőkbe.** A jegyzet párja, a *kiegészítők* füzete öt függelékből áll: A – kihívások (számolós és versenyjellegű feladatok pontgyűjtéssel), B – klasszikus programozási példák, C – teknőcgrafika, D – pythonosabban (ugyanaz rövidebben, a Python saját eszközeivel), E – a 12.6–12.8 feladatsorok megoldása. A feladatok végén álló „Pythonosabban” sorok a D függelék megfelelő szakaszára mutatnak.
+**Nézz bele a kiegészítőkbe.** A jegyzet párja, a *kiegészítők* füzete hat függelékből áll: A – kihívások (számolós és versenyjellegű feladatok pontgyűjtéssel), B – klasszikus programozási példák, C – teknőcgrafika, D – pythonosabban (ugyanaz rövidebben, a Python saját eszközeivel), E – a 12.6–12.8 feladatsorok megoldása, F – vizsgafeladat-gyűjtemény. A feladatok végén álló „Pythonosabban” sorok a D függelék megfelelő szakaszára mutatnak.
 
 > **Vizsgaszemmel.** A vizsga nem azt méri, tudsz-e valami újat kitalálni, hanem azt, hogy a begyakorolt mintákat hibátlanul le tudod-e írni idő alatt. A három részfeladat három minta: bekérés és számolás; ciklus, elágazás és véletlen; fájl, osztály, objektumlista, algoritmusok. Ha mindhármat megírtad néhányszor óra mellett, a vizsgán már csak az adatok lesznek mások.
 

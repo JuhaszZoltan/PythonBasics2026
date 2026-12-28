@@ -9,7 +9,7 @@ Legfrissebb verzió: https://github.com/JuhaszZoltan/PythonBasics2026/releases/l
 A kiadás oldaláról három fájl tölthető le (a név végén a verziószám áll):
 
 - `PythonBasicsNotes2026ByJZv….pdf`: a jegyzet.
-- `PythonBasicsExtras2026ByJZv….pdf`: a kiegészítők (A–E függelék).
+- `PythonBasicsExtras2026ByJZv….pdf`: a kiegészítők (A–F függelék).
 - `PythonBasicsFiles2026ByJZv….zip`: a feladatok fájljai, vagyis a `data` mappa az adatfájlokkal és a kapott programokkal.
 
 ## Jegyzet
@@ -46,22 +46,23 @@ A 01–11. fejezet fejlécében a **Törzsfeladatok** sor mutatja, mely feladato
 | C – Teknőcgrafika | 13 rajzoló program a `turtle` modullal | lektorálásra vár |
 | D – Pythonosabban | 15 szakasz: amit a jegyzet kézzel írat meg, az hogyan írható rövidebben | lektorálásra vár |
 | E – A vizsgafeladatsorok megoldása | a 12.6–12.8 feladatsorok teljes megoldása részfeladatonként, megjegyzésekkel | lektorálásra vár |
+| F – Vizsgafeladat-gyűjtemény | tizenkét teljes feladatsor a 2021–2026-os vizsgák nyomán, pontozással és megoldással | lektorálásra vár |
 
-Az A–D függelék nem kell a vizsgához: gyakorlás, játék és kitekintés. A jegyzet feladatai végén „Pythonosabban” kezdetű sor mutat a D függelék megfelelő szakaszára. Az E függelék megoldásai futtatható fájlként a `solutions` mappában is megvannak.
+Az A–D függelék nem kell a vizsgához: gyakorlás, játék és kitekintés. A jegyzet feladatai végén „Pythonosabban” kezdetű sor mutat a D függelék megfelelő szakaszára. Az E és az F függelék megoldásai futtatható fájlként a `solutions` mappában is megvannak.
 
 ## Mappaszerkezet
 
 ```text
 PythonBasics2026/
 ├── python-notes.md           a jegyzet (a forrás, ebből készül a PDF)
-├── python-appendices.md      a kiegészítők (A–E függelék)
+├── python-appendices.md      a kiegészítők (A–F függelék)
 ├── img/
 │   ├── school_crest.png      iskolai címer a fedőlaphoz
 │   ├── figures/              a jegyzet magyarázó ábrái (generált SVG)
 │   └── turtle/               a C függelék rajzai (generált képek)
-├── data/                     adatfájlok és kapott kódok (UTF-8, kitalált adatok)
+├── data/                     adatfájlok és kapott kódok (UTF-8)
 │   └── README.md             melyik fájl melyik feladathoz kell, és mire jó
-├── solutions/                a 12.6–12.8 feladatsorok megoldása (E függelék)
+├── solutions/                a vizsgafeladatsorok megoldása (E és F függelék)
 ├── tools/
 │   ├── build.sh              mindkét PDF újraépítése egy lépésben
 │   ├── release.sh            a kiadás három letölthető fájlja a release mappába (két PDF, egy zip)
@@ -103,7 +104,7 @@ A verziószám az elkészült fejezetek számát mutatja:
 
 - **0.N:** N fejezet kész. A 0.12 tehát mind a tizenkét fejezetet tartalmazza. (Az első két kiadás, a 0.1 és a 0.2 még más szabály szerint kapott számot.)
 - **0.N.P:** javítás vagy bővítés ugyanennyi fejezettel (például 0.12.1).
-- **1.0:** mind a tizenkét fejezet és az öt függelék kész és lektorált.
+- **1.0:** mind a tizenkét fejezet és a hat függelék kész és lektorált.
 
 A változások részletei a [CHANGELOG.md](CHANGELOG.md) fájlban vannak.
 
