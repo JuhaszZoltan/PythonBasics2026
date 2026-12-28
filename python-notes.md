@@ -228,7 +228,7 @@ Python 3.15.3      ← nálad más szám is állhat itt
 
 2. Kattints a *Beszerzés* (vagy *Telepítés*) gombra, és várd meg, amíg végez. Ha a Store nálad nem működik, a [python.org/downloads](https://www.python.org/downloads/) oldalról ugyanezt a telepítőt töltheted le. A kettő közül csak az egyikre van szükség.
 3. Nyiss egy terminált: kattints a Start gombra, írd be, hogy `terminál`, és nyomj Entert.
-4. Írd be, hogy `python`, és nyomj Entert. Az első alkalommal a telepítő letölti a legfrissebb Pythont: várd meg, amíg végez. Közben beállítási kérdéseket is feltehet: válaszolj `y`-nal (yes).
+4. Írd be, hogy `python`, és nyomj Entert. Az első alkalommal a telepítő letölti a legfrissebb Pythont: várd meg, amíg végez. Közben beállítási kérdéseket is feltehet: mindegyiknél elég Entert nyomnod, az alapválasz megfelel.
 5. Ha megjelent a `>>>` jel, a Python elindult, és utasításra vár. Írd be, hogy `exit()`, és nyomj Entert: ezzel kilépsz.
 6. Írd be, hogy `python --version`.
 
@@ -245,7 +245,7 @@ Python 3.15.3      ← nálad más szám is állhat itt
 > |---|---|
 > | „Python was not found”, vagy megnyílik a Store | a Gépházban keress rá: *Alkalmazás-végrehajtási aliasok* (App execution aliases), és kapcsold be a *Python* nevű sorokat; utána nyiss új terminált |
 > | a `python` nem indul, de a `py` igen | ugyanez a megoldás; addig is használhatod a `py` parancsot |
-> | régi verzió jelenik meg | a gépen már volt Python: írd be, hogy `py list`, ez felsorolja a telepített változatokat; a legfrissebbet a `py install 3` parancs telepíti |
+> | régi verzió jelenik meg | a gépen már volt Python, és az indul el. Írd be, hogy `pymanager install 3`: ez telepíti a legfrissebbet. Ezután a Gépházban, a *Telepített alkalmazások* között keresd meg a régi Pythont és a *Python Launchert*, távolítsd el őket, és nyiss új terminált. A telepített változatokat a `pymanager list` sorolja fel |
 > | macOS-t vagy Linuxot használsz | a python.org telepítője vagy a rendszered csomagkezelője kell; a parancs neve `python3` |
 
 ---
@@ -2635,7 +2635,7 @@ A te kimeneted más lesz, és minden futtatáskor változik: éppen ez a lényeg
 >
 > A számítógép szabályokat követ, magától nem tud véletlent kitalálni. A `random` modul egy kezdőszámból (seed, vagyis mag) bonyolult számolással állítja elő a következő számot, abból a következőt. Az eredmény véletlennek **látszik**, ezért a neve álvéletlen (pseudorandom).
 >
-> Ha a programod elejére beírod, hogy `random.seed(1)`, minden futásnál ugyanazokat a számokat kapod. Hibakereséskor ez hasznos, jelszóhoz viszont a `random` nem való: arra a Pythonban a `secrets` modul készült.
+> Ha a `seed` függvényt is behozod (`from random import randint, seed`), és a programod elején meghívod, hogy `seed(1)`, minden futásnál ugyanazokat a számokat kapod. Hibakereséskor ez hasznos, jelszóhoz viszont a `random` nem való: arra a Pythonban a `secrets` modul készült.
 
 **Működés:**
 

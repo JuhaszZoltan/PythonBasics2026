@@ -2811,7 +2811,7 @@ print(cheap)
 lengths: dict[str, int] = {name: len(name) for name in prices}
 print(lengths)
 
-print(max(prices, key=prices.get))
+print(max(prices, key=lambda name: prices[name]))
 ```
 
 ```text
@@ -2820,7 +2820,7 @@ print(max(prices, key=prices.get))
 sajt
 ```
 
-Az utolsó sor a legdrágább termék **nevét** adja: a `max()` a kulcsokon megy végig, és a `key` mondja meg, hogy az áruk szerint hasonlítsa össze őket (D.5).
+Az utolsó sor a legdrágább termék **nevét** adja: a `max()` a kulcsokon megy végig, és a `key` mondja meg, hogy az áruk szerint hasonlítsa össze őket (`lambda`: D.5).
 
 **Mikor melyik?** Ha csak darabszám kell, a `Counter` a legrövidebb. Ha összegezni vagy csoportosítani kell, marad a közönséges szótár és a ciklus.
 
