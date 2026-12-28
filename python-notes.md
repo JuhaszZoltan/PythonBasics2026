@@ -1271,7 +1271,7 @@ print(f"{'Összesen':<16}{total:>8} Ft")
 8. **Hordó és kancsó.** Kérd be egy hordó és egy kancsó térfogatát literben, egész számként. Hány teli kancsó mérhető ki a hordóból, és mennyi marad benne?
 9. **Utolsó számjegyek.** Kérj be egy legalább háromjegyű egész számot, és írd ki külön az utolsó számjegyét, majd az utolsó két számjegyéből álló számot.
 
-> **Vizsgaszemmel.** Az ágazati alapvizsga első részfeladata (8 pont) jellemzően ennyit kér: egy-két bekérés, típuskonverzió, egy számítás, formázott kiírás. A korábbi évek feladatsorai nyilvánosak: [github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls). A 2025-ös és a 2026-os sor első feladatát már most meg tudod oldani.
+> **Vizsgaszemmel.** Az ágazati alapvizsga első részfeladata (8 pont) jellemzően ennyit kér: egy-két bekérés, típuskonverzió, egy számítás, formázott kiírás. A korábbi évek feladatsorainak átdolgozott változata a kiegészítők F függelékében van. Az F.12 első feladatát már most meg tudod oldani.
 
 ---
 
@@ -2835,7 +2835,7 @@ print(f"Megvan! {weeks} hét alatt {saved} Ft-ot gyűjtöttél.")
 9. **Felezés.** Egy 1024 lapos papírköteget addig felezel, amíg egyetlen lap nem marad. Írd ki minden felezés után a lapok számát, a végén a felezések számát. Használj egész osztást.
 10. **Kő, papír, olló a gép ellen.** A gép véletlenül választ (sorsolj 1 és 3 között, és elágazással rendelj hozzá szöveget), te begépeled a választásod. A játék addig tart, amíg valaki három kört meg nem nyer.
 
-> **Vizsgaszemmel.** Az alapvizsga második részfeladata (14 pont) az utóbbi években jellemzően egy rövid játék: véletlen érték, ismétlés, amíg a játékos nem nyer vagy el nem fogynak a próbálkozásai, a végén kiértékelés. A 2026-os feladatsor második feladata például számkitaláló: a 4.7 feladat után meg tudod oldani ([github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls)). Mielőtt beadod, a 4.7 „Ellenőrizd” táblázatának minden esetét próbáld ki rajta.
+> **Vizsgaszemmel.** Az alapvizsga második részfeladata (14 pont) az utóbbi években jellemzően egy rövid játék: véletlen érték, ismétlés, amíg a játékos nem nyer vagy el nem fogynak a próbálkozásai, a végén kiértékelés. Ilyen játék a kiegészítők F.10, F.11 és F.12 feladatsorának második feladata is; ezekhez már saját függvény is kell, ezért a 07. fejezet után vedd elő őket. Mielőtt egy játékot késznek tekintesz, próbáld ki rajta a 4.7 „Ellenőrizd” táblázatának eseteit: hibás bevitel, győzelem, vereség.
 
 ---
 
@@ -3623,7 +3623,7 @@ print(f"Szóközök száma: {spaces}")
 10. **Fájlnevek.** Kérj be egy fájlnevet, és írd ki, kép-e (`.png` vagy `.jpg` a vége), Python-program-e (`.py`), vagy egyéb. A kis- és nagybetű ne számítson.
 11. **Számjegyek összege.** Kérj be egy pozitív egész számot **szövegként**, és add össze a számjegyeit: járd be a szöveget, és minden karaktert alakíts számmá.
 
-> **Vizsgaszemmel.** Az alapvizsga első részfeladatában több évben szöveggel kellett dolgozni: a 2022-es feladatsorban például egy legalább kilenc karakterből álló szöveget kellett kisbetűssé alakítva, visszafelé kiírni ([github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls)). A harmadik részfeladatban pedig minden sort szét kell szedni és meg kell tisztítani: a `strip()` ott is az első lépés lesz. A `range()` felső határát és a szeletek záróindexét mindig ellenőrizd egy olyan esettel, ahol éppen a határ a kérdés.
+> **Vizsgaszemmel.** Az alapvizsga első részfeladatában több évben szöveggel kellett dolgozni: a 2022-es feladatsorban például egy legalább kilenc karakterből álló szöveget kellett kisbetűssé alakítva, visszafelé kiírni (kiegészítők, F.3). A harmadik részfeladatban pedig minden sort szét kell szedni és meg kell tisztítani: a `strip()` ott is az első lépés lesz. A `range()` felső határát és a szeletek záróindexét mindig ellenőrizd egy olyan esettel, ahol éppen a határ a kérdés.
 
 ---
 
@@ -5081,7 +5081,7 @@ print_ticket("Lili", 4)
 9. **Saját eszköztár.** Gyűjtsd egy `my_tools.py` modulba a fejezetben megírt, máskor is használható függvényeidet (`read_int`, `print_line`), írd meg hozzájuk a 7.5 feladat végén ajánlott `read_yes_no()` függvényt, és készíts egy rövid programot, amely importálja őket.
 10. **Számológép függvényekkel.** A 3.8 feladatot írd át úgy, hogy a négy műveletet egy `calculate(a: float, b: float, operation: str) -> float` függvény végzi. A nullával osztást és az ismeretlen műveleti jelet a főprogram ellenőrizze a hívás előtt: ha a függvény egyik ága sem fut le, `None` lesz az eredmény.
 
-> **Vizsgaszemmel.** A vizsgakövetelmények között szerepel a saját függvény és a modul használata, és az is előfordulhat, hogy kapott programot kell kiegészíteni (7.7 feladat). A korábbi évek mintamegoldásaiban a három részfeladat egy-egy függvény (`f1()`, `f2()`, `f3()`), a 2023-as feladatsorban pedig a függvények külön modulban állnak, és a főprogram csak meghívja őket ([github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls)). A 2025-ös második feladat akasztófajáték volt: a 7.8 után meg tudod oldani. A vizsgán is az a jó sorrend, amit itt tanultál: előbb a függvény első sora a típusokkal, utána a törzse, és minden függvényt próbálj ki, mielőtt a következőbe kezdesz.
+> **Vizsgaszemmel.** A vizsgakövetelmények között szerepel a saját függvény és a modul használata, és az is előfordulhat, hogy kapott programot kell kiegészíteni (7.7 feladat). A 12. fejezetben és a kiegészítők F függelékében minden megoldás így épül fel: a három részfeladat egy-egy függvény (`task_1()`, `task_2()`, `task_3()`), és a főprogram csak meghívja őket. A 2025-ös második feladat akasztófajáték volt, ahogy a 7.8; ha azt megoldottad, próbáld ki a rokonát, az F.11 kódfejtőjét. A vizsgán is az a jó sorrend, amit itt tanultál: előbb a függvény első sora a típusokkal, utána a törzse, és minden függvényt próbálj ki, mielőtt a következőbe kezdesz.
 
 ---
 
@@ -5744,7 +5744,7 @@ Az 1–6. feladat adatai: egy webáruház tíz rendelésének értéke forintban
 10. **Termékek és árak.** Két párhuzamos lista: terméknevek és árak (legalább hat termék). Sorold fel az 1000 Ft-nál olcsóbb termékeket az árukkal, és írd ki a darabszámukat.
 11. **Saját függvények.** Írj `count_if_shorter(words: list[str], length: int) -> int` és `select_starting_with(words: list[str], letter: str) -> list[str]` függvényt, és próbáld ki őket a 8. feladat névsorán.
 
-> **Vizsgaszemmel.** A korábbi tizenkét feladatsor harmadik részfeladataiban a leggyakoribb kérdések: hány adat van a fájlban; mennyi az összeg vagy az átlag; hány elemre igaz valami; melyek azok ([github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls)). Ezt a négyet most már bármilyen számlistán meg tudod oldani. A javító nemcsak azt nézi, lefut-e a program, hanem azt is, jó-e az eredmény: a határeseteket (éppen a határon álló érték, üres eredmény) a vizsgán is próbáld ki. A kiírás formáját a feladatlap mintája adja meg; a tizedesjegyek számát és a mértékegységet mindig onnan vedd.
+> **Vizsgaszemmel.** A korábbi tizenkét feladatsor harmadik részfeladataiban a leggyakoribb kérdések: hány adat van a fájlban; mennyi az összeg vagy az átlag; hány elemre igaz valami; melyek azok (átdolgozott változatuk a kiegészítők F függelékében van). Ezt a négyet most már bármilyen számlistán meg tudod oldani. A javító nemcsak azt nézi, lefut-e a program, hanem azt is, jó-e az eredmény: a határeseteket (éppen a határon álló érték, üres eredmény) a vizsgán is próbáld ki. A kiírás formáját a feladatlap mintája adja meg; a tizedesjegyek számát és a mértékegységet mindig onnan vedd.
 
 ---
 
@@ -6462,7 +6462,7 @@ Az 1–6. feladat adatai: egy futóverseny nyolc indulójának neve és ideje pe
 10. **Bővülő modul.** Egészítsd ki a 8.8 feladat `list_tools` modulját: `max_index_of(numbers: list[int]) -> int`, `min_index_of(numbers: list[int]) -> int`, `index_of(numbers: list[int], value: int) -> int` (−1, ha nincs ilyen elem). Az első kettő feltételezi, hogy a lista nem üres. Próbáld ki őket a futóverseny idejein.
 11. **Ellenőrzés.** Az 1., a 2. és a 4. feladat eredményét ellenőrizd a beépített megfelelőkkel (`min()`, `max()`, `index()`, `in`).
 
-> **Vizsgaszemmel.** A 2026-os feladatsor harmadik részfeladatának 18 pontjából 7 ennek a fejezetnek az anyagára járt: a legtöbb oldalszámú könyv megkeresése 2 pont, a címének és az oldalszámának kiírása 1 pont; a bekért szerző könyveinek megszámlálásánál a „nincs ilyen szerző” ág 2 pont; az ismétlődések kiszűrése („minden név csak egyszer szerepeljen”) 2 pont ([github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls)). A 2025-ös feladatsorban ugyanez a három kérdéstípus szerepelt. Három dologra figyelj: a szélsőérték kezdőértéke az első elem legyen, ne 0; a keresésnél írd meg a „nincs ilyen” ágat, és próbáld is ki; a kiírásban az ember számára érthető sorszám kell (index + 1), ha a feladat sorszámot kér.
+> **Vizsgaszemmel.** A 2026-os feladatsor harmadik részfeladatának 18 pontjából 7 ennek a fejezetnek az anyagára járt: a legtöbb oldalszámú könyv megkeresése 2 pont, a címének és az oldalszámának kiírása 1 pont; a bekért szerző könyveinek megszámlálásánál a „nincs ilyen szerző” ág 2 pont; az ismétlődések kiszűrése („minden név csak egyszer szerepeljen”) 2 pont. Az átdolgozott változatban (kiegészítők, F.12) ugyanezek a kérdések és ugyanezek a pontok szerepelnek. Három dologra figyelj: a szélsőérték kezdőértéke az első elem legyen, ne 0; a keresésnél írd meg a „nincs ilyen” ágat, és próbáld is ki; a kiírásban az ember számára érthető sorszám kell (index + 1), ha a feladat sorszámot kér.
 
 ---
 
@@ -7182,7 +7182,7 @@ A feladatok egymásra épülnek: egy albérletkereső oldal hirdetéseivel dolgo
 9. **Keresés.** Kérj be egy kerületet, és írd ki az első ottani lakás adatait, vagy azt, hogy abban a kerületben nincs hirdetés.
 10. **Saját téma.** Találj ki saját adatsort (zeneszámok, receptek, edzések, filmek): legalább négy mező, köztük legalább két szám, és legalább nyolc sor. Írj hozzá osztályt, és fogalmazz meg öt kérdést úgy, hogy legalább négy különböző algoritmus kelljen hozzájuk. Cseréld ki a feladatodat egy társaddal.
 
-> **Vizsgaszemmel.** A 2026-os feladatsor javítási útmutatója a harmadik részfeladatban a sorok pontosvesszők mentén történő feldarabolására 1, az adatok megfelelő szerkezetben való tárolására 2 pontot adott ([github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls)). Az útmutató más szerkezetet is elfogad, de az objektumlistával minden kérdés ugyanarra a mintára megoldható, ezért a jegyzet ezt tanítja. A konstruktort írd meg a legnagyobb gonddal: számold meg a mezőket, a számokat alakítsd át, és az első objektum kiírásával ellenőrizd, mielőtt a kérdésekhez fogsz. Az osztály és az attribútumok neve legyen beszédes, angol, a kiírások szövege pedig pontosan az, amit a feladatlap kér.
+> **Vizsgaszemmel.** A 2026-os feladatsor javítási útmutatója a harmadik részfeladatban a sorok pontosvesszők mentén történő feldarabolására 1, az adatok megfelelő szerkezetben való tárolására 2 pontot adott; a jegyzet és a kiegészítők pontozótáblái is ezt követik. Az útmutató más szerkezetet is elfogad, de az objektumlistával minden kérdés ugyanarra a mintára megoldható, ezért a jegyzet ezt tanítja. A konstruktort írd meg a legnagyobb gonddal: számold meg a mezőket, a számokat alakítsd át, és az első objektum kiírásával ellenőrizd, mielőtt a kérdésekhez fogsz. Az osztály és az attribútumok neve legyen beszédes, angol, a kiírások szövege pedig pontosan az, amit a feladatlap kér.
 
 ---
 
@@ -7944,7 +7944,7 @@ for trip in trips:
 9. **Menhely: örökbefogadás.** Kérj be egy nevet. Ha van ilyen nevű állat, írd ki az adatait, és mentsd az `animals_new.txt` fájlba a többi állatot az eredeti formában; ha nincs, közöld. Vigyázz az oltásra: a logikai értékből újra `igen` vagy `nem` legyen. Ha `True` kerül a fájlba, a következő beolvasás minden állatot oltatlannak lát.
 10. **Saját téma fájlból.** A 10. fejezet utolsó gyakorló feladatának adatsorait mentsd szöveges fájlba, és írd át a programodat úgy, hogy onnan olvasson. Az egyik kérdés válasza kerüljön fájlba.
 
-> **Vizsgaszemmel.** A 2026-os feladatsor javítási útmutatójában a fájl megnyitása és soronkénti beolvasása 1 pontot ért, de e nélkül a harmadik részfeladat többi kérdésére sem lehet válaszolni ([github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls)). Ezért a vizsgán ezzel kezdd: nyisd meg a VS Code-ban azt a mappát, amelyben az adatfájl van, oda mentsd a programodat, olvasd be a fájlt, és írd ki az objektumlista hosszát. Ha ez egyezik a fájl sorainak számával, mehetsz tovább. Az adatfájlt ne módosítsd, és ne nyisd meg írásra. A fájlnevet és a mezők sorrendjét a feladatlapról másold, ne emlékezetből írd. A követelmények között a szöveges fájl írása is szerepel: ha a feladat kimeneti fájlt kér, a neve és a sorok formája pontosan egyezzen a feladatlapéval.
+> **Vizsgaszemmel.** A 2026-os feladatsor javítási útmutatójában a fájl megnyitása és soronkénti beolvasása 1 pontot ért, de e nélkül a harmadik részfeladat többi kérdésére sem lehet válaszolni. Ezért a vizsgán ezzel kezdd: nyisd meg a VS Code-ban azt a mappát, amelyben az adatfájl van, oda mentsd a programodat, olvasd be a fájlt, és írd ki az objektumlista hosszát. Ha ez egyezik a fájl sorainak számával, mehetsz tovább. Az adatfájlt ne módosítsd, és ne nyisd meg írásra. A fájlnevet és a mezők sorrendjét a feladatlapról másold, ne emlékezetből írd. A követelmények között a szöveges fájl írása is szerepel: ha a feladat kimeneti fájlt kér, a neve és a sorok formája pontosan egyezzen a feladatlapéval.
 
 ---
 
@@ -8467,13 +8467,11 @@ NYERTÉL!
 
 **Értékeld magad.** Egy feladatsorra 60 percet szánj, óra mellett, segítség nélkül. Utána a pontozótábla minden sorára adj magadnak pontot: csak akkor, ha az a rész hibátlan. A 40 pontból elért eredményed megmutatja, hol tartasz; a 0 pontos sorok megmutatják, melyik fejezetet kell átnézned. A három feladatsor megoldását a kiegészítők E függelékében találod: akkor nézd meg, amikor a pontozással végeztél.
 
-**Oldd meg a korábbi vizsgafeladatsorokat.** A kiegészítők F függeléke, a *Vizsgafeladat-gyűjtemény* tizenkét teljes feladatsort tartalmaz: az iskola 2021–2026-os vizsgáinak átdolgozott változatát, adatfájlokkal, pontozással és a jegyzet stílusában írt megoldásokkal. Javasolt sorrend:
+**Oldd meg az átdolgozott korábbi feladatsorokat.** A kiegészítők F függeléke, a *Vizsgafeladat-gyűjtemény* tizenkét teljes feladatsort tartalmaz: az iskola 2021–2026-os vizsgáinak átdolgozott változatát, adatfájlokkal, pontozással és a jegyzet stílusában írt megoldásokkal. Javasolt sorrend:
 
 1. a két könnyebb feladatsor (F.5, F.12);
 2. a közepesek (F.1–F.4, F.7–F.9);
 3. utoljára a három nehezebb (F.6, F.10, F.11): ezekben a második részfeladat több saját függvényt és több esetet kér.
-
-Az eredeti feladatlapok is elérhetők: [github.com/JuhaszZoltan/verebely_py_aav_fls](https://github.com/JuhaszZoltan/verebely_py_aav_fls). Az ott található régebbi mintamegoldások stílusa helyenként eltér a jegyzetétől (például egy sorba írt elágazások, `with` nélküli fájlkezelés), ezért a megoldásaidat a jegyzet szerint írd.
 
 **Írj saját feladatsort.** A 10. fejezet utolsó gyakorló feladata és a 11. fejezet adatfájljai jó kiindulópontok. Aki feladatot tud írni egy algoritmusra, az meg is tudja oldani.
 

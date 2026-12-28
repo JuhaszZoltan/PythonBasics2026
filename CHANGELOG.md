@@ -12,6 +12,7 @@ A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását köve
 ### Módosítva
 
 - 12.9: a gyakorláshoz a kiegészítők F függelékét ajánlja, javasolt sorrenddel.
+- 2., 4., 5., 7–12. fejezet: a korábbi vizsgafeladatsorokra mutató hivatkozások helyén a kiegészítők F függeléke áll; az eredeti feladatsorok repója megszűnik.
 
 ## [0.12.1] – 2026-12-25
 
