@@ -8551,7 +8551,7 @@ A kiegészítők E függeléke, a *Vizsgafeladat-gyűjtemény* tizenöt teljes, 
 
 **Hogyan értékeld magad?** A pontozótábla minden sorára adj magadnak pontot, de csak akkor, ha az a rész hibátlan. A 40-ből elért pontszám megmutatja, hol tartasz; a 0 pontos sorok megmutatják, melyik fejezetet kell átnézned. A megoldást csak ezután nyisd ki.
 
-**Nyomtatható feladatlapok.** A jegyzet [kiadási oldalán](https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest) a tizenöt feladatlap megoldás nélkül is megvan, mindegyik külön PDF-ben, az adatfájlokkal együtt egyetlen zipben (`PythonBasicsExams2026ByJZ` kezdetű fájl). Próbavizsgához ezt használd: így nem látsz bele a megoldásba.
+**Nyomtatható feladatlapok.** A jegyzet [kiadási oldalán](https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest) a tizenöt feladatlap megoldás nélkül is megvan, egyetlen zipben (`PythonBasicsExams2026ByJZ` kezdetű fájl). Minden feladatsornak saját mappája van benne: a PDF mellett ott vannak a hozzá tartozó fájlok. Próbavizsgához ezt használd: így nem látsz bele a megoldásba.
 
 **Írj saját feladatsort.** A 10. fejezet utolsó gyakorló feladata és a 11. fejezet adatfájljai jó kiindulópontok. Aki feladatot tud írni egy algoritmusra, az meg is tudja oldani.
 

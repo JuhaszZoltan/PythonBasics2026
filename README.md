@@ -11,7 +11,7 @@ A kiadás oldaláról négy fájl tölthető le (a név végén a verziószám �
 - `PythonBasicsNotes2026ByJZv….pdf`: a jegyzet.
 - `PythonBasicsExtras2026ByJZv….pdf`: a kiegészítők (A–F függelék).
 - `PythonBasicsFiles2026ByJZv….zip`: a feladatok fájljai, vagyis a `data` mappa az adatfájlokkal és a kapott programokkal.
-- `PythonBasicsExams2026ByJZv….zip`: a tizenöt gyakorló vizsgafeladatsor nyomtatható lapja, mindegyik külön PDF-ben, megoldás nélkül, az adatfájlokkal együtt.
+- `PythonBasicsExams2026ByJZv….zip`: a tizenöt gyakorló vizsgafeladatsor nyomtatható lapja, megoldás nélkül. Minden feladatsornak saját mappája van, benne a PDF és a hozzá tartozó fájlok.
 
 ## Jegyzet
 

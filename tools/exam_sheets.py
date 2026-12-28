@@ -1,7 +1,7 @@
 """A vizsgafeladatsorok nyomtatható lapjai: az E függelék minden feladatsorából külön PDF készül.
 A lapokon nincs utalás a megoldásra; a fejlécben hely van a névnek, a dátumnak és a pontszámnak.
 használat: python3 tools/exam_sheets.py <célmappa> [--zip <zipfájl>]
-A --zip kapcsolóval a lapok és a hozzájuk tartozó adatfájlok egyetlen zipbe is bekerülnek.
+A --zip kapcsolóval egy zip is készül: feladatsoronként egy mappa, benne a lap és a hozzá tartozó fájlok.
 Kell hozzá ugyanaz, ami a jegyzet PDF-jéhez (pandoc, Node.js, Playwright)."""
 import re
 import subprocess
@@ -36,18 +36,20 @@ def clean(body: str) -> str:
     return body.strip() + "\n"
 
 
-def data_files(sheets: list[tuple[int, str, str]]) -> list[str]:
-    """A feladatsorok szövegében említett fájlok, amelyek megvannak a data mappában."""
-    names = {name for _, _, body in sheets for name in re.findall(r"`(\w+\.(?:txt|py))`", body)}
+def data_files(body: str) -> list[str]:
+    """A feladatsor szövegében említett fájlok, amelyek megvannak a data mappában."""
+    names = set(re.findall(r"`(\w+\.(?:txt|py))`", body))
     return sorted(name for name in names if (ROOT / "data" / name).exists())
 
 
 def write_zip(path: Path, target: Path, sheets: list[tuple[int, str, str]]) -> None:
+    """Feladatsoronként egy mappa: a lap és mellette a hozzá tartozó fájlok."""
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as archive:
-        for number, _, _ in sheets:
-            archive.write(target / f"exam_{number:02d}.pdf", f"exam_{number:02d}.pdf")
-        for name in data_files(sheets):
-            archive.write(ROOT / "data" / name, f"data/{name}")
+        for number, _, body in sheets:
+            name = f"exam_{number:02d}"
+            archive.write(target / f"{name}.pdf", f"{name}/{name}.pdf")
+            for data_file in data_files(body):
+                archive.write(ROOT / "data" / data_file, f"{name}/{data_file}")
 
 
 def main() -> None:

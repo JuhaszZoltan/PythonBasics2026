@@ -4,11 +4,12 @@ A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását köve
 
 ## [1.0.1] – 2026-12-28
 
-A kiegészítőkben a feladatok megelőzik a megoldásokat.
+A kiegészítőkben a feladatok megelőzik a megoldásokat, és minden letölthető feladatlap mellett ott vannak a fájljai.
 
 ### Módosítva
 
 - Az E és az F függelék helyet cserélt: az E a tizenöt vizsgafeladatsor (E.1–E.15), az F a megoldásuk (F.1–F.15), továbbra is azonos számmal. A jegyzet, a `data` mappa leírása és a feladatlapok ehhez igazodnak. A `solutions` mappa fájljainak neve nem változott.
+- A feladatlapok zipjében minden feladatsornak saját mappája van: a PDF mellett ott vannak a hozzá tartozó adatfájlok és kapott modulok.
 
 ### Javítva
 

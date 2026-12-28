@@ -1,6 +1,6 @@
 #!/bin/sh
 # A kiadás letölthető fájljai a release mappába: a két PDF, a feladatok fájljai egy zipben,
-# és a tizenöt nyomtatható vizsgafeladatsor (külön PDF-ek) az adatfájljaival egy másik zipben.
+# és a tizenöt nyomtatható vizsgafeladatsor egy másik zipben, saját mappában, a fájljaikkal együtt.
 # használat: sh tools/release.sh 1.0.0
 # A feladatok zipje a legutóbbi commit data mappájából készül (git archive).
 set -e
