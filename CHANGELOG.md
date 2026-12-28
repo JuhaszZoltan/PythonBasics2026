@@ -2,6 +2,12 @@
 
 A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi; a verziószám az elkészült fejezetek számát mutatja (lásd a README „Verziószámozás” részét).
 
+## [Kiadás előtt]
+
+### Módosítva
+
+- F függelék: a bevezető megmondja, mikor kell a keresésnél a kis- és nagybetűt azonosnak venni; az F.6 második feladatának szövege egyértelműbb.
+
 ## [0.12.2] – 2026-12-28
 
 Új függelék a vizsgára készüléshez: tizenkét teljes feladatsor, megoldással.

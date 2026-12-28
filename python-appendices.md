@@ -3878,7 +3878,7 @@ Az iskolában 2021 óta tizenkét alkalommal volt Python-vizsga, próbavizsga va
 1. Egy feladatsorra 60 percet szánj, óra mellett, segítség nélkül, a jegyzet 12.2 szakaszának munkamódszerével.
 2. Az adatfájlt (és az F.9-hez a `dishes.py` modult) a `data` mappából másold a saját mappádba.
 3. Futtasd a programodat a minta kimenet bemeneteivel, utána a szövegben szereplő hibás esetekkel is. A véletlent használó feladatoknál a te számaid mások lesznek.
-4. Pontozd magad a táblázat szerint: egy sor pontja csak akkor jár, ha az a rész hibátlan.
+4. Pontozd magad a táblázat szerint: egy sor pontja csak akkor jár, ha az a rész hibátlan. Ha a feladatlap nem kéri, hogy a kis- és nagybetű ne számítson, a pontos egyezést váró keresés is teljes értékű.
 5. Csak ezután nézd meg a megoldást. Az F.13–F.24 szakaszok ugyanabban a sorrendben követik a feladatsorokat.
 
 **Milyen sorrendben?** Kezdd az egycsillagos feladatsorokkal (F.5, F.12), folytasd a kétcsillagosokkal, és hagyd a végére a háromcsillagosokat (F.6, F.10, F.11). A csillagok a tizenkét feladatsort egymáshoz mérik; a pontszám mindegyiknél 40.
@@ -4482,7 +4482,7 @@ Kérjen be egy szöveget és egy betűt. Írja ki, hányszor szerepel a betű a 
 Készítsen programot, amely véletlen oldalhosszakból próbál háromszöget összeállítani.
 
 - A program sorsoljon három egész számot 1 és 10 között: ezek a háromszög oldalai. Három szakaszból akkor lesz háromszög, ha bármelyik kettő összege nagyobb a harmadiknál. Ezt saját, logikai értéket visszaadó függvény döntse el.
-- Ha a három szakaszból nem lesz háromszög, a program írja ki őket ezzel a megjegyzéssel, és sorsoljon új számokat, amíg háromszöget nem kap. A végén írja ki, hányadik próbálkozásra sikerült.
+- Ha a három szakaszból nem lesz háromszög, a program írja ki a három számot azzal, hogy ebből nem lesz háromszög, és sorsoljon újakat, amíg háromszöget nem kap. A végén írja ki, hányadik próbálkozásra sikerült.
 - Írja ki, milyen a háromszög: `Egyenlő oldalú.`, `Egyenlő szárú.` (pontosan két oldala egyenlő) vagy `Általános.`
 - Ha a háromszög derékszögű, ezt is írja ki. A háromszög akkor derékszögű, ha két oldal négyzetének összege egyenlő a harmadik négyzetével. Ezt is saját függvény döntse el; figyeljen arra, hogy bármelyik oldal lehet a leghosszabb.
 - Írja ki a kerületet és két tizedesjegyre a területet. A terület (Hérón-képlet): √(s · (s − a) · (s − b) · (s − c)), ahol *s* a kerület fele.
