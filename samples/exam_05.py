@@ -1,3 +1,8 @@
+# Parkolóautomata, snackautomata
+# Egy lehetséges megoldás a kiegészítők E.5 feladatsorára.
+# A vending.txt fájlt a data mappából másold e mellé a program mellé.
+# A megjegyzésekben zárójelben álló számok a jegyzet szakaszai (például 7.5).
+
 PAPER_THICKNESS: float = 0.1
 HOURLY_FEE: int = 450
 COINS: list[int] = [10, 20, 50, 100, 200]
@@ -8,6 +13,8 @@ FILE_NAME: str = "vending.txt"
 class Product:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
+        # A kiszerelést („500 ml”) egy második split() bontja szét, így a 3.3 kérdésnél már
+        # szám és mértékegység áll rendelkezésre.
         size_parts: list[str] = parts[2].split(" ")
         self.code: str = parts[0]
         self.name: str = parts[1]
@@ -17,6 +24,7 @@ class Product:
         self.count: int = int(parts[4])
 
 
+# ===== 1. feladat: papírhajtogatás =====
 def task_1() -> None:
     folds: int = int(input("Hajtások száma: "))
     thickness: float = PAPER_THICKNESS
@@ -26,7 +34,10 @@ def task_1() -> None:
     print(f"A végső vastagság: {thickness / 10:.2f} cm")
 
 
+# ===== 2. feladat: parkolóautomata =====
 def parking_fee(minutes: int) -> int:
+    # A megkezdett óra: az egész osztás után megnézzük, maradt-e perc. Így 60 perc egy óra,
+    # 61 perc már kettő. A minutes // 60 + 1 képlet a 60 percnél hibás lenne.
     hours: int = minutes // 60
     if minutes % 60 > 0:
         hours += 1
@@ -43,6 +54,8 @@ def task_2() -> None:
     print(f"Fizetendő: {fee} Ft")
     paid: int = 0
     coin_count: int = 0
+    # A feltétel a bedobott összeget figyeli, nem az érmék számát: előre nem tudjuk, hány
+    # érme kell.
     while paid < fee:
         coin: int = int(input("Érme: "))
         if coin not in COINS:
@@ -60,6 +73,7 @@ def task_2() -> None:
         print(f"Visszajáró: {paid - fee} Ft")
 
 
+# ===== 3. feladat: egy ital- és snackautomata készlete =====
 def task_3() -> None:
     products: list[Product] = []
     with open(FILE_NAME, encoding="utf-8") as file:
@@ -91,6 +105,8 @@ def task_3() -> None:
         if products[i].code == code:
             index = i
             break
+    # 3.5: három ág van. Az index vizsgálata álljon elöl: csak meglévő terméknek nézhető meg
+    # a darabszáma.
     if index == -1:
         print("      Nincs ilyen kódú termék.")
     elif products[index].count == 0:
@@ -99,6 +115,7 @@ def task_3() -> None:
         print(f"      {products[index].name}: {products[index].price} Ft")
 
 
+# ===== A főprogram: mindhárom részfeladat a saját függvényében van =====
 print("--- 1. feladat ---")
 task_1()
 print("--- 2. feladat ---")

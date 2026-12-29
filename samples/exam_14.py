@@ -1,3 +1,8 @@
+# Kódfejtő, autóverseny-bajnokok
+# Egy lehetséges megoldás a kiegészítők E.14 feladatsorára.
+# A race_seasons.txt fájlt a data mappából másold e mellé a program mellé.
+# A megjegyzésekben zárójelben álló számok a jegyzet szakaszai (például 7.5).
+
 from random import randint
 
 MILE_IN_KM: float = 1.609344
@@ -16,6 +21,7 @@ class Season:
         self.manufacturer: str = parts[3]
 
 
+# ===== 1. feladat: mérföld és sebességhatár =====
 def task_1() -> None:
     miles: float = float(input("Sebesség (mérföld/óra): "))
     limit: int = int(input("Megengedett sebesség (km/h): "))
@@ -27,6 +33,9 @@ def task_1() -> None:
         print("A sebesség szabályos.")
 
 
+# ===== 2. feladat: kódfejtő játék =====
+# A kód és a tipp is szöveg, nem szám: a 015 számként 15 lenne, és elveszne az elején álló
+# 0.
 def create_code() -> str:
     code: str = ""
     while len(code) < CODE_LENGTH:
@@ -63,6 +72,9 @@ def task_2() -> None:
     code: str = create_code()
     attempts: int = 0
     is_solved: bool = False
+    # A feltételben and áll: addig megy a játék, amíg nincs megoldva, és van még
+    # próbálkozás. Az attempts += 1 sor az érvényes tipp ágában van, így a hibás tipp nem
+    # számít.
     while not is_solved and attempts < MAX_ATTEMPTS:
         guess: str = input(f"{attempts + 1}. tipp: ").strip()
         if not is_valid(guess):
@@ -70,6 +82,9 @@ def task_2() -> None:
         else:
             attempts += 1
             exact: int = exact_matches(code, guess)
+            # A rossz helyen álló számjegyeket nem kell külön megkeresni: az összes közös
+            # számjegyből kivonjuk azokat, amelyek jó helyen vannak. Ez csak azért működik
+            # ilyen egyszerűen, mert a számjegyek különbözők.
             misplaced: int = common_digits(code, guess) - exact
             print(f"Jó helyen: {exact}, rossz helyen: {misplaced}")
             is_solved = exact == CODE_LENGTH
@@ -80,6 +95,7 @@ def task_2() -> None:
         print(f"VESZTETT! A kód: {code}")
 
 
+# ===== 3. feladat: egy autóverseny-sorozat bajnokai =====
 def task_3() -> None:
     seasons: list[Season] = []
     with open(FILE_NAME, encoding="utf-8") as file:
@@ -113,6 +129,8 @@ def task_3() -> None:
     manufacturers: list[str] = []
     for season in seasons:
         manufacturer: str = season.manufacturer
+        # 3.5: a gyűjtés feltétele két dolgot zár ki: a ki nem osztott címet és azt, ami már
+        # a listában van. A sort() a ciklus után, egyszer fut le.
         if manufacturer != NO_AWARD and manufacturer not in manufacturers:
             manufacturers.append(manufacturer)
     manufacturers.sort()
@@ -121,6 +139,7 @@ def task_3() -> None:
         print(f"      - {manufacturer}")
 
 
+# ===== A főprogram: mindhárom részfeladat a saját függvényében van =====
 print("--- 1. feladat ---")
 task_1()
 print("--- 2. feladat ---")

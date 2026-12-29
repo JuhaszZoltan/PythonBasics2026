@@ -1,6 +1,13 @@
+# Törtek egyszerűsítése, a Naprendszer holdjai
+# Egy lehetséges megoldás a kiegészítők E.7 feladatsorára.
+# A moons.txt fájlt a data mappából másold e mellé a program mellé.
+# A megjegyzésekben zárójelben álló számok a jegyzet szakaszai (például 7.5).
+
 MAX_LENGTH: int = 20
 FIRST_YEAR: int = 1801
 LAST_YEAR: int = 1900
+# Az átmérők az OpenStax Astronomy tankönyv táblázatából valók:
+# https://openstax.org/books/astronomy/pages/g-selected-moons-of-the-planets
 FILE_NAME: str = "moons.txt"
 
 
@@ -13,6 +20,7 @@ class Moon:
         self.diameter: int = int(parts[3])
 
 
+# ===== 1. feladat: címke mondatból =====
 def task_1() -> None:
     sentence: str = input("Írjon be egy rövid mondatot: ")
     tag: str = "#" + sentence.replace(" ", "").lower()
@@ -24,6 +32,7 @@ def task_1() -> None:
         print("Megfelelő hosszúságú.")
 
 
+# ===== 2. feladat: tört egyszerűsítése =====
 def read_positive(prompt: str) -> int:
     number: int = int(input(prompt))
     while number <= 0:
@@ -32,6 +41,9 @@ def read_positive(prompt: str) -> int:
     return number
 
 
+# A legnagyobb közös osztót a legegyszerűbb módon keressük: 1-től indulva minden közös
+# osztót megjegyzünk, a végén az utolsó, vagyis a legnagyobb marad meg. Gyorsabb módszer a
+# kiegészítők A.5 feladatában van.
 def greatest_common_divisor(a: int, b: int) -> int:
     result: int = 1
     for i in range(1, a + 1):
@@ -49,10 +61,13 @@ def task_2() -> None:
     if divisor == 1:
         print("A tört nem egyszerűsíthető.")
     else:
+        # Egész osztás: a / valós számot adna, és a kiírásban 7.0/2.0 jelenne meg.
         numerator //= divisor
         denominator //= divisor
         print(f"Egyszerűsítve: {numerator}/{denominator}")
 
+    # A tört értékét az egyszerűsítés után vizsgáljuk, így a vegyes számban is az
+    # egyszerűsített tört áll.
     whole: int = numerator // denominator
     rest: int = numerator % denominator
     if rest == 0:
@@ -63,6 +78,7 @@ def task_2() -> None:
         print("A tört értéke kisebb 1-nél.")
 
 
+# ===== 3. feladat: a Naprendszer holdjai =====
 def task_3() -> None:
     moons: list[Moon] = []
     with open(FILE_NAME, encoding="utf-8") as file:
@@ -111,6 +127,7 @@ def task_3() -> None:
         print(f"      - {planet}: {moon_count}")
 
 
+# ===== A főprogram: mindhárom részfeladat a saját függvényében van =====
 print("--- 1. feladat ---")
 task_1()
 print("--- 2. feladat ---")

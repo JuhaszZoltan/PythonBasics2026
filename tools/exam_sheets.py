@@ -24,14 +24,16 @@ INTRO = (
 
 def read_sheets(text: str) -> list[tuple[int, str, str]]:
     """A feladatsorok sorszáma, címe és szövege az E függelékből."""
-    appendix = text[text.index("\n# E – "):text.index("\n# F – ")]
+    appendix = text[text.index("\n# E – "):]
     parts = re.split(r"(?m)^## E\.(\d+) (.+)$", appendix)
     return [(int(parts[i]), parts[i + 1].strip(), parts[i + 2]) for i in range(1, len(parts), 3)]
 
 
 def clean(body: str) -> str:
-    """A megoldásra és a többi függelékre mutató sorok, valamint a záró elválasztó elhagyása."""
+    """A megoldásra és a többi függelékre mutató sorok, valamint a záró elválasztó elhagyása.
+    A fájlnevek a lapon sima szövegként állnak: a fájl ott van mellette."""
     body = re.sub(r"(?m)^\*(?:Megoldás|Pythonosabban|Eredete): .*\n", "", body)
+    body = re.sub(r"\[(`[^`]+`)\]\(data/[^)]+\)", r"\1", body)
     body = re.sub(r"\s*---\s*(?:<!-- pdf-page-break -->\s*)?\Z", "\n", body)
     return body.strip() + "\n"
 

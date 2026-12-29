@@ -1,3 +1,8 @@
+# Taxis műszak, társasjátékok
+# Egy lehetséges megoldás a kiegészítők E.10 feladatsorára.
+# A board_games.txt fájlt a data mappából másold e mellé a program mellé.
+# A megjegyzésekben zárójelben álló számok a jegyzet szakaszai (például 7.5).
+
 REFERENCE_YEAR: int = 2026
 BASE_FEE: int = 1100
 KM_FEE: int = 440
@@ -15,10 +20,14 @@ class BoardGame:
         self.minutes: int = int(parts[3])
         self.price: int = int(parts[4])
 
+    # 3.4: a metódus mindkét határt megnézi. Aki csak a legnagyobb létszámot vizsgálja, hat
+    # játékosra véletlenül jó választ kap, két játékosra viszont 8 helyett 12 játékot
+    # számol.
     def is_playable_by(self, count: int) -> bool:
         return count >= self.min_players and count <= self.max_players
 
 
+# ===== 1. feladat: testvérek kora =====
 def task_1() -> None:
     first: int = int(input("Az első testvér születési éve: "))
     second: int = int(input("A második testvér születési éve: "))
@@ -29,12 +38,15 @@ def task_1() -> None:
               f"{REFERENCE_YEAR - second} év")
         if first < second:
             print(f"Az első testvér {second - first} évvel idősebb.")
+        # Az idősebb testvér születési éve a kisebb szám. A két print() sorrendje és a
+        # feltétel iránya itt könnyen felcserélhető, próbáld ki mindkét sorrendben.
         elif second < first:
             print(f"A második testvér {first - second} évvel idősebb.")
         else:
             print("A testvérek ugyanabban az évben születtek.")
 
 
+# ===== 2. feladat: egy taxis napi elszámolása =====
 def trip_price(distance: float) -> float:
     return BASE_FEE + distance * KM_FEE
 
@@ -49,6 +61,8 @@ def task_2() -> None:
     longest: float = 0
     income: float = 0
     distance: float = float(input("Távolság (km): "))
+    # A végjeles bekérés mintája (4.5): az első adatot a ciklus előtt kérjük be, a
+    # következőt a ciklusmag végén. Így a 0 már nem kerül be a számításba.
     while distance != 0:
         if distance < 0:
             print("A távolság nem lehet negatív!")
@@ -73,6 +87,7 @@ def task_2() -> None:
         print(f"Eredmény: {income - cost:.0f} Ft")
 
 
+# ===== 3. feladat: társasjátékok =====
 def task_3() -> None:
     games: list[BoardGame] = []
     with open(FILE_NAME, encoding="utf-8") as file:
@@ -110,6 +125,7 @@ def task_3() -> None:
         print("      Ennyi pénzből egyik játék sem vehető meg.")
 
 
+# ===== A főprogram: mindhárom részfeladat a saját függvényében van =====
 print("--- 1. feladat ---")
 task_1()
 print("--- 2. feladat ---")

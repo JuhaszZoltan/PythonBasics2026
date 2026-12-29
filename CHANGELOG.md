@@ -2,6 +2,26 @@
 
 A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi; a verziószámok jelentése a README „Verziószámozás” részében olvasható.
 
+## [1.1.0] – 2026-12-29
+
+A vizsgafeladatsorok megoldása a PDF-ből a repó `samples` mappájába került, kommentelt kóddal, és a szövegben említett fájlok neve hivatkozás lett.
+
+### Módosítva
+
+- Az F függelék (a tizenöt feladatsor megoldása) kikerült a kiegészítőkből. A kód a `samples` mappában van (`exam_01.py`–`exam_15.py`, a korábbi `solutions` mappa új neve). Ami eddig megjegyzésként állt a megoldás mellett, az most komment a kód megfelelő sora előtt; a megoldások felépítését a `samples/README.md` írja le. A programok utasításai nem változtak. Az A–E függelék betűje és számozása ugyanaz maradt.
+- Az E.1–E.15 feladatsor végén hivatkozás mutat a saját megoldására.
+- Az adatfájlok és a kapott programok neve az első említéskor hivatkozás a `data` mappa fájljára. A PDF-ben ezek a kiadás fájljaira mutatnak. Érintett részek:
+  - jegyzet: 02–11., 13. és 14. fejezet, Kapott program; 10.7; 11.2–11.8; 12. fejezet eleje és 12.5; 13.6; 14.3; 14.4; 11., 13. és 14. fejezet, Gyakorló feladatok;
+  - kiegészítők: A.33; D.8; D.15; az E függelék bevezetője és mindegyik feladatsora.
+- A feladatok zipjében a `data` mellett a `samples` mappa is benne van. A nyomtatható feladatlapok zipjében továbbra sincs megoldás.
+
+### Szövegváltozás a lektorált részekben
+
+Csak ott, ahol a szöveg az F függelékre hivatkozott, vagy a fájlok helyéről szólt:
+
+- jegyzet: „A jegyzetről: célok és elvek” (a mintamegoldásról és a letöltésről szóló pont), a függelékek felsorolása, a 7. fejezet „Vizsgaszemmel” dobozának egyik pontja, 12.6 első bekezdése;
+- kiegészítők: a bevezető táblázata, a „Mi kell a vizsgához ebből?” és a „Mintamegoldás” bekezdés, az E függelék „Hogyan használd?” listájának 5. pontja.
+
 ## [1.0.1] – 2026-12-28
 
 A kiegészítőkben a feladatok megelőzik a megoldásokat, és minden letölthető feladatlap mellett ott vannak a fájljai.
@@ -130,6 +150,7 @@ Az első változat.
 - Adatfájlok és kapott kódok a `data` mappában (UTF-8, pontosvesszővel tagolt, fejléc nélküli, kitalált adatok), leírásuk a `data/README.md` fájlban.
 - PDF-építés: `tools/build.sh` (pandoc és Chromium), a teknőcgrafikás képekhez `tools/turtle_shot.py`.
 
+[1.1.0]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.1.0
 [1.0.1]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.0.1
 [1.0.0]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.0.0
 [0.12.2]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v0.12.2

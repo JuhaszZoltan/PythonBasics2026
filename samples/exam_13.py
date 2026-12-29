@@ -1,3 +1,8 @@
+# Huszonegy kockával, filmek
+# Egy lehetséges megoldás a kiegészítők E.13 feladatsorára.
+# A movies.txt fájlt a data mappából másold e mellé a program mellé.
+# A megjegyzésekben zárójelben álló számok a jegyzet szakaszai (például 7.5).
+
 from random import randint
 
 LIMIT: int = 21
@@ -11,9 +16,12 @@ class Movie:
         parts: list[str] = row.strip().split(";")
         self.title: str = parts[0]
         self.year: int = int(parts[1])
+        # A műfajokat egy második split() bontja listává. Így a genre in movie.genres teljes
+        # műfajt keres; a nyers szövegben a „sci” is találat lenne.
         self.genres: list[str] = parts[2].split(", ")
 
 
+# ===== 1. feladat: ellenállások eredője =====
 def task_1() -> None:
     first: float = float(input("Első ellenállás (ohm): "))
     second: float = float(input("Második ellenállás (ohm): "))
@@ -26,6 +34,7 @@ def task_1() -> None:
         print(f"Párhuzamos kapcsolás: {parallel:.2f} ohm")
 
 
+# ===== 2. feladat: huszonegy kockával =====
 def wants_roll() -> bool:
     while True:
         answer: str = input("Dob még? (i/n) ").strip().lower()
@@ -39,6 +48,8 @@ def wants_roll() -> bool:
 def player_turn() -> int:
     total: int = 0
     is_rolling: bool = True
+    # Egy logikai változó vezérli a ciklust: 21-nél vagy fölötte kérdés nélkül hamis lesz,
+    # különben a játékos válasza dönt.
     while is_rolling:
         dice: int = randint(1, 6)
         total += dice
@@ -64,6 +75,9 @@ def task_2() -> None:
     else:
         computer: int = computer_turn()
         print(f"A gép összege: {computer}")
+        # A vizsgálat sorrendje számít: mire a két összeget összehasonlítjuk, a játékos
+        # túllépését már kizártuk. A gép túllépése és a nagyobb összeg ugyanahhoz az
+        # eredményhez vezet, ezért áll köztük or.
         if computer > LIMIT or player > computer:
             print("NYERT!")
         elif player == computer:
@@ -72,6 +86,7 @@ def task_2() -> None:
             print("VESZTETT!")
 
 
+# ===== 3. feladat: filmek és műfajok =====
 def task_3() -> None:
     movies: list[Movie] = []
     with open(FILE_NAME, encoding="utf-8") as file:
@@ -101,6 +116,7 @@ def task_3() -> None:
     if genre_count == 0:
         print("      Ilyen műfajú film nincs a listában.")
 
+    # 3.5: egymásba ágyazott ciklus kell, mert egy filmhez több műfaj tartozik.
     genres: list[str] = []
     for movie in movies:
         for movie_genre in movie.genres:
@@ -112,6 +128,7 @@ def task_3() -> None:
         print(f"      - {name}")
 
 
+# ===== A főprogram: mindhárom részfeladat a saját függvényében van =====
 print("--- 1. feladat ---")
 task_1()
 print("--- 2. feladat ---")

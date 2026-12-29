@@ -1,3 +1,8 @@
+# Lottószelvény, alkalmazottak
+# Egy lehetséges megoldás a kiegészítők E.4 feladatsorára.
+# Az employees.txt fájlt a data mappából másold e mellé a program mellé.
+# A megjegyzésekben zárójelben álló számok a jegyzet szakaszai (például 7.5).
+
 from random import randint
 
 TIP_COUNT: int = 5
@@ -11,14 +16,17 @@ class Employee:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
         self.name: str = parts[0]
+        # A $ jelet a replace() távolítja el, az int() csak utána hívható (11.4).
         self.yearly_income: int = int(parts[1].replace("$", ""))
         self.birth_year: int = int(parts[2])
         self.country: str = parts[3]
 
+    # Metódus, mert a 3.2 és a 3.5 kérdés is használja.
     def monthly_income(self) -> float:
         return self.yearly_income / 12
 
 
+# ===== 1. feladat: szöveg ismétlése =====
 def task_1() -> None:
     text: str = input("Szöveg: ")
     count: int = int(input("Hányszor írja ki a program? "))
@@ -32,8 +40,11 @@ def task_1() -> None:
         print(f"A szöveg hossza: {len(text)} karakter")
 
 
+# ===== 2. feladat: lottószelvény ellenőrzése =====
 def read_tips() -> list[int]:
     tips: list[int] = []
+    # Nem for, hanem while: addig kell kérdezni, amíg öt elfogadott tipp nincs. A sorszám
+    # (len(tips) + 1) ezért hibás tipp után nem lép tovább.
     while len(tips) < TIP_COUNT:
         tip: int = int(input(f"{len(tips) + 1}. tipp: "))
         if tip < 1 or tip > MAX_NUMBER:
@@ -79,6 +90,7 @@ def task_2() -> None:
             print(f"    {hit}")
 
 
+# ===== 3. feladat: egy cég alkalmazottai =====
 def task_3() -> None:
     employees: list[Employee] = []
     with open(FILE_NAME, encoding="utf-8") as file:
@@ -98,6 +110,8 @@ def task_3() -> None:
             count += 1
     print(f"#3.3: Magyarországon dolgozik: {count} fő")
 
+    # 3.4: a legfiatalabbnak a legnagyobb a születési éve. Aki itt a legkisebbet keresi, a
+    # legidősebbet találja meg.
     youngest: Employee = employees[0]
     for employee in employees:
         if employee.birth_year > youngest.birth_year:
@@ -119,6 +133,7 @@ def task_3() -> None:
         print(f"      {age} éves, {found.country}, havonta {income:.0f} Ft")
 
 
+# ===== A főprogram: mindhárom részfeladat a saját függvényében van =====
 print("--- 1. feladat ---")
 task_1()
 print("--- 2. feladat ---")

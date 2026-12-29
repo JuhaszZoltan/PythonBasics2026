@@ -7,7 +7,7 @@
 <p>Budapesti Műszaki Szakképzési Centrum<br><strong><a href="https://www.verebelyszki.hu/">Verebélÿ László Technikum</a></strong></p>
 </div>
 <p class="cover-title">Python programozási alapok</p>
-<p class="cover-sub">Kiegészítők: kihívások, klasszikus példák, teknőcgrafika, pythonosabban, vizsgamegoldások, vizsgafeladat-gyűjtemény</p>
+<p class="cover-sub">Kiegészítők: kihívások, klasszikus példák, teknőcgrafika, pythonosabban, vizsgafeladat-gyűjtemény</p>
 -->
 
 <div class="credits">
@@ -34,15 +34,14 @@ Ez a füzet a *Python programozási alapok* jegyzet párja. A jegyzet első tize
 | **C – Teknőcgrafika** | 13 rajzoló program a `turtle` modullal: sokszögek, csillagok, spirálok, mandalák, rekurzív fa | a 05. fejezettől |
 | **D – Pythonosabban** | ugyanaz rövidebben: amit a jegyzet kézzel írat meg, azt egy gyakorlott Python-fejlesztő hogyan írná | a 09. fejezettől, a java a 11. után |
 | **E – Vizsgafeladat-gyűjtemény** | tizenöt teljes feladatsor pontozással; tizenkettő a 2021–2026-os vizsgák nyomán | a 12. fejezettől |
-| **F – A vizsgafeladatsorok megoldása** | az E függelék tizenöt feladatsorának teljes megoldása részfeladatonként, megjegyzésekkel | miután a feladatsort önállóan megoldottad |
 
-**Mi kell a vizsgához ebből?** Az E és az F függelék a vizsgára készülést segíti; a többiből közvetlenül semmi nem kell. Az A és a B függelék feladatai viszont ugyanazokat az algoritmusokat gyakoroltatják, amelyeket a vizsga kér, a D függelék megoldásai pedig a vizsgán is elfogadhatók, ha a feladat szövege nem írja elő, hogy az algoritmust neked kell megírnod.
+**Mi kell a vizsgához ebből?** Az E függelék a vizsgára készülést segíti; a többiből közvetlenül semmi nem kell. Az A és a B függelék feladatai viszont ugyanazokat az algoritmusokat gyakoroltatják, amelyeket a vizsga kér, a D függelék megoldásai pedig a vizsgán is elfogadhatók, ha a feladat szövege nem írja elő, hogy az algoritmust neked kell megírnod.
 
 **Jelölések.** Ugyanazok, mint a jegyzetben: a minta kimenetben a `«…»` jelek közötti részt a felhasználó gépeli be, az **Ellenőrizd** táblázat pedig megmutatja, mikor jó a program. A feladatokra és a szakaszokra a betűjelükkel hivatkozunk (például A.14, D.4, E.1), a jegyzet feladataira a számukkal (például 9.4).
 
 **Eszközök.** Itt sem kell semmit telepíteni: minden program a Python és a vele együtt települő standard library (benne a `turtle`, a `random`, a `csv`, a `collections`) eszközeivel készül.
 
-**Mintamegoldás.** Az A függelék feladataihoz nincs: a minta kimenet és az ellenőrző értékek alapján eldönthető, jó-e a program. A B és a C függelék az új elem lényegét megmutatja, a többit neked kell köré építened. A D függelék kódjai teljesek, mert ott éppen a megoldás formája a téma. Az E függelék feladatsorainak teljes megoldása az F függelékben van.
+**Mintamegoldás.** Az A függelék feladataihoz nincs: a minta kimenet és az ellenőrző értékek alapján eldönthető, jó-e a program. A B és a C függelék az új elem lényegét megmutatja, a többit neked kell köré építened. A D függelék kódjai teljesek, mert ott éppen a megoldás formája a téma. Az E függelék feladatsorainak teljes megoldása, kommentelt kóddal, a jegyzet repójának [`samples`](samples/README.md) mappájában van.
 
 ## Függelékek
 
@@ -53,7 +52,6 @@ Ez a füzet a *Python programozási alapok* jegyzet párja. A jegyzet első tize
 | C | Teknőcgrafika (`turtle`) | lektorálva |
 | D | Pythonosabban | lektorálva |
 | E | Vizsgafeladat-gyűjtemény | lektorálva |
-| F | A vizsgafeladatsorok megoldása | lektorálva |
 
 ---
 
@@ -896,7 +894,7 @@ A legtöbb magasabb ember Emma előtt áll: 7
 
 **Szint:** ★★★ (50 pont) · **Megoldható:** a 11. fejezet után
 
-Egy iskolában megválasztották a diákparlament képviselőit. Minden évfolyam egy képviselőt küld: azt a jelöltet, aki az évfolyamán a legtöbb szavazatot kapta. A jelöltek iskolai szervezetek (Zöld Suli, Sportkör, Diákrádió, Filmklub) színeiben vagy függetlenként indultak. Az eredmény a `votes.txt` fájlban van (a jegyzet `data` mappájában), soronként egy jelölt adataival:
+Egy iskolában megválasztották a diákparlament képviselőit. Minden évfolyam egy képviselőt küld: azt a jelöltet, aki az évfolyamán a legtöbb szavazatot kapta. A jelöltek iskolai szervezetek (Zöld Suli, Sportkör, Diákrádió, Filmklub) színeiben vagy függetlenként indultak. Az eredmény a [`votes.txt`](data/votes.txt) fájlban van (a jegyzet `data` mappájában), soronként egy jelölt adataival:
 
 ```text
 11;8;Orosz Kornél;Diákrádió
@@ -2762,7 +2760,7 @@ A halmazoknak saját műveleteik vannak: `&` (közös elemek, metszet), `|` (bá
 
 **Mikor melyik?** Ha csak az kell, hányféle érték van, vagy közös elemeket keresel, a halmaz a legrövidebb. Két dologra figyelj: a halmaz **nem őrzi meg a sorrendet**, ezért kiírás előtt rendezni szokás (a `sorted()` listát ad vissza); és nem indexelhető. Ha az értékek az első előfordulásuk sorrendjében kellenek, ahogy a vizsgafeladatok mintakimenetében gyakran, a jegyzet listás megoldása a jó.
 
-**Próbáld ki:** hányféle korcsoport van az E.1 feladatsor `race.txt` fájljában? `len(set(runner.category for runner in runners))`
+**Próbáld ki:** hányféle korcsoport van az E.1 feladatsor [`race.txt`](data/race.txt) fájljában? `len(set(runner.category for runner in runners))`
 
 ---
 
@@ -3117,7 +3115,7 @@ Ez már túlmutat az alapvizsgán: ott a Python és a standard library elég, ez
 
 ## D.15 Ugyanaz a feladat kétszer
 
-Zárásként az E.1 feladatsor harmadik részfeladata két változatban. A feladat: a `race.txt` fájl egy futóverseny eredményeit tartalmazza (rajtszám; név; korcsoport; idő percben); a program megszámolja a futókat, megkeresi a győztest, kilistázza az ifjúsági indulókat, megkeres egy futót a rajtszáma alapján, és kiírja a korcsoportok létszámát és átlagidejét. A két program **kimenete betűre azonos**.
+Zárásként az E.1 feladatsor harmadik részfeladata két változatban. A feladat: a [`race.txt`](data/race.txt) fájl egy futóverseny eredményeit tartalmazza (rajtszám; név; korcsoport; idő percben); a program megszámolja a futókat, megkeresi a győztest, kilistázza az ifjúsági indulókat, megkeres egy futót a rajtszáma alapján, és kiírja a korcsoportok létszámát és átlagidejét. A két program **kimenete betűre azonos**.
 
 **Vizsgaszinten**, a jegyzet eszközeivel:
 
@@ -3315,10 +3313,10 @@ Minden feladatsor három részfeladatból áll, 8 + 14 + 18 ponttal, ahogy a viz
 **Hogyan használd?**
 
 1. Egy feladatsorra 60 percet szánj, óra mellett, segítség nélkül, a jegyzet 12.2 szakaszának munkamódszerével.
-2. Az adatfájlt (az E.3-hoz a `word_list.py`, az E.12-höz a `dishes.py` modult is) a `data` mappából másold a saját mappádba.
+2. Az adatfájlt (az E.3-hoz a [`word_list.py`](data/word_list.py), az E.12-höz a [`dishes.py`](data/dishes.py) modult is) a `data` mappából másold a saját mappádba.
 3. Futtasd a programodat a minta kimenet bemeneteivel, utána a szövegben szereplő hibás esetekkel is. A véletlent használó feladatoknál a te számaid mások lesznek.
 4. Pontozd magad a táblázat szerint: egy sor pontja csak akkor jár, ha az a rész hibátlan. Ha a feladatlap nem kéri, hogy a kis- és nagybetű ne számítson, a pontos egyezést váró keresés is teljes értékű.
-5. Csak ezután nézd meg a megoldást az F függelékben. A számok párban járnak: az E.4 megoldása az F.4.
+5. Csak ezután nézd meg a megoldást: minden feladatsor végén ott a hivatkozás a kommentelt kódra, a jegyzet repójának [`samples`](samples/README.md) mappájában. A számok párban járnak: az E.4 megoldása az `exam_04.py`. Ez **egy** jó megoldás, nem az egyetlen.
 
 **Milyen sorrendben?** Kezdd az egycsillagos feladatsorokkal (E.1, E.8, E.15), folytasd a kétcsillagosokkal, és hagyd a végére a háromcsillagosokat (E.9, E.13, E.14). A csillagok a tizenöt feladatsort egymáshoz mérik; a pontszám mindegyiknél 40.
 
@@ -3369,7 +3367,7 @@ Készítsen kő–papír–olló játékot, amelyben a felhasználó a gép elle
 
 ### 3. feladat (18 pont)
 
-Adott a `race.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy futóverseny eredményeit tartalmazza. Egy sor például:
+Adott a [`race.txt`](data/race.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy futóverseny eredményeit tartalmazza. Egy sor például:
 
 ```text
 101;Kiss Dóra;ifjúsági;27.4
@@ -3458,7 +3456,7 @@ NYERTÉL!
 | | 3.5: minden korcsoport egyszer szerepel | 2 |
 | | 3.5: létszám és átlagidő korcsoportonként | 2 |
 
-*Megoldás: F.1. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_01.py`](samples/exam_01.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 *Pythonosabban: D.15 (ez a harmadik részfeladat kétféle megoldásban).*
 
@@ -3487,7 +3485,7 @@ Készítsen jelszógeneráló programot.
 
 ### 3. feladat (18 pont)
 
-Adott az `orders.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy webáruház rendeléseit tartalmazza. Egy sor például:
+Adott az [`orders.txt`](data/orders.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy webáruház rendeléseit tartalmazza. Egy sor például:
 
 ```text
 R-1001;2026-11-02;Győr;12 990 Ft;kártya
@@ -3574,7 +3572,7 @@ R-1012;Budapest;41200
 | | 3.5: a kiválogatás helyes | 2 |
 | | 3.5: a fájl létrejön a kért formában | 2 |
 
-*Megoldás: F.2. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_02.py`](samples/exam_02.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -3584,7 +3582,7 @@ R-1012;Budapest;41200
 
 *Eredete: a jegyzet saját feladatsora. Nehézség: ★★*
 
-A megoldást az `exam_03.py` fájlba készítse el. A 2. feladathoz a `word_list.py` modult készen kapja; a modult nem módosíthatja.
+A megoldást az `exam_03.py` fájlba készítse el. A 2. feladathoz a [`word_list.py`](data/word_list.py) modult készen kapja; a modult nem módosíthatja.
 
 ### 1. feladat (8 pont)
 
@@ -3602,7 +3600,7 @@ Készítsen szókitaláló játékot. A `word_list.py` modul `WORDS` listája ta
 
 ### 3. feladat (18 pont)
 
-Adott a `flights.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy repülőtér egy napi induló járatait tartalmazza. Egy sor például:
+Adott a [`flights.txt`](data/flights.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy repülőtér egy napi induló járatait tartalmazza. Egy sor például:
 
 ```text
 BP 2201;London;06:15;178;0
@@ -3695,7 +3693,7 @@ NYERTÉL!
 | | 3.6: bekérés és felsorolás | 3 |
 | | 3.6: a „nincs ilyen” ág | 2 |
 
-*Megoldás: F.3. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_03.py`](samples/exam_03.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -3723,7 +3721,7 @@ Készítsen programot, amely egy lottószelvényt ellenőriz. A játékos öt k�
 
 ### 3. feladat (18 pont)
 
-Adott az `employees.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy nemzetközi cég alkalmazottainak adatait tartalmazza. Egy sor például:
+Adott az [`employees.txt`](data/employees.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy nemzetközi cég alkalmazottainak adatait tartalmazza. Egy sor például:
 
 ```text
 Lakatos Péter;$61200;1991;Hungary
@@ -3806,7 +3804,7 @@ Az eltalált számok:
 | | 3.5: életkor, ország, jövedelem forintban | 1 |
 | | 3.5: a „nincs ilyen” ág | 2 |
 
-*Megoldás: F.4. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_04.py`](samples/exam_04.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -3834,7 +3832,7 @@ Készítsen programot, amely egy parkolóautomatát utánoz.
 
 ### 3. feladat (18 pont)
 
-Adott a `vending.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy ital- és snackautomata kínálatát tartalmazza. Egy sor például:
+Adott a [`vending.txt`](data/vending.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy ital- és snackautomata kínálatát tartalmazza. Egy sor például:
 
 ```text
 A1;ásványvíz;500 ml;290;7
@@ -3921,7 +3919,7 @@ Visszajáró: 100 Ft
 | | 3.5: az „elfogyott” ág | 1 |
 | | 3.5: a „nincs ilyen” ág | 1 |
 
-*Megoldás: F.5. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_05.py`](samples/exam_05.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -3949,7 +3947,7 @@ Készítsen programot, amely egy pizzéria rendelésfelvevőjét utánozza. A k�
 
 ### 3. feladat (18 pont)
 
-Adott a `video_games.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy kitalált stúdió játékainak adatait tartalmazza. Egy sor például:
+Adott a [`video_games.txt`](data/video_games.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy kitalált stúdió játékainak adatait tartalmazza. Egy sor például:
 
 ```text
 Csillagőrség;1;2012-05-18;12;31
@@ -4038,7 +4036,7 @@ Fizetendő: 8660 Ft
 | | 3.5: bekérés és kiválogatás | 2 |
 | | 3.5: a „nincs ilyen” ág | 2 |
 
-*Megoldás: F.6. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_06.py`](samples/exam_06.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -4065,7 +4063,7 @@ Készítsen programot, amely egy törtet egyszerűsít.
 
 ### 3. feladat (18 pont)
 
-Adott a `moons.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely a Naprendszer néhány holdjának adatait tartalmazza. Egy sor például:
+Adott a [`moons.txt`](data/moons.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely a Naprendszer néhány holdjának adatait tartalmazza. Egy sor például:
 
 ```text
 Titan;Szaturnusz;1655;5150
@@ -4145,7 +4143,7 @@ Vegyes számként: 3 egész 1/2
 | | 3.5: minden bolygó egyszer szerepel | 2 |
 | | 3.5: a holdak száma bolygónként | 2 |
 
-*Megoldás: F.7. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_07.py`](samples/exam_07.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -4178,7 +4176,7 @@ Készítsen programot, amely egy téglatest alakú csomag adatait számolja ki, 
 
 ### 3. feladat (18 pont)
 
-Adott a `handball_team.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy kitalált kézilabdacsapat játékosainak adatait tartalmazza. Egy sor például:
+Adott a [`handball_team.txt`](data/handball_team.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy kitalált kézilabdacsapat játékosainak adatait tartalmazza. Egy sor például:
 
 ```text
 3;Bíró Marcell;szélső;2001;48
@@ -4257,7 +4255,7 @@ Méret: M, díj: 1690 Ft
 | | 3.5: bekérés és kiválogatás | 2 |
 | | 3.5: a „nincs ilyen” ág | 2 |
 
-*Megoldás: F.8. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_08.py`](samples/exam_08.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -4285,7 +4283,7 @@ Készítsen programot, amely véletlen oldalhosszakból próbál háromszöget �
 
 ### 3. feladat (18 pont)
 
-Adott az `observations.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy csillagvizsgáló megfigyelési naplóját tartalmazza. Egy sor például:
+Adott az [`observations.txt`](data/observations.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy csillagvizsgáló megfigyelési naplóját tartalmazza. Egy sor például:
 
 ```text
 2026-01-08;Jupiter;bolygó;55;4
@@ -4368,7 +4366,7 @@ A létrejött `best_nights.txt` tartalma:
 | | 3.5: a kiválogatás helyes, a darabszám kiírása | 2 |
 | | 3.5: a fájl létrejön a kért formában | 2 |
 
-*Megoldás: F.9. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_09.py`](samples/exam_09.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -4395,7 +4393,7 @@ Készítsen programot, amely egy taxis napi elszámolását végzi. Egy fuvar d�
 
 ### 3. feladat (18 pont)
 
-Adott a `board_games.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy játékbolt társasjátékait tartalmazza. Egy sor például:
+Adott a [`board_games.txt`](data/board_games.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy játékbolt társasjátékait tartalmazza. Egy sor például:
 
 ```text
 Sárkányhegy;2;4;45;8990
@@ -4478,7 +4476,7 @@ Eredmény: 26480 Ft
 | | 3.5: bekérés és kiválogatás | 2 |
 | | 3.5: a „nem vehető meg” ág | 2 |
 
-*Megoldás: F.10. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_10.py`](samples/exam_10.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -4505,7 +4503,7 @@ Két pozitív egész szám akkor **relatív prím**, ha az 1-en kívül nincs k�
 
 ### 3. feladat (18 pont)
 
-Adott a `kart_race.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy gokartverseny célba érő versenyzőinek adatait tartalmazza. Egy sor például:
+Adott a [`kart_race.txt`](data/kart_race.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy gokartverseny célba érő versenyzőinek adatait tartalmazza. Egy sor például:
 
 ```text
 Kelemen Botond;Villám SE;3;1341.27;5
@@ -4583,7 +4581,7 @@ A két szám relatív prím.
 | | 3.5: a csapat pontjainak összege | 1 |
 | | 3.5: a „nincs ilyen” ág | 2 |
 
-*Megoldás: F.11. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_11.py`](samples/exam_11.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -4601,7 +4599,7 @@ Kérjen be két nemnegatív egész számot: az osztandót és az osztót. Írja 
 
 ### 2. feladat (14 pont)
 
-Készítsen programot, amely segít eldönteni, mi legyen a vacsora. A `dishes.py` modult készen kapja, a `DISHES` lista ételek nevét tartalmazza. A modult nem módosíthatja, a listát importálással vegye át.
+Készítsen programot, amely segít eldönteni, mi legyen a vacsora. A [`dishes.py`](data/dishes.py) modult készen kapja, a `DISHES` lista ételek nevét tartalmazza. A modult nem módosíthatja, a listát importálással vegye át.
 
 - A program véletlenszerűen válasszon egy ételt, és írja ki sorszámozva (`1. ajánlat: …`), majd kérdezze meg, megfelel-e.
 - A kérdésre csak az `igen` és a `nem` válasz jó, a kis- és a nagybetű ne számítson. Más válasz esetén a program írja ki: `Igennel vagy nemmel válaszoljon!`, és ugyanarra az ételre kérdezzen rá újra. A bekérést saját függvény végezze, amely logikai értéket ad vissza.
@@ -4611,7 +4609,7 @@ Készítsen programot, amely segít eldönteni, mi legyen a vacsora. A `dishes.p
 
 ### 3. feladat (18 pont)
 
-Adott a `paralympics.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely a nyári paralimpiai játékok és az ott szerzett magyar érmek adatait tartalmazza 1960-tól 2024-ig, időrendben. Egy sor például:
+Adott a [`paralympics.txt`](data/paralympics.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely a nyári paralimpiai játékok és az ott szerzett magyar érmek adatait tartalmazza 1960-tól 2024-ig, időrendben. Egy sor például:
 
 ```text
 2004;Görögország;Athén;1;8;10
@@ -4688,7 +4686,7 @@ Jó étvágyat! A mai vacsora: rakott krumpli
 | | 3.6: a város és az érmek kiírása | 1 |
 | | 3.6: a „nem volt” ág | 2 |
 
-*Megoldás: F.12. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_12.py`](samples/exam_12.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -4717,7 +4715,7 @@ Készítsen kockajátékot, amelyben a játékos a gép ellen játszik. A cél, 
 
 ### 3. feladat (18 pont)
 
-Adott a `movies.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely kitalált filmek adatait tartalmazza. Egy sor például:
+Adott a [`movies.txt`](data/movies.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely kitalált filmek adatait tartalmazza. Egy sor például:
 
 ```text
 Az utolsó villamos;1987;dráma, krimi
@@ -4811,7 +4809,7 @@ NYERT!
 | | 3.5: a különböző műfajok összegyűjtése | 3 |
 | | 3.5: rendezett kiírás | 1 |
 
-*Megoldás: F.13. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_13.py`](samples/exam_13.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -4838,7 +4836,7 @@ Készítsen kódfejtő játékot. A gép egy háromjegyű titkos kódra gondol, 
 
 ### 3. feladat (18 pont)
 
-Adott a `race_seasons.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy kitalált autóverseny-sorozat idényeinek adatait tartalmazza. Egy sor például:
+Adott a [`race_seasons.txt`](data/race_seasons.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely egy kitalált autóverseny-sorozat idényeinek adatait tartalmazza. Egy sor például:
 
 ```text
 2003;14;Vadas Mihály;Turul
@@ -4923,7 +4921,7 @@ NYERT! Próbálkozások száma: 4
 | | 3.5: a ki nem osztott cím kimarad | 1 |
 | | 3.5: ábécérend | 1 |
 
-*Megoldás: F.14. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
+*Megoldás: [`samples/exam_14.py`](samples/exam_14.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
 
 ---
 
@@ -4950,7 +4948,7 @@ Készítsen játékot, amelyben a játékos azt tippeli meg, hogy két dobókock
 
 ### 3. feladat (18 pont)
 
-Adott a `books.txt` pontosvesszővel tagolt, UTF-8 kódolású állomány, amely kitalált könyvek adatait tartalmazza. Egy sor például:
+Adott a [`books.txt`](data/books.txt) pontosvesszővel tagolt, UTF-8 kódolású állomány, amely kitalált könyvek adatait tartalmazza. Egy sor például:
 
 ```text
 1984;A hegyi vasút;Radnai Ilona;312
@@ -5044,2115 +5042,4 @@ NYERT!
 | | 3.5: minden szerző egyszer szerepel | 2 |
 | | 3.5: a könyvek száma szerzőnként, a kétkönyves határ | 2 |
 
-*Megoldás: F.15. Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*
-
----
-
-# F – A vizsgafeladatsorok megoldása
-
-| | |
-|---|---|
-| **Témakör** | az E függelék tizenöt feladatsorának egy-egy teljes megoldása részfeladatonként, megjegyzésekkel |
-| **Előfeltétel** | a jegyzet 12. fejezete; a feladatsort előbb oldd meg önállóan |
-
-Ez a függelék az E függelék feladatsorainak megoldását tartalmazza, ugyanazzal a számozással: az F.1 az E.1 megoldása.
-
-A megoldások a jegyzet eszközeivel készültek, a 12.2 szakasz szerkezetében: a fájl elején az importok, a konstansok és az osztály, utána részfeladatonként egy függvény. A főprogram mindegyikben azonos, ezért csak itt áll:
-
-```python
-print("--- 1. feladat ---")
-task_1()
-print("--- 2. feladat ---")
-task_2()
-print("--- 3. feladat ---")
-task_3()
-```
-
-Ez **egy** jó megoldás, nem az egyetlen: ha a programod ugyanazt írja ki, a pontozótábla minden sorának megfelel, és el tudod magyarázni, akkor jó. Az E.1 harmadik részfeladatának rövidebb, „pythonosabb” változatát a D.15 szakasz mutatja meg. A teljes, futtatható fájlok a jegyzet repójában, a `solutions` mappában vannak (`exam_01.py`–`exam_15.py`).
-
----
-
-## F.1 Az E.1 feladatsor megoldása
-
-A feladat az E.1 szakaszban van; az adatfájl: `race.txt`.
-
-**A fájl eleje:**
-
-```python
-from random import choice
-
-FUEL_PRICE: int = 615
-WINNING_SCORE: int = 3
-OPTIONS: list[str] = ["kő", "papír", "olló"]
-FILE_NAME: str = "race.txt"
-
-
-class Runner:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.number: int = int(parts[0])
-        self.name: str = parts[1]
-        self.category: str = parts[2]
-        self.time: float = float(parts[3])
-```
-
-- Minden szám, amelyet a feladat szövege megad (az üzemanyag ára, a győzelemhez kellő három kör), konstans. A három választható szó is az: listaként a bemenet ellenőrzéséhez és a gép választásához egyaránt jó.
-- A `Runner` konstruktora darabolja a sort, és rögtön át is alakít: a rajtszám `int`, az idő `float`. A pontozótábla „helyes típusokkal” sora ezt kéri.
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    distance: float = float(input("Távolság (km): "))
-    consumption: float = float(input("Fogyasztás (liter/100 km): "))
-    fuel: float = distance * consumption / 100
-    cost: float = fuel * FUEL_PRICE
-    print(f"Szükséges üzemanyag: {fuel:.1f} liter")
-    print(f"Az út költsége: {cost:.0f} Ft")
-```
-
-- A feladat szerint mindkét adat lehet tört szám, ezért `float()` kell; az `int()` a `6.4` bemenetre hibával leállna.
-- A kerekítés csak a kiírásban van (`:.1f`, `:.0f`). A költséget a pontos mennyiségből számoljuk, nem a kerekítettből: 11.84 liter × 615 Ft = 7282 Ft, a kerekített 11.8 literből 7257 Ft jönne ki.
-
-**2. feladat:**
-
-```python
-def read_option() -> str:
-    while True:
-        answer: str = input("Kő, papír vagy olló? ").strip().lower()
-        if answer in OPTIONS:
-            return answer
-        print("Csak ezt írhatod be: kő, papír, olló.")
-
-
-def is_winner(first: str, second: str) -> bool:
-    if first == "kő" and second == "olló":
-        return True
-    if first == "papír" and second == "kő":
-        return True
-    if first == "olló" and second == "papír":
-        return True
-    return False
-
-
-def task_2() -> None:
-    player_score: int = 0
-    computer_score: int = 0
-    while player_score < WINNING_SCORE and computer_score < WINNING_SCORE:
-        player: str = read_option()
-        computer: str = choice(OPTIONS)
-        print(f"A gép választása: {computer}")
-        if is_winner(player, computer):
-            player_score += 1
-            print("Ezt a kört te nyerted.")
-        elif is_winner(computer, player):
-            computer_score += 1
-            print("Ezt a kört a gép nyerte.")
-        else:
-            print("Döntetlen.")
-        print(f"Állás: te {player_score}, a gép {computer_score}")
-    if player_score == WINNING_SCORE:
-        print("NYERTÉL!")
-    else:
-        print("VESZTETTÉL!")
-```
-
-- A `read_option()` addig kér, amíg érvényes választ nem kap: `while True`, benne `return` (jegyzet, 4.8 és 7.5). A `strip()` és a `lower()` miatt a `Kő ` is elfogadható.
-- Az `is_winner()` csak annyit mond meg, hogy az első választás üti-e a másodikat. Kétszer hívjuk, fordított sorrendű argumentumokkal; ha egyik hívás sem igaz, a kör döntetlen. Így a kilenc lehetséges párosításból csak hármat kell leírni.
-- A ciklus addig fut, amíg **egyik** fél sem érte el a három pontot: a két feltétel között `and` áll. Gyakori hiba ide `or` kapcsolatot írni: akkor a játék addig tartana, amíg mindkét félnek három pontja nem lesz.
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    runners: list[Runner] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            runners.append(Runner(line))
-
-    print(f"#3.1: A versenyen {len(runners)} futó indult.")
-
-    winner: Runner = runners[0]
-    for runner in runners:
-        if runner.time < winner.time:
-            winner = runner
-    print(f"#3.2: A győztes: {winner.name} ({winner.time} perc)")
-
-    print("#3.3: Az ifjúsági korcsoport indulói:")
-    for runner in runners:
-        if runner.category == "ifjúsági":
-            print(f"    - {runner.name}")
-
-    number: int = int(input("#3.4: Rajtszám: "))
-    index: int = -1
-    for i in range(len(runners)):
-        if runners[i].number == number:
-            index = i
-            break
-    if index == -1:
-        print("    Nincs ilyen rajtszámú versenyző.")
-    else:
-        found: Runner = runners[index]
-        print(f"    {found.name}, {found.category}, {found.time} perc")
-
-    categories: list[str] = []
-    for runner in runners:
-        if runner.category not in categories:
-            categories.append(runner.category)
-    print("#3.5: Korcsoportok és átlagidők:")
-    for category in categories:
-        count: int = 0
-        total: float = 0
-        for runner in runners:
-            if runner.category == category:
-                count += 1
-                total += runner.time
-        print(f"    - {category}: {count} fő, {total / count:.1f} perc")
-```
-
-- 3.2: minimumkiválasztás; a változó magát a legjobb futót jegyzi meg, így a neve és az ideje is kéznél van (10.5).
-- 3.4: lineáris keresés −1 kezdőértékkel (9.6). A „nincs ilyen” ág két pontot ér, és csak akkor derül ki, hogy működik-e, ha nem létező rajtszámmal is kipróbálod.
-- 3.5: két lépés. Előbb a különböző korcsoportok listája készül el (9.7), utána korcsoportonként megszámlálás és összegzés (9.9). Az osztás biztonságos: olyan korcsoport nem kerülhet a listába, amelynek nincs indulója.
-
----
-
-## F.2 Az E.2 feladatsor megoldása
-
-A feladat az E.2 szakaszban van; az adatfájl: `orders.txt`.
-
-**A fájl eleje:**
-
-```python
-from random import choice
-
-LETTERS: str = "abcdefghijklmnopqrstuvwxyz"
-DIGITS: str = "0123456789"
-MIN_LENGTH: int = 6
-MAX_LENGTH: int = 12
-PASSWORD_COUNT: int = 3
-SOURCE_FILE: str = "orders.txt"
-TARGET_FILE: str = "big_orders.txt"
-BIG_ORDER_LIMIT: int = 20000
-
-
-class Order:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.order_id: str = parts[0]
-        self.date: str = parts[1]
-        self.city: str = parts[2]
-        amount_text: str = parts[3].replace(" Ft", "").replace(" ", "")
-        self.amount: int = int(amount_text)
-        self.payment: str = parts[4]
-```
-
-- A jelszó hosszának határai, a jelszavak száma, a két fájlnév és a 20 000 forintos határ mind konstans.
-- A rendelés értéke a fájlban `12 990 Ft` alakú. A konstruktor előbb eltávolítja a pénznemet és a szóközt, és csak utána alakít számmá (11.4). Ha ez kimarad, az `int()` hibával leáll.
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    name: str = input("A tanuló neve: ")
-    first: int = int(input("1. jegy: "))
-    second: int = int(input("2. jegy: "))
-    third: int = int(input("3. jegy: "))
-    average: float = (first + second + third) / 3
-    print(f"{name} átlaga: {average:.2f}")
-    if average >= 2.5 and first > 1 and second > 1 and third > 1:
-        print("A tantárgyat teljesítette.")
-    else:
-        print("A tantárgyat nem teljesítette.")
-```
-
-- A feltétel a feladat szövegének mindkét felét tartalmazza: az átlag legalább 2,50, **és** egyik jegy sem elégtelen. Két esetet mindenképp próbálj ki: az `5`, `5`, `1` jegyek átlaga 3,67, de az egyik elégtelen; a `2`, `2`, `3` jegyek között nincs elégtelen, de az átlaguk csak 2,33. A tanuló egyik esetben sem teljesített.
-- Az összehasonlítás a pontos átlaggal történik, a két tizedesjegy csak a kiírás formája.
-
-**2. feladat:**
-
-```python
-def read_length() -> int:
-    while True:
-        text: str = input(f"A jelszó hossza ({MIN_LENGTH}-{MAX_LENGTH}): ")
-        if not text.strip().isdigit():
-            print("Számot adjon meg!")
-        elif int(text) < MIN_LENGTH or int(text) > MAX_LENGTH:
-            print("A megadott hossz nem megfelelő!")
-        else:
-            return int(text)
-
-
-def has_digit(text: str) -> bool:
-    for char in text:
-        if char in DIGITS:
-            return True
-    return False
-
-
-def generate_password(length: int) -> str:
-    password: str = ""
-    for i in range(length):
-        password += choice(LETTERS + DIGITS)
-    return password
-
-
-def task_2() -> None:
-    length: int = read_length()
-    for i in range(PASSWORD_COUNT):
-        password: str = generate_password(length)
-        attempts: int = 1
-        while not has_digit(password):
-            password = generate_password(length)
-            attempts += 1
-        print(f"{i + 1}. jelszó: {password} (próbálkozások: {attempts})")
-```
-
-- A `read_length()` a két hibát külön kezeli, mert a feladat két külön üzenetet kér. A sorrend számít: előbb azt kell tudni, szám-e, mert az `int()` csak számjegyekből álló szövegre hívható.
-- A `has_digit()` eldöntés függvényként: az első számjegynél `return True`, a ciklus után `return False` (9.4).
-- A `generate_password()` gyűjtőváltozója üres szövegről indul, és karakterenként bővül.
-- A próbálkozások számlálója 1-ről indul, mert az első jelszó elkészítése is próbálkozás.
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    orders: list[Order] = []
-    with open(SOURCE_FILE, encoding="utf-8") as file:
-        for line in file:
-            orders.append(Order(line))
-
-    print(f"#3.1: A rendelések száma: {len(orders)}")
-
-    total: int = 0
-    for order in orders:
-        total += order.amount
-    print(f"#3.2: A bevétel összesen: {total} Ft")
-    print(f"      Az átlagos rendelés: {total / len(orders):.0f} Ft")
-
-    largest: Order = orders[0]
-    for order in orders:
-        if order.amount > largest.amount:
-            largest = order
-    print(f"#3.3: A legnagyobb rendelés: {largest.order_id}")
-    print(f"      {largest.date}, {largest.city}, {largest.amount} Ft")
-
-    city: str = input("#3.4: Város: ").strip()
-    count: int = 0
-    city_total: int = 0
-    for order in orders:
-        if order.city == city:
-            count += 1
-            city_total += order.amount
-    if count == 0:
-        print("      Ebből a városból nem érkezett rendelés.")
-    else:
-        print(f"      {count} rendelés, összesen {city_total} Ft")
-
-    big_orders: int = 0
-    with open(TARGET_FILE, "w", encoding="utf-8") as file:
-        for order in orders:
-            if order.amount >= BIG_ORDER_LIMIT:
-                file.write(f"{order.order_id};{order.city};{order.amount}\n")
-                big_orders += 1
-    print(f"#3.5: {big_orders} rendelés került a {TARGET_FILE} fájlba.")
-```
-
-- 3.2: az átlaghoz nem kell új ciklus, az összeg már megvan.
-- 3.4: megszámlálás és összegzés ugyanabban a ciklusban, ugyanazzal a feltétellel. A „nincs ilyen” ágat a darabszám dönti el.
-- 3.5: írás `"w"` módban (11.6). A sor végére neked kell `\n` jelet tenned, és a sor formáját a feladat adja meg: az érték itt egész szám, pénznem nélkül. A kész fájlt nyisd meg, és hasonlítsd össze a mintával.
-
----
-
-## F.3 Az E.3 feladatsor megoldása
-
-A feladat az E.3 szakaszban van; az adatfájl: `flights.txt`, a kapott modul: `word_list.py`.
-
-**A fájl eleje:**
-
-```python
-from random import choice
-
-from word_list import WORDS
-
-VOWELS: str = "aáeéiíoóöőuúüű"
-ROUNDS: int = 3
-MAX_ATTEMPTS: int = 3
-FILE_NAME: str = "flights.txt"
-
-
-class Flight:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.code: str = parts[0]
-        self.destination: str = parts[1]
-        self.departure: str = parts[2]
-        self.hour: int = int(parts[2].split(":")[0])
-        self.passengers: int = int(parts[3])
-        self.delay: int = int(parts[4])
-```
-
-- A kapott modulból csak a `WORDS` listát vesszük át; a modult nem írjuk át (7.6, 10.7).
-- A `Flight` az indulás idejét szövegként is megtartja a kiíráshoz, az órát pedig külön attribútumba teszi: ehhez a `06:15` szöveget másodszor is darabolni kell, most a kettőspontnál (11.5). Az óra számként az 5. kérdéshez kell.
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    sentence: str = input("Írjon be egy mondatot: ")
-    letters: int = len(sentence.replace(" ", ""))
-    vowels: int = 0
-    for char in sentence.lower():
-        if char in VOWELS:
-            vowels += 1
-    print(sentence.upper())
-    print(f"Karakterek száma szóközök nélkül: {letters}")
-    print(f"Magánhangzók száma: {vowels}")
-```
-
-- A magánhangzók konstansa csak kisbetűket tartalmaz, ezért a ciklus a mondat kisbetűs változatán megy végig: így a nagybetűs magánhangzók is számítanak.
-- A szóközök nélküli hosszhoz elég a szóközöket üres szövegre cserélni, és a kapott szöveg hosszát venni.
-
-**2. feladat:**
-
-```python
-def mask(word: str, visible: int) -> str:
-    result: str = ""
-    for i in range(len(word)):
-        if i < visible:
-            result += word[i]
-        else:
-            result += "_"
-    return result
-
-
-def play_round(word: str) -> bool:
-    for attempt in range(1, MAX_ATTEMPTS + 1):
-        print(f"A szó: {mask(word, attempt)} ({len(word)} betű)")
-        guess: str = input(f"{attempt}. tipp: ").strip().lower()
-        if guess == word:
-            return True
-    return False
-
-
-def task_2() -> None:
-    score: int = 0
-    for i in range(ROUNDS):
-        word: str = choice(WORDS)
-        print(f"{i + 1}. forduló")
-        if play_round(word):
-            score += 1
-            print("Talált!")
-        else:
-            print(f"Nem sikerült. A szó: {word}")
-    print(f"Eredmény: {score} / {ROUNDS}")
-    if score >= 2:
-        print("NYERTÉL!")
-    else:
-        print("VESZTETTÉL!")
-```
-
-- A `mask()` függvény a szó megjelenítését végzi, ahogy a feladat kéri: az első `visible` betű látszik, a többi helyén aláhúzásjel áll.
-- A `play_round()` egy fordulót játszik le. A próbálkozás sorszáma egyben a látható betűk száma, ezért a `range()` 1-től indul. Találatnál a `return True` a fordulót is befejezi; ha a ciklus végigfutott, nem volt találat.
-- A `task_2()` így rövid marad: szót választ, lejátssza a fordulót, számolja a pontokat.
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    flights: list[Flight] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            flights.append(Flight(line))
-
-    print(f"#3.1: A járatok száma: {len(flights)}")
-
-    passengers: int = 0
-    for flight in flights:
-        passengers += flight.passengers
-    print(f"#3.2: Az utasok száma összesen: {passengers}")
-
-    latest: Flight = flights[0]
-    for flight in flights:
-        if flight.delay > latest.delay:
-            latest = flight
-    print(f"#3.3: A legtöbbet késő járat: {latest.code}")
-    print(f"      {latest.destination}, {latest.delay} perc")
-
-    on_time: int = 0
-    for flight in flights:
-        if flight.delay == 0:
-            on_time += 1
-    ratio: float = on_time / len(flights) * 100
-    print(f"#3.4: A járatok {ratio:.1f}%-a indult pontosan.")
-
-    morning: int = 0
-    for flight in flights:
-        if flight.hour < 12:
-            morning += 1
-    print(f"#3.5: Dél előtt {morning} járat indult.")
-
-    destination: str = input("#3.6: Célállomás: ").strip()
-    count: int = 0
-    for flight in flights:
-        if flight.destination == destination:
-            print(f"      {flight.departure} {flight.code}")
-            count += 1
-    if count == 0:
-        print("      Erre a célállomásra nem indult járat.")
-```
-
-- 3.3: maximumkiválasztás, a változó itt is magát a járatot jegyzi meg.
-- 3.4: megszámlálás, utána arány (8.4): a darabszámot az összes járat számával osztjuk, és százzal szorozzuk.
-- 3.5: a feltétel az óra attribútumra épül. Ha az indulás csak szövegként volna meg, a feltételhez itt kellene darabolni.
-- 3.6: a felsorolás és a megszámlálás egy ciklusban történik; a számláló csak arra kell, hogy a ciklus után kiderüljön, volt-e találat.
-
----
-
-## F.4 Az E.4 feladatsor megoldása
-
-A feladat az E.4 szakaszban van; az adatfájl: `employees.txt`.
-
-**A fájl eleje:**
-
-```python
-from random import randint
-
-TIP_COUNT: int = 5
-MAX_NUMBER: int = 90
-REFERENCE_YEAR: int = 2026
-USD_RATE: int = 340
-FILE_NAME: str = "employees.txt"
-
-
-class Employee:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.name: str = parts[0]
-        self.yearly_income: int = int(parts[1].replace("$", ""))
-        self.birth_year: int = int(parts[2])
-        self.country: str = parts[3]
-
-    def monthly_income(self) -> float:
-        return self.yearly_income / 12
-```
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    text: str = input("Szöveg: ")
-    count: int = int(input("Hányszor írja ki a program? "))
-    if count <= 0:
-        print("A szám legyen pozitív!")
-    else:
-        result: str = ""
-        for i in range(count):
-            result += text.upper() + " "
-        print(result.strip())
-        print(f"A szöveg hossza: {len(text)} karakter")
-```
-
-**2. feladat:**
-
-```python
-def read_tips() -> list[int]:
-    tips: list[int] = []
-    while len(tips) < TIP_COUNT:
-        tip: int = int(input(f"{len(tips) + 1}. tipp: "))
-        if tip < 1 or tip > MAX_NUMBER:
-            print(f"A szám 1 és {MAX_NUMBER} közé essen!")
-        elif tip in tips:
-            print("Ezt a számot már megadta!")
-        else:
-            tips.append(tip)
-    return tips
-
-
-def draw_numbers() -> list[int]:
-    numbers: list[int] = []
-    while len(numbers) < TIP_COUNT:
-        number: int = randint(1, MAX_NUMBER)
-        if number not in numbers:
-            numbers.append(number)
-    numbers.sort()
-    return numbers
-
-
-def common_numbers(first: list[int], second: list[int]) -> list[int]:
-    result: list[int] = []
-    for number in first:
-        if number in second:
-            result.append(number)
-    return result
-
-
-def task_2() -> None:
-    tips: list[int] = read_tips()
-    winning_numbers: list[int] = draw_numbers()
-    print("A nyerőszámok:")
-    for number in winning_numbers:
-        print(f"    {number}")
-    hits: list[int] = common_numbers(winning_numbers, tips)
-    print(f"Találatok száma: {len(hits)}")
-    if len(hits) == 0:
-        print("Most nem nyert.")
-    else:
-        print("Az eltalált számok:")
-        for hit in hits:
-            print(f"    {hit}")
-```
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    employees: list[Employee] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            employees.append(Employee(line))
-
-    print(f"#3.1: Az alkalmazottak száma: {len(employees)}")
-
-    total: float = 0
-    for employee in employees:
-        total += employee.monthly_income()
-    print(f"#3.2: Az átlagos havi jövedelem: ${total / len(employees):.0f}")
-
-    count: int = 0
-    for employee in employees:
-        if employee.country == "Hungary":
-            count += 1
-    print(f"#3.3: Magyarországon dolgozik: {count} fő")
-
-    youngest: Employee = employees[0]
-    for employee in employees:
-        if employee.birth_year > youngest.birth_year:
-            youngest = employee
-    print(f"#3.4: A legfiatalabb: {youngest.name} ({youngest.birth_year})")
-
-    name: str = input("#3.5: Név: ").strip()
-    index: int = -1
-    for i in range(len(employees)):
-        if employees[i].name == name:
-            index = i
-            break
-    if index == -1:
-        print("      Nincs ilyen nevű alkalmazott.")
-    else:
-        found: Employee = employees[index]
-        age: int = REFERENCE_YEAR - found.birth_year
-        income: float = found.monthly_income() * USD_RATE
-        print(f"      {age} éves, {found.country}, havonta {income:.0f} Ft")
-```
-
-**Megjegyzések:**
-
-- A `$` jelet a konstruktor távolítja el a `replace()` hívással, az `int()` csak utána hívható (jegyzet, 11.4).
-- A `read_tips()` ciklusa nem `for`, hanem `while`: addig kell kérdezni, amíg öt **elfogadott** tipp nincs. A sorszám (`len(tips) + 1`) ezért hibás tipp után nem lép tovább.
-- 3.4: a legfiatalabbnak a **legnagyobb** a születési éve. Aki itt a legkisebbet keresi, a legidősebbet találja meg.
-- A havi jövedelem metódus (`monthly_income()`), mert a 3.2 és a 3.5 kérdés is használja.
-
----
-
-## F.5 Az E.5 feladatsor megoldása
-
-A feladat az E.5 szakaszban van; az adatfájl: `vending.txt`.
-
-**A fájl eleje:**
-
-```python
-PAPER_THICKNESS: float = 0.1
-HOURLY_FEE: int = 450
-COINS: list[int] = [10, 20, 50, 100, 200]
-FULL_COUNT: int = 12
-FILE_NAME: str = "vending.txt"
-
-
-class Product:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        size_parts: list[str] = parts[2].split(" ")
-        self.code: str = parts[0]
-        self.name: str = parts[1]
-        self.size: int = int(size_parts[0])
-        self.unit: str = size_parts[1]
-        self.price: int = int(parts[3])
-        self.count: int = int(parts[4])
-```
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    folds: int = int(input("Hajtások száma: "))
-    thickness: float = PAPER_THICKNESS
-    for i in range(folds):
-        thickness *= 2
-        print(f"{i + 1}. hajtás: {thickness:.1f} mm")
-    print(f"A végső vastagság: {thickness / 10:.2f} cm")
-```
-
-**2. feladat:**
-
-```python
-def parking_fee(minutes: int) -> int:
-    hours: int = minutes // 60
-    if minutes % 60 > 0:
-        hours += 1
-    return hours * HOURLY_FEE
-
-
-def task_2() -> None:
-    minutes: int = int(input("Parkolás (perc): "))
-    while minutes <= 0:
-        print("Pozitív számot adjon meg!")
-        minutes = int(input("Parkolás (perc): "))
-
-    fee: int = parking_fee(minutes)
-    print(f"Fizetendő: {fee} Ft")
-    paid: int = 0
-    coin_count: int = 0
-    while paid < fee:
-        coin: int = int(input("Érme: "))
-        if coin not in COINS:
-            print("Ilyen érmét az automata nem fogad el.")
-        else:
-            paid += coin
-            coin_count += 1
-            if paid < fee:
-                print(f"Hátravan: {fee - paid} Ft")
-
-    print(f"Bedobott érmék száma: {coin_count}")
-    if paid == fee:
-        print("Nincs visszajáró.")
-    else:
-        print(f"Visszajáró: {paid - fee} Ft")
-```
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    products: list[Product] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            products.append(Product(line))
-
-    print(f"#3.1: Az automatában {len(products)} féle termék kapható.")
-
-    cheapest: Product = products[0]
-    for product in products:
-        if product.price < cheapest.price:
-            cheapest = product
-    print(f"#3.2: A legolcsóbb: {cheapest.name} ({cheapest.price} Ft)")
-
-    volume: int = 0
-    for product in products:
-        if product.unit == "ml":
-            volume += product.size * product.count
-    print(f"#3.3: Az italok mennyisége: {volume / 1000:.2f} liter")
-
-    income: int = 0
-    for product in products:
-        income += (FULL_COUNT - product.count) * product.price
-    print(f"#3.4: A bevétel a feltöltés óta: {income} Ft")
-
-    code: str = input("#3.5: Kód: ").strip().upper()
-    index: int = -1
-    for i in range(len(products)):
-        if products[i].code == code:
-            index = i
-            break
-    if index == -1:
-        print("      Nincs ilyen kódú termék.")
-    elif products[index].count == 0:
-        print(f"      {products[index].name}: elfogyott")
-    else:
-        print(f"      {products[index].name}: {products[index].price} Ft")
-```
-
-**Megjegyzések:**
-
-- A megkezdett óra: az egész osztás után megnézzük, maradt-e perc. Így 60 perc egy óra, 61 perc már kettő. A `minutes // 60 + 1` képlet a 60 percnél hibás lenne.
-- Az érméknél a `while` feltétele a bedobott összeget figyeli, nem az érmék számát: előre nem tudjuk, hány érme kell.
-- A kiszerelést (`500 ml`) a konstruktor bontja szét egy második `split()` hívással, így a 3.3 kérdésnél már szám és mértékegység áll rendelkezésre.
-- 3.5: három ág van. Az index vizsgálata (`index == -1`) álljon elöl: csak meglévő terméknek nézhető meg a darabszáma.
-
----
-
-## F.6 Az E.6 feladatsor megoldása
-
-A feladat az E.6 szakaszban van; az adatfájl: `video_games.txt`.
-
-**A fájl eleje:**
-
-```python
-MIN_LENGTH: int = 9
-PIZZAS: list[str] = ["margherita", "sonkás", "négysajtos", "vegetáriánus"]
-PRICES: list[int] = [2390, 2790, 3190, 2890]
-FREE_DELIVERY_LIMIT: int = 8000
-DELIVERY_FEE: int = 690
-FILE_NAME: str = "video_games.txt"
-
-
-class Game:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.title: str = parts[0]
-        self.phase: int = int(parts[1])
-        self.release: str = parts[2]
-        self.cost: int = int(parts[3])
-        self.income: int = int(parts[4])
-
-    def year(self) -> int:
-        return int(self.release.split("-")[0])
-
-    def ratio(self) -> float:
-        return self.income / self.cost
-```
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    text: str = input(f"Legalább {MIN_LENGTH} karakteres szöveg: ")
-    if len(text) < MIN_LENGTH:
-        print(f"Túl rövid, hiányzik {MIN_LENGTH - len(text)} karakter.")
-    else:
-        print(f"Visszafelé: {text[::-1].lower()}")
-```
-
-**2. feladat:**
-
-```python
-def price_of(name: str) -> int:
-    for i in range(len(PIZZAS)):
-        if PIZZAS[i] == name:
-            return PRICES[i]
-    return -1
-
-
-def wants_more() -> bool:
-    while True:
-        answer: str = input("Kér még valamit? ").strip().lower()
-        if answer == "igen":
-            return True
-        if answer == "nem":
-            return False
-        print("Igennel vagy nemmel válaszoljon!")
-
-
-def task_2() -> None:
-    print("Étlap:")
-    for i in range(len(PIZZAS)):
-        print(f"    {PIZZAS[i]}: {PRICES[i]} Ft")
-
-    total: int = 0
-    is_ordering: bool = True
-    while is_ordering:
-        name: str = input("Melyik pizzát kéri? ").strip().lower()
-        price: int = price_of(name)
-        if price == -1:
-            print("Ilyen pizzánk nincs.")
-        else:
-            count: int = int(input("Hány darabot? "))
-            while count <= 0:
-                print("Pozitív számot adjon meg!")
-                count = int(input("Hány darabot? "))
-            total += count * price
-            print(f"Eddig összesen: {total} Ft")
-        is_ordering = wants_more()
-
-    if total == 0:
-        print("Nem rendelt semmit.")
-    elif total >= FREE_DELIVERY_LIMIT:
-        print("A kiszállítás ingyenes.")
-        print(f"Fizetendő: {total} Ft")
-    else:
-        print(f"Kiszállítás: {DELIVERY_FEE} Ft")
-        print(f"Fizetendő: {total + DELIVERY_FEE} Ft")
-```
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    games: list[Game] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            games.append(Game(line))
-
-    print(f"#3.1: A stúdió játékainak száma: {len(games)}")
-
-    total: int = 0
-    for game in games:
-        total += game.cost
-    average: float = total / len(games)
-    print(f"#3.2: Az átlagos költség: {average:.2f} millió dollár")
-
-    best: Game = games[0]
-    for game in games:
-        if game.ratio() > best.ratio():
-            best = game
-    print(f"#3.3: A legjobban megtérülő játék: {best.title}")
-    print(f"      A bevétel és a költség aránya: {best.ratio():.1f}")
-
-    loss_count: int = 0
-    for game in games:
-        if game.income < game.cost:
-            loss_count += 1
-    print(f"#3.4: Veszteséges játékok száma: {loss_count}")
-
-    year: int = int(input("#3.5: Év: "))
-    count: int = 0
-    for game in games:
-        if game.year() == year:
-            print(f"      - {game.title} ({game.release})")
-            count += 1
-    if count == 0:
-        print("      Ebben az évben nem jelent meg játék.")
-```
-
-**Megjegyzések:**
-
-- A `price_of()` keresés függvényként: az első találatnál `return`, a ciklus után −1. A −1 ár nem lehet valódi, ezért jelezheti, hogy nincs ilyen pizza.
-- 3.5: az év a dátum első darabja, számmá alakítva. Aki a dátum **szövegében** keresi a beírt évet (`"05" in release`), az hónapokra és napokra is találatot kap. Próbáld ki az `5` bemenettel: a helyes válasz az, hogy nem jelent meg játék.
-- 3.3: a hányados metódus (`ratio()`), így a maximumkiválasztás ciklusa ugyanúgy néz ki, mint egy attribútumnál (10.6).
-
----
-
-## F.7 Az E.7 feladatsor megoldása
-
-A feladat az E.7 szakaszban van; az adatfájl: `moons.txt`.
-
-**A fájl eleje:**
-
-```python
-MAX_LENGTH: int = 20
-FIRST_YEAR: int = 1801
-LAST_YEAR: int = 1900
-FILE_NAME: str = "moons.txt"
-
-
-class Moon:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.name: str = parts[0]
-        self.planet: str = parts[1]
-        self.discovery_year: int = int(parts[2])
-        self.diameter: int = int(parts[3])
-```
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    sentence: str = input("Írjon be egy rövid mondatot: ")
-    tag: str = "#" + sentence.replace(" ", "").lower()
-    print(f"A címke: {tag}")
-    print(f"A hossza: {len(tag)} karakter")
-    if len(tag) > MAX_LENGTH:
-        print("Túl hosszú!")
-    else:
-        print("Megfelelő hosszúságú.")
-```
-
-**2. feladat:**
-
-```python
-def read_positive(prompt: str) -> int:
-    number: int = int(input(prompt))
-    while number <= 0:
-        print("Pozitív egész számot adjon meg!")
-        number = int(input(prompt))
-    return number
-
-
-def greatest_common_divisor(a: int, b: int) -> int:
-    result: int = 1
-    for i in range(1, a + 1):
-        if a % i == 0 and b % i == 0:
-            result = i
-    return result
-
-
-def task_2() -> None:
-    numerator: int = read_positive("Számláló: ")
-    denominator: int = read_positive("Nevező: ")
-    divisor: int = greatest_common_divisor(numerator, denominator)
-    print(f"Legnagyobb közös osztó: {divisor}")
-
-    if divisor == 1:
-        print("A tört nem egyszerűsíthető.")
-    else:
-        numerator //= divisor
-        denominator //= divisor
-        print(f"Egyszerűsítve: {numerator}/{denominator}")
-
-    whole: int = numerator // denominator
-    rest: int = numerator % denominator
-    if rest == 0:
-        print(f"Az értéke egész szám: {whole}")
-    elif whole > 0:
-        print(f"Vegyes számként: {whole} egész {rest}/{denominator}")
-    else:
-        print("A tört értéke kisebb 1-nél.")
-```
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    moons: list[Moon] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            moons.append(Moon(line))
-
-    print(f"#3.1: A fájlban {len(moons)} hold adatai szerepelnek.")
-
-    smallest: Moon = moons[0]
-    for moon in moons:
-        if moon.diameter < smallest.diameter:
-            smallest = moon
-    print(f"#3.2: A legkisebb: {smallest.name} ({smallest.diameter} km)")
-
-    count: int = 0
-    for moon in moons:
-        year: int = moon.discovery_year
-        if year >= FIRST_YEAR and year <= LAST_YEAR:
-            count += 1
-    print(f"#3.3: A 19. században felfedezett holdak száma: {count}")
-
-    name: str = input("#3.4: A hold neve: ").strip()
-    index: int = -1
-    for i in range(len(moons)):
-        if moons[i].name == name:
-            index = i
-            break
-    if index == -1:
-        print("      Nincs ilyen nevű hold a fájlban.")
-    else:
-        found: Moon = moons[index]
-        print(f"      Bolygó: {found.planet}")
-        print(f"      Felfedezés: {found.discovery_year}")
-        print(f"      Átmérő: {found.diameter} km")
-
-    planets: list[str] = []
-    for moon in moons:
-        if moon.planet not in planets:
-            planets.append(moon.planet)
-    print("#3.5: Holdak bolygónként:")
-    for planet in planets:
-        moon_count: int = 0
-        for moon in moons:
-            if moon.planet == planet:
-                moon_count += 1
-        print(f"      - {planet}: {moon_count}")
-```
-
-**Megjegyzések:**
-
-- A legnagyobb közös osztót a legegyszerűbb módon keressük: 1-től indulva minden közös osztót megjegyzünk, a végén az utolsó, vagyis a legnagyobb marad meg. Gyorsabb módszer az A.5 feladatban van.
-- Az egyszerűsítés egész osztás (`//=`): a `/` valós számot adna, és a kiírásban `7.0/2.0` jelenne meg.
-- A tört értékét az egyszerűsítés **után** vizsgáljuk, így a vegyes számban is az egyszerűsített tört áll.
-- Az átmérők az [OpenStax Astronomy](https://openstax.org/books/astronomy/pages/g-selected-moons-of-the-planets) tankönyv táblázatából valók.
-
----
-
-## F.8 Az E.8 feladatsor megoldása
-
-A feladat az E.8 szakaszban van; az adatfájl: `handball_team.txt`.
-
-**A fájl eleje:**
-
-```python
-DIVISOR: int = 7
-SMALL_LIMIT: int = 35
-MEDIUM_LIMIT: int = 60
-LARGE_LIMIT: int = 100
-REFERENCE_YEAR: int = 2026
-FILE_NAME: str = "handball_team.txt"
-
-
-class Player:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.number: int = int(parts[0])
-        self.name: str = parts[1]
-        self.position: str = parts[2]
-        self.birth_year: int = int(parts[3])
-        self.goals: int = int(parts[4])
-
-    def age(self) -> int:
-        return REFERENCE_YEAR - self.birth_year
-```
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    first: int = int(input("Első szám: "))
-    second: int = int(input("Második szám: "))
-    smaller: int = first
-    larger: int = second
-    if first > second:
-        smaller = second
-        larger = first
-
-    count: int = 0
-    for number in range(smaller, larger + 1):
-        if number % DIVISOR == 0:
-            print(number)
-            count += 1
-    print(f"A {DIVISOR} többszöröseinek száma: {count}")
-```
-
-**2. feladat:**
-
-```python
-def read_edge(prompt: str) -> float:
-    edge: float = float(input(prompt))
-    while edge <= 0:
-        print("Pozitív számot adjon meg!")
-        edge = float(input(prompt))
-    return edge
-
-
-def longest_edge(a: float, b: float, c: float) -> float:
-    longest: float = a
-    if b > longest:
-        longest = b
-    if c > longest:
-        longest = c
-    return longest
-
-
-def task_2() -> None:
-    a: float = read_edge("Hosszúság (cm): ")
-    b: float = read_edge("Szélesség (cm): ")
-    c: float = read_edge("Magasság (cm): ")
-
-    volume: float = a * b * c / 1000
-    surface: float = 2 * (a * b + a * c + b * c) / 10000
-    print(f"Térfogat: {volume:.1f} liter")
-    print(f"Felszín: {surface:.2f} négyzetméter")
-
-    longest: float = longest_edge(a, b, c)
-    if longest <= SMALL_LIMIT:
-        print("Méret: S, díj: 1290 Ft")
-    elif longest <= MEDIUM_LIMIT:
-        print("Méret: M, díj: 1690 Ft")
-    elif longest <= LARGE_LIMIT:
-        print("Méret: L, díj: 2290 Ft")
-    else:
-        print("A csomag túl nagy, automatában nem adható fel.")
-```
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    players: list[Player] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            players.append(Player(line))
-
-    print(f"#3.1: A csapat létszáma: {len(players)} fő")
-
-    total: int = 0
-    for player in players:
-        total += player.age()
-    print(f"#3.2: Az átlagéletkor: {total / len(players):.1f} év")
-
-    oldest: Player = players[0]
-    for player in players:
-        if player.age() > oldest.age():
-            oldest = player
-    print(f"#3.3: A legidősebb játékos: {oldest.name} ({oldest.age()} éves)")
-
-    count: int = 0
-    for player in players:
-        if player.position == "átlövő":
-            count += 1
-    percent: float = count / len(players) * 100
-    print(f"#3.4: A játékosok {percent:.1f}%-a átlövő.")
-
-    position: str = input("#3.5: Poszt: ").strip().lower()
-    found_count: int = 0
-    for player in players:
-        if player.position == position:
-            print(f"      {player.number}. {player.name}, {player.goals} gól")
-            found_count += 1
-    if found_count == 0:
-        print("      Ezen a poszton nem játszik senki.")
-```
-
-**Megjegyzések:**
-
-- Az 1. feladatban a sorrendet a ciklus **előtt** rendezzük, így a bejárást csak egyszer kell megírni. A `range()` záróértéke `larger + 1`, különben a felső határ kimaradna.
-- A 2. feladat elágazása a legszűkebb határral indul: mire az `elif longest <= MEDIUM_LIMIT` sorra kerül, már biztos, hogy az él 35 cm-nél hosszabb.
-- 3.4: a százalék a megszámolt darab osztva az összes elem számával, szorozva százzal (8.4).
-
----
-
-## F.9 Az E.9 feladatsor megoldása
-
-A feladat az E.9 szakaszban van; az adatfájl: `observations.txt`.
-
-**A fájl eleje:**
-
-```python
-from math import sqrt
-from random import randint
-
-MAX_SIDE: int = 10
-SOURCE_FILE: str = "observations.txt"
-TARGET_FILE: str = "best_nights.txt"
-BEST_VISIBILITY: int = 5
-
-
-class Observation:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.date: str = parts[0]
-        self.target: str = parts[1]
-        self.kind: str = parts[2]
-        self.minutes: int = int(parts[3])
-        self.visibility: int = int(parts[4])
-```
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    text: str = input("Szöveg: ").lower()
-    letter: str = input("Keresett betű: ").lower()
-    count: int = 0
-    first_place: int = 0
-    for i in range(len(text)):
-        if text[i] == letter:
-            count += 1
-            if count == 1:
-                first_place = i + 1
-    if count == 0:
-        print("Ez a betű nem szerepel a szövegben.")
-    else:
-        print(f"Előfordulások száma: {count}")
-        print(f"Az első előfordulás helye: {first_place}. karakter")
-```
-
-**2. feladat:**
-
-```python
-def is_triangle(a: int, b: int, c: int) -> bool:
-    return a + b > c and a + c > b and b + c > a
-
-
-def is_right_angled(a: int, b: int, c: int) -> bool:
-    x: int = a * a
-    y: int = b * b
-    z: int = c * c
-    return x + y == z or x + z == y or y + z == x
-
-
-def task_2() -> None:
-    a: int = randint(1, MAX_SIDE)
-    b: int = randint(1, MAX_SIDE)
-    c: int = randint(1, MAX_SIDE)
-    attempts: int = 1
-    while not is_triangle(a, b, c):
-        print(f"{a}, {b}, {c}: ebből nem lesz háromszög")
-        a = randint(1, MAX_SIDE)
-        b = randint(1, MAX_SIDE)
-        c = randint(1, MAX_SIDE)
-        attempts += 1
-    print(f"{a}, {b}, {c}: ez háromszög")
-    print(f"Próbálkozások száma: {attempts}")
-
-    if a == b and b == c:
-        print("Egyenlő oldalú.")
-    elif a == b or b == c or a == c:
-        print("Egyenlő szárú.")
-    else:
-        print("Általános.")
-    if is_right_angled(a, b, c):
-        print("Derékszögű.")
-
-    perimeter: int = a + b + c
-    s: float = perimeter / 2
-    area: float = sqrt(s * (s - a) * (s - b) * (s - c))
-    print(f"Kerület: {perimeter}")
-    print(f"Terület: {area:.2f}")
-```
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    observations: list[Observation] = []
-    with open(SOURCE_FILE, encoding="utf-8") as file:
-        for line in file:
-            observations.append(Observation(line))
-
-    print(f"#3.1: A megfigyelések száma: {len(observations)}")
-
-    total: int = 0
-    for observation in observations:
-        total += observation.minutes
-    average: float = total / len(observations)
-    print(f"#3.2: Az átlagos időtartam: {average:.1f} perc")
-
-    longest: Observation = observations[0]
-    for observation in observations:
-        if observation.minutes > longest.minutes:
-            longest = observation
-    print(f"#3.3: A leghosszabb: {longest.target}")
-    print(f"      {longest.date}, {longest.minutes} perc")
-
-    target: str = input("#3.4: Égitest: ").strip().lower()
-    count: int = 0
-    target_minutes: int = 0
-    for observation in observations:
-        if observation.target.lower() == target:
-            count += 1
-            target_minutes += observation.minutes
-    if count == 0:
-        print("      Ezt az égitestet nem figyelték meg.")
-    else:
-        print(f"      {count} alkalom, összesen {target_minutes} perc")
-
-    best_count: int = 0
-    with open(TARGET_FILE, "w", encoding="utf-8") as file:
-        for observation in observations:
-            if observation.visibility == BEST_VISIBILITY:
-                file.write(f"{observation.date};{observation.target}\n")
-                best_count += 1
-    print(f"#3.5: {best_count} sor került a {TARGET_FILE} fájlba.")
-```
-
-**Megjegyzések:**
-
-- Az első előfordulást akkor jegyezzük meg, amikor a számláló éppen 1 lesz. Az index 0-tól indul, a feladat viszont 1-től számoz, ezért `i + 1`.
-- A sorsolást a ciklus előtt és a ciklusban is le kell írni: a feltételt csak akkor lehet megvizsgálni, ha már vannak oldalak.
-- Az `is_right_angled()` egész számokat hasonlít össze, ezért pontos. Tört oldalaknál (például 0,3, 0,4 és 0,5) az `==` a lebegőpontos kerekítés miatt tévedhet (2.3).
-- 3.4: az összehasonlításnál mindkét oldal kisbetűs: a beírt szöveg is, és az `observation.target.lower()` is.
-
----
-
-## F.10 Az E.10 feladatsor megoldása
-
-A feladat az E.10 szakaszban van; az adatfájl: `board_games.txt`.
-
-**A fájl eleje:**
-
-```python
-REFERENCE_YEAR: int = 2026
-BASE_FEE: int = 1100
-KM_FEE: int = 440
-CONSUMPTION: float = 6.5
-FUEL_PRICE: int = 610
-FILE_NAME: str = "board_games.txt"
-
-
-class BoardGame:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.title: str = parts[0]
-        self.min_players: int = int(parts[1])
-        self.max_players: int = int(parts[2])
-        self.minutes: int = int(parts[3])
-        self.price: int = int(parts[4])
-
-    def is_playable_by(self, count: int) -> bool:
-        return count >= self.min_players and count <= self.max_players
-```
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    first: int = int(input("Az első testvér születési éve: "))
-    second: int = int(input("A második testvér születési éve: "))
-    if first > REFERENCE_YEAR or second > REFERENCE_YEAR:
-        print("Hibás adat!")
-    else:
-        print(f"Életkoruk: {REFERENCE_YEAR - first} és "
-              f"{REFERENCE_YEAR - second} év")
-        if first < second:
-            print(f"Az első testvér {second - first} évvel idősebb.")
-        elif second < first:
-            print(f"A második testvér {first - second} évvel idősebb.")
-        else:
-            print("A testvérek ugyanabban az évben születtek.")
-```
-
-**2. feladat:**
-
-```python
-def trip_price(distance: float) -> float:
-    return BASE_FEE + distance * KM_FEE
-
-
-def fuel_cost(distance: float) -> float:
-    return distance * CONSUMPTION / 100 * FUEL_PRICE
-
-
-def task_2() -> None:
-    count: int = 0
-    total_distance: float = 0
-    longest: float = 0
-    income: float = 0
-    distance: float = float(input("Távolság (km): "))
-    while distance != 0:
-        if distance < 0:
-            print("A távolság nem lehet negatív!")
-        else:
-            price: float = trip_price(distance)
-            print(f"A fuvar díja: {price:.0f} Ft")
-            count += 1
-            total_distance += distance
-            income += price
-            if distance > longest:
-                longest = distance
-        distance = float(input("Távolság (km): "))
-
-    if count == 0:
-        print("Ma nem volt fuvar.")
-    else:
-        cost: float = fuel_cost(total_distance)
-        print(f"Fuvarok száma: {count}")
-        print(f"A leghosszabb fuvar: {longest:.1f} km")
-        print(f"Bevétel: {income:.0f} Ft")
-        print(f"Üzemanyagköltség: {cost:.0f} Ft")
-        print(f"Eredmény: {income - cost:.0f} Ft")
-```
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    games: list[BoardGame] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            games.append(BoardGame(line))
-
-    print(f"#3.1: A kínálatban {len(games)} társasjáték van.")
-
-    total: int = 0
-    for game in games:
-        total += game.price
-    print(f"#3.2: Az átlagos ár: {total / len(games):.0f} Ft")
-
-    longest: BoardGame = games[0]
-    for game in games:
-        if game.minutes > longest.minutes:
-            longest = game
-    print(f"#3.3: A leghosszabb játék: {longest.title}")
-    print(f"      {longest.minutes} perc, {longest.price} Ft")
-
-    players: int = int(input("#3.4: Játékosok száma: "))
-    playable_count: int = 0
-    for game in games:
-        if game.is_playable_by(players):
-            playable_count += 1
-    print(f"      Ennyien {playable_count} játékkal játszhatnak.")
-
-    budget: int = int(input("#3.5: Keret (Ft): "))
-    affordable_count: int = 0
-    for game in games:
-        if game.price <= budget:
-            print(f"      - {game.title} ({game.price} Ft)")
-            affordable_count += 1
-    if affordable_count == 0:
-        print("      Ennyi pénzből egyik játék sem vehető meg.")
-```
-
-**Megjegyzések:**
-
-- Az idősebb testvér születési éve a **kisebb** szám. A két `print()` sorrendje és a feltétel iránya itt könnyen felcserélhető, próbáld ki mindkét sorrendben.
-- A végjeles bekérés mintája (4.5): az első adatot a ciklus előtt kérjük be, a következőt a ciklusmag végén. Így a 0 már nem kerül be a számításba.
-- 3.4: az `is_playable_by()` metódus mindkét határt megnézi. Aki csak a legnagyobb létszámot vizsgálja, hat játékosra véletlenül jó választ kap, két játékosra viszont 8 helyett 12 játékot számol.
-
----
-
-## F.11 Az E.11 feladatsor megoldása
-
-A feladat az E.11 szakaszban van; az adatfájl: `kart_race.txt`.
-
-**A fájl eleje:**
-
-```python
-VOWELS: str = "aáeéiíoóöőuúüű"
-FILE_NAME: str = "kart_race.txt"
-
-
-class Racer:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.name: str = parts[0]
-        self.team: str = parts[1]
-        self.start_position: int = int(parts[2])
-        self.time: float = float(parts[3])
-        self.points: int = int(parts[4])
-```
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    noun: str = input("Írjon be egy főnevet: ").strip().lower()
-    if noun == "":
-        print("Nem írt be semmit.")
-    elif noun[0] in VOWELS:
-        print(f"Határozott névelővel: az {noun}")
-    else:
-        print(f"Határozott névelővel: a {noun}")
-```
-
-**2. feladat:**
-
-```python
-def read_positive(prompt: str) -> int:
-    number: int = int(input(prompt))
-    while number <= 0:
-        print("Pozitív egész számot adjon meg!")
-        number = int(input(prompt))
-    return number
-
-
-def divisors(number: int) -> list[int]:
-    result: list[int] = []
-    for i in range(1, number + 1):
-        if number % i == 0:
-            result.append(i)
-    return result
-
-
-def are_coprime(first: int, second: int) -> bool:
-    for divisor in divisors(first):
-        if divisor > 1 and second % divisor == 0:
-            return False
-    return True
-
-
-def task_2() -> None:
-    first: int = read_positive("Első szám: ")
-    second: int = read_positive("Második szám: ")
-    print(f"{first} osztói: {divisors(first)}")
-    print(f"{second} osztói: {divisors(second)}")
-    if are_coprime(first, second):
-        print("A két szám relatív prím.")
-    else:
-        print("A két szám nem relatív prím.")
-```
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    racers: list[Racer] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            racers.append(Racer(line))
-
-    print(f"#3.1: Célba ért: {len(racers)} versenyző")
-
-    total: int = 0
-    for racer in racers:
-        total += racer.points
-    print(f"#3.2: Kiosztott pontok: {total}")
-
-    winner: Racer = racers[0]
-    for racer in racers:
-        if racer.time < winner.time:
-            winner = racer
-    minutes: int = int(winner.time // 60)
-    seconds: float = winner.time - minutes * 60
-    print(f"#3.3: A győztes: {winner.name}")
-    print(f"      Rajthely: {winner.start_position}.")
-    print(f"      Idő: {minutes} perc {seconds:.2f} másodperc")
-
-    scoring_teams: list[str] = []
-    for racer in racers:
-        if racer.points > 0 and racer.team not in scoring_teams:
-            scoring_teams.append(racer.team)
-    print("#3.4: Pontot szerző csapatok:")
-    for team in scoring_teams:
-        print(f"      - {team}")
-
-    team_name: str = input("#3.5: Csapat: ").strip()
-    count: int = 0
-    team_points: int = 0
-    for racer in racers:
-        if racer.team == team_name:
-            print(f"      - {racer.name}: {racer.points} pont")
-            count += 1
-            team_points += racer.points
-    if count == 0:
-        print("      Ilyen nevű csapat nem ért célba.")
-    else:
-        print(f"      Összesen: {team_points} pont")
-```
-
-**Megjegyzések:**
-
-- Az üres bemenetet a `noun[0]` **előtt** kell megvizsgálni: üres szövegnek nincs 0. indexű karaktere, a program `IndexError` hibával leállna.
-- Az `are_coprime()` eldöntés: az első közös osztónál `return False`, a ciklus után `return True` (9.4). A bejárt listából az 1-et ki kell hagyni, mert az minden számnak osztója.
-- 3.3: a perc egész osztással jön ki; mivel az idő valós szám, a `//` eredménye is valós, ezért kell köré az `int()`.
-- 3.4: a kiválogatás feltétele kettős: a versenyzőnek van pontja, **és** a csapata még nincs a listában. A Kanyar Kör mindkét versenyzője pont nélkül ért célba, ezért nem szerepel.
-
----
-
-## F.12 Az E.12 feladatsor megoldása
-
-A feladat az E.12 szakaszban van; a kellő fájlok: `paralympics.txt` és a `dishes.py`.
-
-**A fájl eleje:**
-
-```python
-from random import choice
-
-from dishes import DISHES
-
-FILE_NAME: str = "paralympics.txt"
-
-
-class Games:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.year: int = int(parts[0])
-        self.country: str = parts[1]
-        self.city: str = parts[2]
-        self.gold: int = int(parts[3])
-        self.silver: int = int(parts[4])
-        self.bronze: int = int(parts[5])
-
-    def medals(self) -> int:
-        return self.gold + self.silver + self.bronze
-```
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    dividend: int = int(input("Osztandó: "))
-    divisor: int = int(input("Osztó: "))
-    if divisor == 0:
-        print("Nullával nem lehet osztani.")
-    else:
-        print(f"A hányados: {dividend / divisor:.2f}")
-        rest: int = dividend % divisor
-        if rest == 0:
-            print("Az osztás maradék nélküli.")
-        else:
-            print(f"A maradék: {rest}")
-```
-
-**2. feladat:**
-
-```python
-def read_yes_no(prompt: str) -> bool:
-    while True:
-        answer: str = input(prompt).strip().lower()
-        if answer == "igen":
-            return True
-        if answer == "nem":
-            return False
-        print("Igennel vagy nemmel válaszoljon!")
-
-
-def task_2() -> None:
-    remaining: list[str] = []
-    for dish in DISHES:
-        remaining.append(dish)
-
-    chosen: str = ""
-    attempts: int = 0
-    while chosen == "" and len(remaining) > 0:
-        suggestion: str = choice(remaining)
-        attempts += 1
-        print(f"{attempts}. ajánlat: {suggestion}")
-        if read_yes_no("Megfelel? (igen/nem) "):
-            chosen = suggestion
-        else:
-            remaining.remove(suggestion)
-
-    if chosen == "":
-        print("Elfogytak az ötletek.")
-    else:
-        print(f"Jó étvágyat! A mai vacsora: {chosen}")
-```
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    all_games: list[Games] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            all_games.append(Games(line))
-
-    print(f"#3.1: A nyári paralimpiák száma: {len(all_games)}")
-
-    last: Games = all_games[-1]
-    print(f"#3.2: A legutóbbi: {last.year}, {last.city} ({last.country})")
-
-    total_gold: int = 0
-    for games in all_games:
-        total_gold += games.gold
-    print(f"#3.3: A magyar aranyérmek száma: {total_gold}")
-
-    no_medal_count: int = 0
-    for games in all_games:
-        if games.medals() == 0:
-            no_medal_count += 1
-    print(f"#3.4: Magyar érem nélküli játékok száma: {no_medal_count}")
-
-    best: Games = all_games[0]
-    for games in all_games:
-        if games.medals() > best.medals():
-            best = games
-    print(f"#3.5: A legtöbb magyar érem: {best.city}, {best.medals()} db")
-
-    year: int = int(input("#3.6: Év: "))
-    index: int = -1
-    for i in range(len(all_games)):
-        if all_games[i].year == year:
-            index = i
-            break
-    if index == -1:
-        print("      Ebben az évben nem volt nyári paralimpia.")
-    else:
-        found: Games = all_games[index]
-        print(f"      {found.city}: {found.gold} arany, "
-              f"{found.silver} ezüst, {found.bronze} bronz")
-```
-
-**Megjegyzések:**
-
-- Az elutasított ételt a `remaining` listából vesszük ki, nem a `DISHES` listából. A `remaining: list[str] = DISHES` sor nem készítene másolatot: a két név ugyanazt a listát jelentené (7.8), ezért másoljuk át elemenként.
-- A ciklusnak két oka lehet a leállásra: megvan a vacsora, vagy elfogytak az ötletek. A ciklus után a `chosen` értéke mutatja meg, melyik történt.
-- 3.2: az állomány időrendben van, ezért a legutóbbi az utolsó elem: `all_games[-1]`. Ha a sorrend nem lenne biztos, maximumkiválasztás kellene az évre.
-- Az adatok forrása a [Nemzetközi Paralimpiai Bizottság adatbázisa](https://db.ipc-services.org/hira/countries/profile/code/HUN). A 2020-as játékokat 2021-ben rendezték meg; 1984-ben New York mellett az angliai Stoke Mandeville is rendező volt, az érmek száma a kettő összege.
-
----
-
-## F.13 Az E.13 feladatsor megoldása
-
-A feladat az E.13 szakaszban van; az adatfájl: `movies.txt`.
-
-**A fájl eleje:**
-
-```python
-from random import randint
-
-LIMIT: int = 21
-COMPUTER_STOP: int = 17
-CENTURY_START: int = 2001
-FILE_NAME: str = "movies.txt"
-
-
-class Movie:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.title: str = parts[0]
-        self.year: int = int(parts[1])
-        self.genres: list[str] = parts[2].split(", ")
-```
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    first: float = float(input("Első ellenállás (ohm): "))
-    second: float = float(input("Második ellenállás (ohm): "))
-    if first <= 0 or second <= 0:
-        print("Az ellenállás értéke csak pozitív lehet!")
-    else:
-        series: float = first + second
-        parallel: float = first * second / (first + second)
-        print(f"Soros kapcsolás: {series:.2f} ohm")
-        print(f"Párhuzamos kapcsolás: {parallel:.2f} ohm")
-```
-
-**2. feladat:**
-
-```python
-def wants_roll() -> bool:
-    while True:
-        answer: str = input("Dob még? (i/n) ").strip().lower()
-        if answer == "i":
-            return True
-        if answer == "n":
-            return False
-        print("Az i vagy az n betűt írja be!")
-
-
-def player_turn() -> int:
-    total: int = 0
-    is_rolling: bool = True
-    while is_rolling:
-        dice: int = randint(1, 6)
-        total += dice
-        print(f"Dobás: {dice}, összesen: {total}")
-        if total >= LIMIT:
-            is_rolling = False
-        else:
-            is_rolling = wants_roll()
-    return total
-
-
-def computer_turn() -> int:
-    total: int = 0
-    while total < COMPUTER_STOP:
-        total += randint(1, 6)
-    return total
-
-
-def task_2() -> None:
-    player: int = player_turn()
-    if player > LIMIT:
-        print("Túllépte a 21-et. VESZTETT!")
-    else:
-        computer: int = computer_turn()
-        print(f"A gép összege: {computer}")
-        if computer > LIMIT or player > computer:
-            print("NYERT!")
-        elif player == computer:
-            print("DÖNTETLEN!")
-        else:
-            print("VESZTETT!")
-```
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    movies: list[Movie] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            movies.append(Movie(line))
-
-    print(f"#3.1: A filmek száma: {len(movies)}")
-
-    count: int = 0
-    for movie in movies:
-        if movie.year >= CENTURY_START:
-            count += 1
-    print(f"#3.2: A 21. században készült: {count} film")
-
-    earliest: Movie = movies[0]
-    for movie in movies:
-        if movie.year < earliest.year:
-            earliest = movie
-    print(f"#3.3: A legkorábbi film: {earliest.title} ({earliest.year})")
-
-    genre: str = input("#3.4: Műfaj: ").strip().lower()
-    genre_count: int = 0
-    for movie in movies:
-        if genre in movie.genres:
-            print(f"      - {movie.title}")
-            genre_count += 1
-    if genre_count == 0:
-        print("      Ilyen műfajú film nincs a listában.")
-
-    genres: list[str] = []
-    for movie in movies:
-        for movie_genre in movie.genres:
-            if movie_genre not in genres:
-                genres.append(movie_genre)
-    genres.sort()
-    print(f"#3.5: A műfajok száma: {len(genres)}")
-    for name in genres:
-        print(f"      - {name}")
-```
-
-**Megjegyzések:**
-
-- Az eredmény vizsgálatának sorrendje számít: mire a két összeget összehasonlítjuk, a játékos túllépését már kizártuk. A gép túllépése és a nagyobb összeg ugyanahhoz az eredményhez vezet, ezért áll köztük `or`.
-- A `player_turn()` egy logikai változóval vezérli a ciklust: 21-nél vagy fölötte kérdés nélkül hamis lesz, különben a játékos válasza dönt.
-- A műfajokat a konstruktor második `split(", ")` hívással listává bontja. Így a `genre in movie.genres` teljes műfajt keres; a nyers szövegben a `sci` is találat lenne.
-- 3.5: egymásba ágyazott ciklus kell, mert egy filmhez több műfaj tartozik.
-
----
-
-## F.14 Az E.14 feladatsor megoldása
-
-A feladat az E.14 szakaszban van; az adatfájl: `race_seasons.txt`.
-
-**A fájl eleje:**
-
-```python
-from random import randint
-
-MILE_IN_KM: float = 1.609344
-CODE_LENGTH: int = 3
-MAX_ATTEMPTS: int = 8
-NO_AWARD: str = "nem osztották ki"
-FILE_NAME: str = "race_seasons.txt"
-
-
-class Season:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.year: int = int(parts[0])
-        self.race_count: int = int(parts[1])
-        self.champion: str = parts[2]
-        self.manufacturer: str = parts[3]
-```
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    miles: float = float(input("Sebesség (mérföld/óra): "))
-    limit: int = int(input("Megengedett sebesség (km/h): "))
-    speed: float = miles * MILE_IN_KM
-    print(f"Átváltva: {speed:.1f} km/h")
-    if speed > limit:
-        print(f"Túllépés: {speed - limit:.1f} km/h")
-    else:
-        print("A sebesség szabályos.")
-```
-
-**2. feladat:**
-
-```python
-def create_code() -> str:
-    code: str = ""
-    while len(code) < CODE_LENGTH:
-        digit: str = str(randint(0, 9))
-        if digit not in code:
-            code += digit
-    return code
-
-
-def is_valid(guess: str) -> bool:
-    if len(guess) != CODE_LENGTH or not guess.isdigit():
-        return False
-    return (guess[0] != guess[1] and guess[0] != guess[2]
-            and guess[1] != guess[2])
-
-
-def exact_matches(code: str, guess: str) -> int:
-    count: int = 0
-    for i in range(CODE_LENGTH):
-        if code[i] == guess[i]:
-            count += 1
-    return count
-
-
-def common_digits(code: str, guess: str) -> int:
-    count: int = 0
-    for digit in guess:
-        if digit in code:
-            count += 1
-    return count
-```
-
-A főfüggvény:
-
-```python
-def task_2() -> None:
-    code: str = create_code()
-    attempts: int = 0
-    is_solved: bool = False
-    while not is_solved and attempts < MAX_ATTEMPTS:
-        guess: str = input(f"{attempts + 1}. tipp: ").strip()
-        if not is_valid(guess):
-            print("Három különböző számjegyet írjon be!")
-        else:
-            attempts += 1
-            exact: int = exact_matches(code, guess)
-            misplaced: int = common_digits(code, guess) - exact
-            print(f"Jó helyen: {exact}, rossz helyen: {misplaced}")
-            is_solved = exact == CODE_LENGTH
-
-    if is_solved:
-        print(f"NYERT! Próbálkozások száma: {attempts}")
-    else:
-        print(f"VESZTETT! A kód: {code}")
-```
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    seasons: list[Season] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            seasons.append(Season(line))
-
-    print(f"#3.1: Az idények száma: {len(seasons)}")
-
-    busiest: Season = seasons[0]
-    for season in seasons:
-        if season.race_count > busiest.race_count:
-            busiest = season
-    print(f"#3.2: A legtöbb futam: {busiest.year} ({busiest.race_count})")
-
-    total: int = 0
-    for season in seasons:
-        total += season.race_count
-    print(f"#3.3: Átlagosan {total / len(seasons):.1f} futam volt.")
-
-    name: str = input("#3.4: Versenyző: ").strip()
-    title_count: int = 0
-    for season in seasons:
-        if season.champion == name:
-            print(f"      - {season.year}")
-            title_count += 1
-    if title_count == 0:
-        print("      Ilyen nevű bajnok nem volt.")
-    else:
-        print(f"      Bajnoki címek száma: {title_count}")
-
-    manufacturers: list[str] = []
-    for season in seasons:
-        manufacturer: str = season.manufacturer
-        if manufacturer != NO_AWARD and manufacturer not in manufacturers:
-            manufacturers.append(manufacturer)
-    manufacturers.sort()
-    print("#3.5: Bajnok gyártók:")
-    for manufacturer in manufacturers:
-        print(f"      - {manufacturer}")
-```
-
-**Megjegyzések:**
-
-- A kód és a tipp is szöveg, nem szám: a `015` számként 15 lenne, és elveszne az elején álló 0.
-- A rossz helyen álló számjegyeket nem kell külön megkeresni: az összes közös számjegyből kivonjuk azokat, amelyek jó helyen vannak. Ez csak azért működik ilyen egyszerűen, mert a számjegyek különbözők.
-- A ciklus feltételében `and` áll: addig megy a játék, amíg nincs megoldva, **és** van még próbálkozás. A `attempts += 1` sor az érvényes tipp ágában van, így a hibás tipp nem számít.
-- 3.5: a gyűjtés feltétele két dolgot zár ki: a ki nem osztott címet és azt, ami már a listában van. A `sort()` a ciklus után, egyszer fut le.
-
----
-
-## F.15 Az E.15 feladatsor megoldása
-
-A feladat az E.15 szakaszban van; az adatfájl: `books.txt`.
-
-**A fájl eleje:**
-
-```python
-from random import randint
-
-MINUTES_PER_DAY: int = 1440
-ROUND_COUNT: int = 5
-WINNING_SCORE: int = 3
-LIMIT_YEAR: int = 2000
-FILE_NAME: str = "books.txt"
-
-
-class Book:
-    def __init__(self, row: str) -> None:
-        parts: list[str] = row.strip().split(";")
-        self.year: int = int(parts[0])
-        self.title: str = parts[1]
-        self.author: str = parts[2]
-        self.pages: int = int(parts[3])
-```
-
-**1. feladat:**
-
-```python
-def task_1() -> None:
-    hours: int = int(input("Indulás (óra): "))
-    minutes: int = int(input("Indulás (perc): "))
-    duration: int = int(input("Menetidő (perc): "))
-    arrival: int = (hours * 60 + minutes + duration) % MINUTES_PER_DAY
-    print(f"Érkezés: {arrival // 60} óra {arrival % 60} perc")
-```
-
-**2. feladat:**
-
-```python
-def read_guess() -> str:
-    while True:
-        guess: str = input("Páros vagy páratlan? ").strip().lower()
-        if guess == "páros" or guess == "páratlan":
-            return guess
-        print("Csak ezt írhatja be: páros, páratlan")
-
-
-def parity_of(number: int) -> str:
-    if number % 2 == 0:
-        return "páros"
-    return "páratlan"
-
-
-def task_2() -> None:
-    score: int = 0
-    for i in range(ROUND_COUNT):
-        print(f"{i + 1}. kör")
-        guess: str = read_guess()
-        first: int = randint(1, 6)
-        second: int = randint(1, 6)
-        result: str = parity_of(first + second)
-        print(f"Dobás: {first} + {second} = {first + second}, {result}")
-        if guess != result:
-            print("Nem talált.")
-        elif first == second:
-            score += 2
-            print("Talált! Dupla dobás: 2 pont")
-        else:
-            score += 1
-            print("Talált! 1 pont")
-
-    print(f"Pontszám: {score}")
-    if score >= WINNING_SCORE:
-        print("NYERT!")
-    else:
-        print("VESZTETT!")
-```
-
-**3. feladat:**
-
-```python
-def task_3() -> None:
-    books: list[Book] = []
-    with open(FILE_NAME, encoding="utf-8") as file:
-        for line in file:
-            books.append(Book(line))
-
-    print(f"#3.1: A könyvek száma: {len(books)}")
-
-    longest: Book = books[0]
-    for book in books:
-        if book.pages > longest.pages:
-            longest = book
-    print(f"#3.2: A leghosszabb: {longest.title} ({longest.pages} oldal)")
-
-    count: int = 0
-    for book in books:
-        if book.year < LIMIT_YEAR:
-            count += 1
-    print(f"#3.3: {LIMIT_YEAR} előtt megjelent: {count} könyv")
-
-    author: str = input("#3.4: Szerző: ").strip()
-    author_count: int = 0
-    for book in books:
-        if book.author == author:
-            print(f"      - {book.title} ({book.year})")
-            author_count += 1
-    if author_count == 0:
-        print("      Ettől a szerzőtől nincs könyv a listában.")
-
-    authors: list[str] = []
-    for book in books:
-        if book.author not in authors:
-            authors.append(book.author)
-    print("#3.5: Legalább két könyv szerzői:")
-    for name in authors:
-        book_count: int = 0
-        for book in books:
-            if book.author == name:
-                book_count += 1
-        if book_count >= 2:
-            print(f"      - {name}: {book_count} könyv")
-```
-
-**Megjegyzések:**
-
-- Az egész időt percben számoljuk: indulás éjfél óta eltelt percekben, plusz a menetidő. A nap 1440 perc, ezért a `% MINUTES_PER_DAY` maradék éjfél után újra 0-ról indul. Így egyetlen elágazás sem kell.
-- A pontozás sorrendje: előbb azt nézzük, talált-e, és csak utána, hogy dupla volt-e a dobás. Két egyforma kocka összege mindig páros, ezért a dupla dobás csak páros tippel ér pontot.
-- 3.5: ugyanaz a két lépés, mint az E.1 feladatsor 3.5 kérdésénél (F.1): a különböző szerzők listája, aztán szerzőnként megszámlálás. A feltétel most a számlálás **után** dönti el, kiírjuk-e a szerzőt.
+*Megoldás: [`samples/exam_15.py`](samples/exam_15.py). Csak azután nézd meg, hogy a feladatsort időre megoldottad és pontoztad.*

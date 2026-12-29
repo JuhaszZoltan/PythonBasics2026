@@ -1,6 +1,7 @@
-// használat: node build_pdf.js <bemenet.html> <kimenet.pdf> <láblécszöveg>
+// használat: node build_pdf.js <bemenet.html> <kimenet.pdf> <láblécszöveg> [a hivatkozások alapcíme]
+// Az alapcím a repó egy kiadása a GitHubon, a végén perjellel: https://github.com/<név>/<repó>/blob/<címke>/
 const { chromium } = require('playwright');
-const [,, input, output, footer = ''] = process.argv;
+const [,, input, output, footer = '', linkBase = ''] = process.argv;
 // A CSS méretei 100%-ra vannak megadva; a nyomtatási kép ennyire kicsinyítve fér el jól A4-en.
 const SCALE = 0.9;
 (async () => {
@@ -8,6 +9,20 @@ const SCALE = 0.9;
   const page = await browser.newPage();
   await page.goto('file://' + require('path').resolve(input));
   await page.evaluate(() => document.fonts.ready);
+  // A relatív hivatkozásból a PDF-ben file:///… cím lenne, a saját gépünk mappájával. Az alapcímmel a repóra mutat,
+  // alapcím nélkül sima szöveg marad belőle.
+  const local = await page.evaluate((base) => {
+    const found = [];
+    for (const a of document.querySelectorAll('a[href]')) {
+      const href = a.getAttribute('href');
+      if (/^(#|(https?|mailto):)/i.test(href)) continue;
+      found.push(href);
+      if (base && !/^file:/i.test(href)) a.href = new URL(href, base).href;
+      else a.removeAttribute('href');
+    }
+    return found;
+  }, linkBase);
+  if (local.length > 0 && !linkBase) console.error(`FIGYELEM: ${local.length} relatív hivatkozás sima szöveg lett: ${local.join(', ')}`);
   // Ha valami szélesebb az oldalnál, a böngésző magától lekicsinyítené az egész oldalt: ezt jelezzük.
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   if (overflow > 0) console.error(`FIGYELEM: a tartalom ${overflow}px-lel szélesebb az oldalnál.`);
@@ -46,4 +61,6 @@ const SCALE = 0.9;
     margin: { top: '14mm', bottom: '16mm', left: '16mm', right: '16mm' },
   });
   await browser.close();
+  // Utolsó ellenőrzés: a kész fájlban nem maradhat helyi útvonal.
+  if (require('fs').readFileSync(output).includes('file:///')) console.error('FIGYELEM: a PDF-ben file:/// hivatkozás maradt.');
 })();

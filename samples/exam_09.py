@@ -1,3 +1,8 @@
+# Véletlen háromszög, csillagászati napló
+# Egy lehetséges megoldás a kiegészítők E.9 feladatsorára.
+# Az observations.txt fájlt a data mappából másold e mellé a program mellé.
+# A megjegyzésekben zárójelben álló számok a jegyzet szakaszai (például 7.5).
+
 from math import sqrt
 from random import randint
 
@@ -17,6 +22,7 @@ class Observation:
         self.visibility: int = int(parts[4])
 
 
+# ===== 1. feladat: betű keresése =====
 def task_1() -> None:
     text: str = input("Szöveg: ").lower()
     letter: str = input("Keresett betű: ").lower()
@@ -25,6 +31,8 @@ def task_1() -> None:
     for i in range(len(text)):
         if text[i] == letter:
             count += 1
+            # Az első előfordulást akkor jegyezzük meg, amikor a számláló éppen 1 lesz. Az
+            # index 0-tól indul, a feladat viszont 1-től számoz, ezért i + 1.
             if count == 1:
                 first_place = i + 1
     if count == 0:
@@ -34,10 +42,13 @@ def task_1() -> None:
         print(f"Az első előfordulás helye: {first_place}. karakter")
 
 
+# ===== 2. feladat: véletlen háromszög =====
 def is_triangle(a: int, b: int, c: int) -> bool:
     return a + b > c and a + c > b and b + c > a
 
 
+# Egész számokat hasonlít össze, ezért pontos. Tört oldalaknál (például 0,3, 0,4 és 0,5) az
+# == a lebegőpontos kerekítés miatt tévedhet (2.3).
 def is_right_angled(a: int, b: int, c: int) -> bool:
     x: int = a * a
     y: int = b * b
@@ -50,6 +61,8 @@ def task_2() -> None:
     b: int = randint(1, MAX_SIDE)
     c: int = randint(1, MAX_SIDE)
     attempts: int = 1
+    # A sorsolást a ciklus előtt és a ciklusban is le kell írni: a feltételt csak akkor
+    # lehet megvizsgálni, ha már vannak oldalak.
     while not is_triangle(a, b, c):
         print(f"{a}, {b}, {c}: ebből nem lesz háromszög")
         a = randint(1, MAX_SIDE)
@@ -75,6 +88,7 @@ def task_2() -> None:
     print(f"Terület: {area:.2f}")
 
 
+# ===== 3. feladat: egy csillagvizsgáló naplója =====
 def task_3() -> None:
     observations: list[Observation] = []
     with open(SOURCE_FILE, encoding="utf-8") as file:
@@ -100,6 +114,8 @@ def task_3() -> None:
     count: int = 0
     target_minutes: int = 0
     for observation in observations:
+        # 3.4: az összehasonlításnál mindkét oldal kisbetűs: a beírt szöveg is, és az
+        # égitest neve is.
         if observation.target.lower() == target:
             count += 1
             target_minutes += observation.minutes
@@ -117,6 +133,7 @@ def task_3() -> None:
     print(f"#3.5: {best_count} sor került a {TARGET_FILE} fájlba.")
 
 
+# ===== A főprogram: mindhárom részfeladat a saját függvényében van =====
 print("--- 1. feladat ---")
 task_1()
 print("--- 2. feladat ---")

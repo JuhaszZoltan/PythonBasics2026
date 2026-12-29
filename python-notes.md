@@ -34,8 +34,8 @@ Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed
 - **Egy fejezet egy alkalom.** Kivétel a 00.: azt saját gépen, az első alkalom előtt érdemes elvégezni. Az első hét fejezet az eszközöket adja a kezedbe, a 08–11. fejezet az algoritmusokat és az adatfájlok feldolgozását, a 12. fejezet a vizsgára készít fel. A 13. és a 14. fejezet ráadás: akkor kerül sorra, ha marad idő.
 - Minden feladat **egy-két új elemet** hoz, minden más már ismert.
 - A feladatok hétköznapi helyzetekről szólnak, és **kevés bennük a matematika**. A matekos és a versenyjellegű feladatok a kiegészítők A függelékében vannak.
-- A feladatokhoz nincs mintamegoldás: a leírás, a minta kimenet és az **Ellenőrizd** táblázat együtt megmutatja, mikor jó a program. Kivétel a kiegészítők E függelékének tizenöt vizsgafeladatsora: a megoldásuk az F függelékben van.
-- **Honnan töltöd le az adatfájlokat és a kapott programokat?** A jegyzet [kiadási oldaláról](https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest): a PDF mellett ott van a `PythonBasicsFiles2026ByJZ` kezdetű zip fájl. Kicsomagolva a `data` mappát találod benne: a feladatok erre hivatkoznak.
+- A feladatokhoz nincs mintamegoldás: a leírás, a minta kimenet és az **Ellenőrizd** táblázat együtt megmutatja, mikor jó a program. Kivétel a kiegészítők E függelékének tizenöt vizsgafeladatsora: a megoldásuk, kommentelt kóddal, a jegyzet repójának [`samples`](samples/README.md) mappájában van.
+- **Honnan töltöd le az adatfájlokat és a kapott programokat?** A jegyzet [kiadási oldaláról](https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest): a PDF mellett ott van a `PythonBasicsFiles2026ByJZ` kezdetű zip fájl. Kicsomagolva a `data` mappát találod benne: a feladatok erre hivatkoznak. Mellette a `samples` mappa a vizsgafeladatsorok megoldása. A szövegben a fájlok neve hivatkozás is: a repóban nyitja meg a fájlt.
 
 **Milyen eszközökkel?** Python, Visual Studio Code, és semmi más. A programok a terminálba írnak és onnan olvasnak. Külön telepítendő csomag (package) egyik feladathoz sem kell.
 
@@ -65,7 +65,7 @@ Licenc: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed
 | 13 | Ráadás: szótár (`dict`) | lektorálásra vár |
 | 14 | Ráadás: kivételkezelés (`try`–`except`) | lektorálásra vár |
 
-Kiegészítők (külön dokumentum): A – Kihívások, B – Klasszikus programozási példák, C – Teknőcgrafika (`turtle`), D – Pythonosabban, E – Vizsgafeladat-gyűjtemény, F – A vizsgafeladatsorok megoldása.
+Kiegészítők (külön dokumentum): A – Kihívások, B – Klasszikus programozási példák, C – Teknőcgrafika (`turtle`), D – Pythonosabban, E – Vizsgafeladat-gyűjtemény.
 
 ## Hogyan használd?
 
@@ -1494,7 +1494,7 @@ print(f"{3.14159:.2f}")
 
 ## Kapott program: mozijegy
 
-A `cinema.py` fájl a jegyzet `data` mappájában van. Másold a `ch02` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+A [`cinema.py`](data/cinema.py) fájl a jegyzet `data` mappájában van. Másold a `ch02` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
 
 ```python
 # Kapott program a 02. fejezethez: mozijegy-foglalás.
@@ -2309,7 +2309,7 @@ print("vége")
 
 ## Kapott program: kiszállítási díj
 
-A `delivery.py` fájl a jegyzet `data` mappájában van. Másold a `ch03` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+A [`delivery.py`](data/delivery.py) fájl a jegyzet `data` mappájában van. Másold a `ch03` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
 
 ```python
 # Kapott program a 03. fejezethez: kiszállítási díj.
@@ -3095,7 +3095,7 @@ print("F:", word)
 
 ## Kapott program: gyűjtés
 
-A `savings.py` fájl a jegyzet `data` mappájában van. Másold a `ch04` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+A [`savings.py`](data/savings.py) fájl a jegyzet `data` mappájában van. Másold a `ch04` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
 
 ```python
 # Kapott program a 04. fejezethez: gyűjtés egy célra.
@@ -3890,7 +3890,7 @@ for row in range(3):
 
 ## Kapott program: felirat keretben
 
-A `banner.py` fájl a jegyzet `data` mappájában van. Másold a `ch05` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+A [`banner.py`](data/banner.py) fájl a jegyzet `data` mappájában van. Másold a `ch05` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
 
 ```python
 # Kapott program az 05. fejezethez: felirat keretben.
@@ -4658,7 +4658,7 @@ print(total)
 
 ## Kapott program: jelentkezés a kirándulásra
 
-A `class_trip.py` fájl a jegyzet `data` mappájában van. Másold a `ch06` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+A [`class_trip.py`](data/class_trip.py) fájl a jegyzet `data` mappájában van. Másold a `ch06` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
 
 ```python
 # Kapott program a 06. fejezethez: jelentkezés a kirándulásra.
@@ -5368,7 +5368,7 @@ print(show("x"))
 
 ## Kapott program: belépőjegyek
 
-A `ticket_prices.py` fájl a jegyzet `data` mappájában van. Másold a `ch07` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+A [`ticket_prices.py`](data/ticket_prices.py) fájl a jegyzet `data` mappájában van. Másold a `ch07` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
 
 ```python
 # Kapott program a 07. fejezethez: belépőjegyek ára.
@@ -5434,7 +5434,7 @@ print_ticket("Lili", 4)
 
 > **Vizsgaszemmel.** A vizsgakövetelmények között szerepel a saját függvény és a modul használata, és kapott program kiegészítése is előfordulhat (7.7).
 >
-> - A 12. fejezetben és a kiegészítők F függelékében minden megoldás így épül fel: a három részfeladat egy-egy függvény (`task_1()`, `task_2()`, `task_3()`), és a főprogram csak meghívja őket.
+> - A 12. fejezetben és a vizsgafeladatsorok megoldásaiban ([`samples`](samples/README.md) mappa) minden program így épül fel: a három részfeladat egy-egy függvény (`task_1()`, `task_2()`, `task_3()`), és a főprogram csak meghívja őket.
 > - A jó sorrend: előbb a függvény első sora a típusokkal, utána a törzse. Minden függvényt próbálj ki, mielőtt a következőbe kezdesz.
 > - A 2025-ös második feladat akasztófajáték volt, ahogy a 7.8. Ha megoldottad, próbáld ki a rokonát, az E.14 kódfejtőjét.
 
@@ -6043,7 +6043,7 @@ print("G:", total / len(numbers))
 
 ## Kapott program: egy év csapadéka
 
-A `rainfall.py` fájl a jegyzet `data` mappájában van. Másold a `ch08` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+A [`rainfall.py`](data/rainfall.py) fájl a jegyzet `data` mappájában van. Másold a `ch08` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
 
 ```python
 # Kapott program a 08. fejezethez: egy év csapadéka.
@@ -6779,7 +6779,7 @@ print("H:", max(numbers) - min(numbers), numbers.count(3))
 
 ## Kapott program: úszóverseny
 
-A `swim_race.py` fájl a jegyzet `data` mappájában van. Másold a `ch09` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+A [`swim_race.py`](data/swim_race.py) fájl a jegyzet `data` mappájában van. Másold a `ch09` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
 
 ```python
 # Kapott program a 09. fejezethez: úszóverseny, 50 méter gyors.
@@ -7296,7 +7296,7 @@ A leghosszabb: Nem alszom (5:12)
 > from song import Song
 > ```
 >
-> A modul neve a fájlnév (`song.py`), kisbetűvel; az osztályé nagybetűvel kezdődik. A fájlnak a programod mappájában kell lennie.
+> A modul neve a fájlnév ([`song.py`](data/song.py)), kisbetűvel; az osztályé nagybetűvel kezdődik. A fájlnak a programod mappájában kell lennie.
 >
 > A kapott osztályt nem kell sorról sorra értened, és nem is szabad átírnod. Három dolgot olvass ki belőle, mielőtt használod:
 >
@@ -7495,7 +7495,7 @@ print("H:", boxes[3].area())
 
 ## Kapott program: a panzió szobái
 
-A `rooms.py` fájl a jegyzet `data` mappájában van. Másold a `ch10` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
+A [`rooms.py`](data/rooms.py) fájl a jegyzet `data` mappájában van. Másold a `ch10` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz.
 
 ```python
 # Kapott program a 10. fejezethez: egy panzió szobái.
@@ -7677,7 +7677,7 @@ A névsorban 8 név van.
 
 ## 11.2 Mérések
 
-**Cél:** a `measurements.txt` fájl első sora a mérés leírása, a többi sorban egy-egy hőmérséklet áll. A program beolvassa a számokat, és kiírja a leírást, a mérések számát, az átlagot és a fagyos napok számát.
+**Cél:** a [`measurements.txt`](data/measurements.txt) fájl első sora a mérés leírása, a többi sorban egy-egy hőmérséklet áll. A program beolvassa a számokat, és kiírja a leírást, a mérések számát, az átlagot és a fagyos napok számát.
 
 A fájl első négy sora:
 
@@ -7751,7 +7751,7 @@ Fagyos napok száma: 3
 
 ## 11.3 Könyvtár
 
-**Cél:** egy iskolai könyvtár nyilvántartása a `library.txt` fájlban van: cím, szerző, a példányok száma és a kölcsönzések száma. A program objektumlistába olvassa a fájlt, és öt kérdésre válaszol.
+**Cél:** egy iskolai könyvtár nyilvántartása a [`library.txt`](data/library.txt) fájlban van: cím, szerző, a példányok száma és a kölcsönzések száma. A program objektumlistába olvassa a fájlt, és öt kérdésre válaszol.
 
 A fájl első három sora:
 
@@ -7825,7 +7825,7 @@ Az arany ember;Jókai Mór;5;31
 
 ## 11.4 Bérlista
 
-**Cél:** egy cég bérlistája a `payroll.txt` fájlban van: név, a belépés dátuma, a havi bér és a telephely. A mezők nem „tiszták”: a bérben szóköz és pénznem áll, a dátum szöveg. A program négy kérdésre válaszol.
+**Cél:** egy cég bérlistája a [`payroll.txt`](data/payroll.txt) fájlban van: név, a belépés dátuma, a havi bér és a telephely. A mezők nem „tiszták”: a bérben szóköz és pénznem áll, a dátum szöveg. A program négy kérdésre válaszol.
 
 A fájl első három sora:
 
@@ -7894,7 +7894,7 @@ Tóth Lili;2023-01-10;410 000 Ft;Győr
 
 ## 11.5 Receptek
 
-**Cél:** a `recipes.txt` fájl receptjeinek harmadik mezője maga is felsorolás: a hozzávalók vesszővel elválasztva. A program öt kérdésre válaszol, köztük arra, mit főzhetsz egy megadott hozzávalóból.
+**Cél:** a [`recipes.txt`](data/recipes.txt) fájl receptjeinek harmadik mezője maga is felsorolás: a hozzávalók vesszővel elválasztva. A program öt kérdésre válaszol, köztük arra, mit főzhetsz egy megadott hozzávalóból.
 
 A fájl első három sora:
 
@@ -7965,7 +7965,7 @@ Paprikás krumpli;45;krumpli, hagyma, paprika, kolbász, só, olaj
 
 ## 11.6 Nagybetűsítő
 
-**Cél:** a program beolvassa a `names.txt` névsorát, és csupa nagybetűvel egy új fájlba írja.
+**Cél:** a program beolvassa a [`names.txt`](data/names.txt) névsorát, és csupa nagybetűvel egy új fájlba írja.
 
 **Minta kimenet:**
 
@@ -8026,7 +8026,7 @@ TÓTH LILI
 
 ## 11.7 Továbbjutók
 
-**Cél:** egy verseny eredményei a `results.txt` fájlban állnak (név és pontszám). A program a legalább 60 pontot elérő versenyzőket új fájlba menti ugyanabban a formában, és minden futásáról bejegyzést ír egy naplófájl végére.
+**Cél:** egy verseny eredményei a [`results.txt`](data/results.txt) fájlban állnak (név és pontszám). A program a legalább 60 pontot elérő versenyzőket új fájlba menti ugyanabban a formában, és minden futásáról bejegyzést ír egy naplófájl végére.
 
 A fájl első három sora:
 
@@ -8103,7 +8103,7 @@ Varga Máté;60
 
 ## 11.8 Állatmenhely
 
-**Cél:** a fejezet záró feladata: egy teljes harmadik vizsgafeladat, pontozással. Egy állatmenhely lakóinak adatai az `animals.txt` fájlban állnak: név, faj, születési év, testtömeg kilogrammban, és az, hogy kapott-e oltást (`igen` vagy `nem`).
+**Cél:** a fejezet záró feladata: egy teljes harmadik vizsgafeladat, pontozással. Egy állatmenhely lakóinak adatai az [`animals.txt`](data/animals.txt) fájlban állnak: név, faj, születési év, testtömeg kilogrammban, és az, hogy kapott-e oltást (`igen` vagy `nem`).
 
 A fájl első három sora:
 
@@ -8278,7 +8278,7 @@ print("F:", len(text), text[0][:9])
 
 ## Kapott program: kirándulásajánlatok
 
-A `trips.py` fájl a jegyzet `data` mappájában van. Másold a `ch11` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz. A `trips.txt` adatfájl is ott van: azt is másold mellé.
+A [`trips.py`](data/trips.py) fájl a jegyzet `data` mappájában van. Másold a `ch11` mappádba, és futtasd le néhányszor, mielőtt bármit átírsz. A [`trips.txt`](data/trips.txt) adatfájl is ott van: azt is másold mellé.
 
 ```python
 # Kapott program a 11. fejezethez: osztálykirándulás-ajánlatok.
@@ -8330,12 +8330,12 @@ for trip in trips:
 
 ## Gyakorló feladatok
 
-1. **Névsor.** A `names.txt` fájlból írd ki a leghosszabb nevet, és azt, hány név hosszabb tíz karakternél.
-2. **Mérések.** A `measurements.txt` adataiból írd ki a leghidegebb nap sorszámát, és azt, hány nap volt az átlagnál melegebb.
+1. **Névsor.** A [`names.txt`](data/names.txt) fájlból írd ki a leghosszabb nevet, és azt, hány név hosszabb tíz karakternél.
+2. **Mérések.** A [`measurements.txt`](data/measurements.txt) adataiból írd ki a leghidegebb nap sorszámát, és azt, hány nap volt az átlagnál melegebb.
 3. **Vendégkönyv.** A program kérjen be neveket üres sorig, és mentse őket a `guests.txt` fájlba. Egy második program olvassa be a fájlt, és írja ki a neveket ábécérendben.
-4. **Könyvtár: szerzők.** A `library.txt` alapján írd ki a szerzőket, mindegyiket egyszer, a könyveik számával.
+4. **Könyvtár: szerzők.** A [`library.txt`](data/library.txt) alapján írd ki a szerzőket, mindegyiket egyszer, a könyveik számával.
 5. **Könyvtár: selejtezés.** Mentsd a `rare.txt` fájlba azokat a könyveket, amelyeket ötnél kevesebbszer kölcsönöztek, és azokat is, amelyekből kettőnél több példány van, de húsznál kevesebbszer kölcsönözték őket. (Három könyvnek kell a fájlba kerülnie.)
-6. **Bérlista: telephelyek.** A `payroll.txt` alapján készítsd el a `sites.txt` fájlt: telephelyenként egy sor a létszámmal és az egész forintra kerekített átlagbérrel, pontosvesszővel elválasztva (például `Győr;4;500000`).
+6. **Bérlista: telephelyek.** A [`payroll.txt`](data/payroll.txt) alapján készítsd el a `sites.txt` fájlt: telephelyenként egy sor a létszámmal és az egész forintra kerekített átlagbérrel, pontosvesszővel elválasztva (például `Győr;4;500000`).
 7. **Bérlista: béremelés.** Mindenki 8 százalék emelést kap. Mentsd az új bérlistát a `payroll_new.txt` fájlba az eredetivel azonos formában (a bér egész forint, a pénznemmel együtt: `523 800 Ft`). A szóközhöz alakítsd a számot szöveggé egy f-stringgel, és vágd ketté szeleteléssel: `text[:-3]` és `text[-3:]`.
 8. **Receptek: gyors ételek.** Mentsd a `quick.txt` fájlba a legfeljebb 30 perces recepteket az eredeti formában. Ellenőrizd úgy, hogy a programodat az új fájlra is lefuttatod.
 9. **Menhely: örökbefogadás.** Kérj be egy nevet. Ha van ilyen nevű állat, írd ki az adatait, és mentsd az `animals_new.txt` fájlba a többi állatot az eredeti formában; ha nincs, közöld. Vigyázz az oltásra: a logikai értékből újra `igen` vagy `nem` legyen. Ha `True` kerül a fájlba, a következő beolvasás minden állatot oltatlannak lát.
@@ -8361,7 +8361,7 @@ for trip in trips:
 
 Új nyelvi elem ebben a fejezetben már nincs. Azt gyakorlod, amit a vizsgán kell: ismeretlen feladatot, kötött idő alatt, egyedül megoldani, és a megoldást leadható állapotba hozni. A fejezet a módszert adja, a hozzá való tizenöt teljes feladatsor a kiegészítők E függelékében van. A 12.5 feladat szövege a vizsga stílusát követi, ezért magázó.
 
-A 12.5 kapott programja, a `ticket_office.py` a jegyzet `data` mappájában van. Másold a `ch12` mappádba.
+A 12.5 kapott programja, a [`ticket_office.py`](data/ticket_office.py) a jegyzet `data` mappájában van. Másold a `ch12` mappádba.
 
 ---
 
@@ -8470,7 +8470,7 @@ A 3. lépés azért kerül előre, mert a beolvasás és az első kérdés a leg
 
 A vizsgán az is előfordulhat, hogy nem üres lapról indul, hanem egy működő, de hiányos programot kap. Ilyenkor az első lépés az **olvasás**: futtassa le a kapott kódot, nézze meg, mit csinál, és csak utána nyúljon hozzá. A meglévő neveket és a stílust tartsa meg.
 
-A `ticket_office.py` egy múzeumi jegypénztár programja:
+A [`ticket_office.py`](data/ticket_office.py) egy múzeumi jegypénztár programja:
 
 ```python
 ADULT_PRICE: int = 2400
@@ -8538,7 +8538,7 @@ Nem vásárolt jegyet.
 
 ## 12.6 Gyakorlás teljes feladatsorokkal
 
-A kiegészítők E függeléke, a *Vizsgafeladat-gyűjtemény* tizenöt teljes, 8 + 14 + 18 pontos feladatsort tartalmaz, adatfájlokkal és pontozással. A megoldásuk az F függelékben van, ugyanazzal a számmal. Az első három a jegyzet saját feladatsora, a többi a 2021–2026-os vizsgák átdolgozott változata.
+A kiegészítők E függeléke, a *Vizsgafeladat-gyűjtemény* tizenöt teljes, 8 + 14 + 18 pontos feladatsort tartalmaz, adatfájlokkal és pontozással. A megoldásuk a jegyzet repójának [`samples`](samples/README.md) mappájában van, ugyanazzal a számmal: az E.1-é az `exam_01.py`. Az első három a jegyzet saját feladatsora, a többi a 2021–2026-os vizsgák átdolgozott változata.
 
 **Milyen sorrendben?**
 
@@ -8896,7 +8896,7 @@ Melyik telephely? «Szeged»
 
 **Működés:**
 
-1. Másold a `payroll.txt` fájlt a `ch13` mappába. Új fájl: `sites.py`.
+1. Másold a [`payroll.txt`](data/payroll.txt) fájlt a `ch13` mappába. Új fájl: `sites.py`.
 2. Az `Employee` osztályba most elég a név, a bér és a telephely. Olvasd be a fájlt objektumlistába.
 3. Csoportosítsd a dolgozókat telephely szerint.
 4. Írd ki a telephelyek számát, majd mindegyik létszámát és átlagbérét egész forintra.
@@ -8989,7 +8989,7 @@ print("H:", total)
 
 ## Kapott program: kölcsönzések
 
-A `library_loans.py` fájl a jegyzet `data` mappájában van. Másold a `ch13` mappádba, és futtasd le, mielőtt bármit átírsz.
+A [`library_loans.py`](data/library_loans.py) fájl a jegyzet `data` mappájában van. Másold a `ch13` mappádba, és futtasd le, mielőtt bármit átírsz.
 
 ```python
 # Kapott program a 13. fejezethez: könyvtári kölcsönzések olvasónként.
@@ -9034,7 +9034,7 @@ for reader, count in counts.items():
 3. **Morze.** Készíts szótárt tíz betű morzejelével (`"a": ".-"`), és fordíts le egy ezekből álló szót.
 4. **Szavak hossza.** Kérj be egy mondatot, és csoportosítsd a szavait a hosszuk szerint: a kulcs a hossz, az érték a szavak listája.
 5. **Könyvtár: szerzők.** Oldd meg újra a 11. fejezet 4. gyakorló feladatát szótárral, és hasonlítsd össze a két megoldást.
-6. **Korcsoportok.** A `race.txt` alapján írd ki korcsoportonként a létszámot és az átlagidőt. Az eredmény egyezzen a kiegészítők E.1 feladatsorának mintájával.
+6. **Korcsoportok.** A [`race.txt`](data/race.txt) alapján írd ki korcsoportonként a létszámot és az átlagidőt. Az eredmény egyezzen a kiegészítők E.1 feladatsorának mintájával.
 7. **Bankjegyek.** A 2.6 feladat címleteit tedd szótárba (címlet és darabszám), és járd be a kiíráshoz.
 
 *Pythonosabban: kiegészítők, D.9 (`Counter`, szótárértelmezés).*
@@ -9233,7 +9233,7 @@ Az első: Kiss Dóra
 
 **Működés:**
 
-1. Másold a `names.txt` fájlt a `ch14` mappába. Új fájl: `open_file.py`.
+1. Másold a [`names.txt`](data/names.txt) fájlt a `ch14` mappába. Új fájl: `open_file.py`.
 2. Írj `read_lines(file_name: str) -> list[str]` függvényt, amely a fájl megtisztított sorait adja vissza.
 3. A főprogram addig kérjen fájlnevet, amíg a beolvasás nem sikerül.
 4. Írd ki a sorok számát és az első sort.
@@ -9257,7 +9257,7 @@ Az első: Kiss Dóra
 
 **Cél:** egy időjárás-állomás naplójában néhány sor hibás. A program ezeket jelzi és kihagyja, a többiből átlagot számol.
 
-A `weather_log.txt` első öt sora:
+A [`weather_log.txt`](data/weather_log.txt) első öt sora:
 
 ```text
 2026-03-01;6.5
@@ -9526,7 +9526,7 @@ print("H:", total)
 
 ## Kapott program: valutaváltó
 
-A `converter.py` fájl a jegyzet `data` mappájában van. Másold a `ch14` mappádba, és futtasd le jó és rossz adattal is.
+A [`converter.py`](data/converter.py) fájl a jegyzet `data` mappájában van. Másold a `ch14` mappádba, és futtasd le jó és rossz adattal is.
 
 ```python
 # Kapott program a 14. fejezethez: valutaváltó.
@@ -9561,7 +9561,7 @@ print(f"{amount / EUR_RATE:.2f} eurót kapsz.")
 3. **Hányadik elem?** Írj ki egy ötelemű listát, kérj be egy sorszámot, és írd ki azt az elemet. A túl nagy sorszámot `IndexError` kivétellel kezeld. Mi történik a −1 bevitelnél, és miért?
 4. **Fájlmásoló.** Kérd be egy szöveges fájl nevét és a másolat nevét, és másold át a sorokat. Ha nincs ilyen fájl, a program közölje.
 5. **Életkor-ellenőrző.** Írj `check_age(age: int) -> None` függvényt, amely 0 alatt és 120 fölött `ValueError` kivételt dob a megfelelő üzenettel. Próbáld ki egy ciklusban öt értékkel.
-6. **Bérlista, hibatűrően.** Ronts el két sort a `payroll.txt` másolatában, és írd át a 11.4 programot úgy, hogy a jó sorokból így is kiszámolja az átlagbért.
+6. **Bérlista, hibatűrően.** Ronts el két sort a [`payroll.txt`](data/payroll.txt) másolatában, és írd át a 11.4 programot úgy, hogy a jó sorokból így is kiszámolja az átlagbért.
 7. **Árlista.** A 13.1 feladat árlistájából kérj be terméket, és a hiányzó kulcsot `KeyError` kivétellel kezeld. Melyik változat olvashatóbb: ez, az `in` vagy a `get()`?
 
 *Pythonosabban: kiegészítők, D.10 (saját kivételtípus, `assert`).*

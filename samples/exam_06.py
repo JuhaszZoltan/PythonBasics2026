@@ -1,3 +1,8 @@
+# Pizzarendelés, videojátékok
+# Egy lehetséges megoldás a kiegészítők E.6 feladatsorára.
+# A video_games.txt fájlt a data mappából másold e mellé a program mellé.
+# A megjegyzésekben zárójelben álló számok a jegyzet szakaszai (például 7.5).
+
 MIN_LENGTH: int = 9
 PIZZAS: list[str] = ["margherita", "sonkás", "négysajtos", "vegetáriánus"]
 PRICES: list[int] = [2390, 2790, 3190, 2890]
@@ -15,13 +20,19 @@ class Game:
         self.cost: int = int(parts[3])
         self.income: int = int(parts[4])
 
+    # 3.5: az év a dátum első darabja, számmá alakítva. Aki a dátum szövegében keresi a
+    # beírt évet ("05" in release), az hónapokra és napokra is találatot kap. Próbáld ki az
+    # 5 bemenettel: a helyes válasz az, hogy nem jelent meg játék.
     def year(self) -> int:
         return int(self.release.split("-")[0])
 
+    # 3.3: a hányados metódus, így a maximumkiválasztás ciklusa ugyanúgy néz ki, mint egy
+    # attribútumnál (10.6).
     def ratio(self) -> float:
         return self.income / self.cost
 
 
+# ===== 1. feladat: szöveg visszafelé =====
 def task_1() -> None:
     text: str = input(f"Legalább {MIN_LENGTH} karakteres szöveg: ")
     if len(text) < MIN_LENGTH:
@@ -30,6 +41,9 @@ def task_1() -> None:
         print(f"Visszafelé: {text[::-1].lower()}")
 
 
+# ===== 2. feladat: pizzarendelés =====
+# Keresés függvényként: az első találatnál return, a ciklus után −1. A −1 ár nem lehet
+# valódi, ezért jelezheti, hogy nincs ilyen pizza.
 def price_of(name: str) -> int:
     for i in range(len(PIZZAS)):
         if PIZZAS[i] == name:
@@ -78,6 +92,7 @@ def task_2() -> None:
         print(f"Fizetendő: {total + DELIVERY_FEE} Ft")
 
 
+# ===== 3. feladat: egy stúdió videojátékai =====
 def task_3() -> None:
     games: list[Game] = []
     with open(FILE_NAME, encoding="utf-8") as file:
@@ -115,6 +130,7 @@ def task_3() -> None:
         print("      Ebben az évben nem jelent meg játék.")
 
 
+# ===== A főprogram: mindhárom részfeladat a saját függvényében van =====
 print("--- 1. feladat ---")
 task_1()
 print("--- 2. feladat ---")

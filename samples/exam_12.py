@@ -1,7 +1,16 @@
+# Vacsorasorsoló, nyári paralimpiák
+# Egy lehetséges megoldás a kiegészítők E.12 feladatsorára.
+# A paralympics.txt fájlt és a dishes.py modult a data mappából másold e mellé a program mellé.
+# A megjegyzésekben zárójelben álló számok a jegyzet szakaszai (például 7.5).
+
 from random import choice
 
 from dishes import DISHES
 
+# Az adatok forrása a Nemzetközi Paralimpiai Bizottság adatbázisa:
+# https://db.ipc-services.org/hira/countries/profile/code/HUN
+# A 2020-as játékokat 2021-ben rendezték meg; 1984-ben New York mellett az angliai Stoke
+# Mandeville is rendező volt, az érmek száma a kettő összege.
 FILE_NAME: str = "paralympics.txt"
 
 
@@ -19,6 +28,7 @@ class Games:
         return self.gold + self.silver + self.bronze
 
 
+# ===== 1. feladat: osztás maradékkal =====
 def task_1() -> None:
     dividend: int = int(input("Osztandó: "))
     divisor: int = int(input("Osztó: "))
@@ -33,6 +43,7 @@ def task_1() -> None:
             print(f"A maradék: {rest}")
 
 
+# ===== 2. feladat: vacsorasorsoló kapott modullal =====
 def read_yes_no(prompt: str) -> bool:
     while True:
         answer: str = input(prompt).strip().lower()
@@ -44,6 +55,9 @@ def read_yes_no(prompt: str) -> bool:
 
 
 def task_2() -> None:
+    # Az elutasított ételt a remaining listából vesszük ki, nem a DISHES listából. A
+    # remaining: list[str] = DISHES sor nem készítene másolatot: a két név ugyanazt a listát
+    # jelentené (7.8), ezért másoljuk át elemenként.
     remaining: list[str] = []
     for dish in DISHES:
         remaining.append(dish)
@@ -59,12 +73,15 @@ def task_2() -> None:
         else:
             remaining.remove(suggestion)
 
+    # A ciklusnak két oka lehet a leállásra: megvan a vacsora, vagy elfogytak az ötletek. A
+    # chosen értéke mutatja meg, melyik történt.
     if chosen == "":
         print("Elfogytak az ötletek.")
     else:
         print(f"Jó étvágyat! A mai vacsora: {chosen}")
 
 
+# ===== 3. feladat: a nyári paralimpiák =====
 def task_3() -> None:
     all_games: list[Games] = []
     with open(FILE_NAME, encoding="utf-8") as file:
@@ -73,6 +90,8 @@ def task_3() -> None:
 
     print(f"#3.1: A nyári paralimpiák száma: {len(all_games)}")
 
+    # 3.2: az állomány időrendben van, ezért a legutóbbi az utolsó elem. Ha a sorrend nem
+    # lenne biztos, maximumkiválasztás kellene az évre.
     last: Games = all_games[-1]
     print(f"#3.2: A legutóbbi: {last.year}, {last.city} ({last.country})")
 
@@ -107,6 +126,7 @@ def task_3() -> None:
               f"{found.silver} ezüst, {found.bronze} bronz")
 
 
+# ===== A főprogram: mindhárom részfeladat a saját függvényében van =====
 print("--- 1. feladat ---")
 task_1()
 print("--- 2. feladat ---")
