@@ -1485,17 +1485,18 @@ Nincs ilyen szám a listában.
 > Két index jelöli, a lista melyik szakaszán lehet még a keresett elem. A középső elemet megnézve három eset van: megtaláltuk; a keresett érték nagyobb, tehát a szakasz bal fele eldobható; vagy kisebb, tehát a jobb fele.
 >
 > ```python
-> low: int = 0
-> high: int = len(items) - 1
-> while low <= high:
->     middle: int = (low + high) // 2
->     if items[middle] == target:
->         return middle
->     if items[middle] < target:
->         low = middle + 1
->     else:
->         high = middle - 1
-> return -1
+> def binary_search(items: list[int], target: int) -> int:
+>     low: int = 0
+>     high: int = len(items) - 1
+>     while low <= high:
+>         middle: int = (low + high) // 2
+>         if items[middle] == target:
+>             return middle
+>         if items[middle] < target:
+>             low = middle + 1
+>         else:
+>             high = middle - 1
+>     return -1
 > ```
 >
 > Ha a két index „átlépi egymást”, a szakasz elfogyott: nincs ilyen elem, az eredmény −1, ahogy a lineáris keresésnél. A módszer **csak rendezett** listán működik: rendezetlen listán hibás eredményt ad, hibaüzenet nélkül.

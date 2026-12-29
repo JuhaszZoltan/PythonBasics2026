@@ -7591,7 +7591,7 @@ Eddig minden adat a programba volt írva, vagy a felhasználó gépelte be. A va
 
 Az osztályt és az algoritmusokat már ismered, így ezzel a fejezettel teljes az alapvizsga harmadik részfeladatához szükséges tudás. A vizsgán az adatfájlt készen kapod: UTF-8 kódolású szöveges fájl, soronként egy adatsorral, a mezők között pontosvesszővel, fejléc nélkül.
 
-A fejezet adatfájljai a jegyzet `data` mappájában vannak. Másold őket a `ch11` mappádba, a programjaid mellé.
+A fejezet adatfájljai a jegyzet `data` mappájában vannak. Másold őket a `ch11` mappádba, a programjaid mellé. Egyetlen kivétel a `names.txt`: ezt a 11.1 feladatban te magad írod meg, a kész változat csak ellenőrzésre van ott.
 
 **Olvasnivaló a fejezethez:** [Reading and Writing Files](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files) (a hivatalos Python-oktatóanyagból, angolul).
 
@@ -7614,6 +7614,8 @@ A névsorban 8 név van.
 7. Molnár Zsófia
 8. Balogh Ádám
 ```
+
+Az adatfájlt, a `names.txt`-t ehhez a feladathoz te készíted el; a módját a „Működés” első lépése írja le.
 
 > **Új elem: szöveges fájl olvasása**
 >
@@ -9407,14 +9409,15 @@ Eddig 2 tétel, összesen 3290 Ft.
 > Az első indításkor természetes, hogy még nincs mentett adat. Ilyenkor az `except` ág nem hibát jelent, hanem egy normális kezdőállapotot: üres listát.
 >
 > ```python
-> expenses: list[Expense] = []
-> try:
->     with open(FILE_NAME, encoding="utf-8") as file:
->         for line in file:
->             expenses.append(Expense(line))
-> except FileNotFoundError:
->     print("Még nincs mentett adat, üres listával indulok.")
-> return expenses
+> def load_expenses() -> list[Expense]:
+>     expenses: list[Expense] = []
+>     try:
+>         with open(FILE_NAME, encoding="utf-8") as file:
+>             for line in file:
+>                 expenses.append(Expense(line))
+>     except FileNotFoundError:
+>         print("Még nincs mentett adat, üres listával indulok.")
+>     return expenses
 > ```
 
 **Működés:**

@@ -2,6 +2,17 @@
 
 A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi; a verziószámok jelentése a README „Verziószámozás” részében olvasható.
 
+## [Kiadatlan]
+
+### Szövegváltozás a lektorált részekben
+
+- 11. fejezet bevezetője és 11.1: kiderül, hogy a `names.txt` fájlt itt az olvasó maga írja meg.
+- kiegészítők, B.8: a bináris keresés kódrészlete a teljes függvényt mutatja, a fejsorával együtt.
+
+### Módosítva
+
+- 14.6: a betöltő kódrészlet a teljes `load_expenses()` függvényt mutatja, a fejsorával együtt.
+
 ## [1.1.0] – 2026-12-29
 
 A vizsgafeladatsorok megoldása a PDF-ből a repó `samples` mappájába került, kommentelt kóddal, és a szövegben említett fájlok neve hivatkozás lett.
