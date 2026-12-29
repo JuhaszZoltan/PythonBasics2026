@@ -31,8 +31,9 @@ def task_1() -> None:
     for i in range(len(text)):
         if text[i] == letter:
             count += 1
-            # Az első előfordulást akkor jegyezzük meg, amikor a számláló éppen 1 lesz. Az
-            # index 0-tól indul, a feladat viszont 1-től számoz, ezért i + 1.
+            # Az első előfordulást akkor jegyezzük meg, amikor a számláló éppen
+            # 1 lesz. Az index 0-tól indul, a feladat viszont 1-től számoz,
+            # ezért i + 1.
             if count == 1:
                 first_place = i + 1
     if count == 0:
@@ -47,8 +48,8 @@ def is_triangle(a: int, b: int, c: int) -> bool:
     return a + b > c and a + c > b and b + c > a
 
 
-# Egész számokat hasonlít össze, ezért pontos. Tört oldalaknál (például 0,3, 0,4 és 0,5) az
-# == a lebegőpontos kerekítés miatt tévedhet (2.3).
+# Egész számokat hasonlít össze, ezért pontos. Tört oldalaknál (például 0,5,
+# 1,2 és 1,3) az == a lebegőpontos kerekítés miatt tévedhet (2.3).
 def is_right_angled(a: int, b: int, c: int) -> bool:
     x: int = a * a
     y: int = b * b
@@ -61,8 +62,8 @@ def task_2() -> None:
     b: int = randint(1, MAX_SIDE)
     c: int = randint(1, MAX_SIDE)
     attempts: int = 1
-    # A sorsolást a ciklus előtt és a ciklusban is le kell írni: a feltételt csak akkor
-    # lehet megvizsgálni, ha már vannak oldalak.
+    # A sorsolást a ciklus előtt és a ciklusban is le kell írni: a feltételt
+    # csak akkor lehet megvizsgálni, ha már vannak oldalak.
     while not is_triangle(a, b, c):
         print(f"{a}, {b}, {c}: ebből nem lesz háromszög")
         a = randint(1, MAX_SIDE)
@@ -114,8 +115,8 @@ def task_3() -> None:
     count: int = 0
     target_minutes: int = 0
     for observation in observations:
-        # 3.4: az összehasonlításnál mindkét oldal kisbetűs: a beírt szöveg is, és az
-        # égitest neve is.
+        # 3.4: az összehasonlításnál mindkét oldal kisbetűs: a beírt szöveg is,
+        # és az égitest neve is.
         if observation.target.lower() == target:
             count += 1
             target_minutes += observation.minutes

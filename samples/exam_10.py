@@ -20,9 +20,9 @@ class BoardGame:
         self.minutes: int = int(parts[3])
         self.price: int = int(parts[4])
 
-    # 3.4: a metódus mindkét határt megnézi. Aki csak a legnagyobb létszámot vizsgálja, hat
-    # játékosra véletlenül jó választ kap, két játékosra viszont 8 helyett 12 játékot
-    # számol.
+    # 3.4: a metódus mindkét határt megnézi. Aki csak a legnagyobb létszámot
+    # vizsgálja, hat játékosra véletlenül jó választ kap, két játékosra viszont
+    # 8 helyett 12 játékot számol.
     def is_playable_by(self, count: int) -> bool:
         return count >= self.min_players and count <= self.max_players
 
@@ -38,8 +38,9 @@ def task_1() -> None:
               f"{REFERENCE_YEAR - second} év")
         if first < second:
             print(f"Az első testvér {second - first} évvel idősebb.")
-        # Az idősebb testvér születési éve a kisebb szám. A két print() sorrendje és a
-        # feltétel iránya itt könnyen felcserélhető, próbáld ki mindkét sorrendben.
+        # Az idősebb testvér születési éve a kisebb szám. A két print()
+        # sorrendje és a feltétel iránya itt könnyen felcserélhető, próbáld ki
+        # mindkét sorrendben.
         elif second < first:
             print(f"A második testvér {first - second} évvel idősebb.")
         else:
@@ -61,8 +62,9 @@ def task_2() -> None:
     longest: float = 0
     income: float = 0
     distance: float = float(input("Távolság (km): "))
-    # A végjeles bekérés mintája (4.5): az első adatot a ciklus előtt kérjük be, a
-    # következőt a ciklusmag végén. Így a 0 már nem kerül be a számításba.
+    # A végjeles bekérés mintája (4.5): az első adatot a ciklus előtt kérjük
+    # be, a következőt a ciklusmag végén. Így a 0 már nem kerül be a
+    # számításba.
     while distance != 0:
         if distance < 0:
             print("A távolság nem lehet negatív!")

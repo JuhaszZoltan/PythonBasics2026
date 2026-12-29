@@ -1,6 +1,6 @@
 # A vizsgafeladatsorok megoldása
 
-A kiegészítők E függelékének ([python-appendices.md](../python-appendices.md)) tizenöt feladatsorához egy-egy teljes, futtatható megoldás, kommentelt kóddal. A számok párban járnak: az E.4 megoldása az `exam_04.py`.
+A kiegészítők E függelékének tizenöt feladatsorához (a kiegészítők PDF-je a jegyzet [kiadási oldaláról](https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest) tölthető le) egy-egy teljes, futtatható megoldás, kommentelt kóddal. A számok párban járnak: az E.4 megoldása az `exam_04.py`.
 
 **Előbb oldd meg magad.** A megoldást csak azután nyisd meg, hogy a feladatsort időre megoldottad és a pontozótáblával pontoztad.
 

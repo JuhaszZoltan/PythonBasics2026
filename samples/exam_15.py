@@ -26,9 +26,9 @@ def task_1() -> None:
     hours: int = int(input("Indulás (óra): "))
     minutes: int = int(input("Indulás (perc): "))
     duration: int = int(input("Menetidő (perc): "))
-    # Az egész időt percben számoljuk: indulás éjfél óta eltelt percekben, plusz a menetidő.
-    # A nap 1440 perc, ezért a % MINUTES_PER_DAY maradék éjfél után újra 0-ról indul. Így
-    # egyetlen elágazás sem kell.
+    # Az egész időt percben számoljuk: indulás éjfél óta eltelt percekben,
+    # plusz a menetidő. A nap 1440 perc, ezért a % MINUTES_PER_DAY maradék
+    # éjfél után újra 0-ról indul. Így egyetlen elágazás sem kell.
     arrival: int = (hours * 60 + minutes + duration) % MINUTES_PER_DAY
     print(f"Érkezés: {arrival // 60} óra {arrival % 60} perc")
 
@@ -57,9 +57,9 @@ def task_2() -> None:
         second: int = randint(1, 6)
         result: str = parity_of(first + second)
         print(f"Dobás: {first} + {second} = {first + second}, {result}")
-        # A pontozás sorrendje: előbb azt nézzük, talált-e, és csak utána, hogy dupla volt-e
-        # a dobás. Két egyforma kocka összege mindig páros, ezért a dupla dobás csak páros
-        # tippel ér pontot.
+        # A pontozás sorrendje: előbb azt nézzük, talált-e, és csak utána, hogy
+        # dupla volt-e a dobás. Két egyforma kocka összege mindig páros, ezért
+        # a dupla dobás csak páros tippel ér pontot.
         if guess != result:
             print("Nem talált.")
         elif first == second:
@@ -106,9 +106,9 @@ def task_3() -> None:
     if author_count == 0:
         print("      Ettől a szerzőtől nincs könyv a listában.")
 
-    # 3.5: ugyanaz a két lépés, mint az exam_01.py 3.5 kérdésénél: a különböző szerzők
-    # listája, aztán szerzőnként megszámlálás. A feltétel most a számlálás után dönti el,
-    # kiírjuk-e a szerzőt.
+    # 3.5: ugyanaz a két lépés, mint az exam_01.py 3.5 kérdésénél: a különböző
+    # szerzők listája, aztán szerzőnként megszámlálás. A feltétel most a
+    # számlálás után dönti el, kiírjuk-e a szerzőt.
     authors: list[str] = []
     for book in books:
         if book.author not in authors:

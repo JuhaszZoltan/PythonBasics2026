@@ -15,6 +15,10 @@ A vizsgafeladatsorok megoldása a PDF-ből a repó `samples` mappájába került
   - kiegészítők: A.33; D.8; D.15; az E függelék bevezetője és mindegyik feladatsora.
 - A feladatok zipjében a `data` mellett a `samples` mappa is benne van. A nyomtatható feladatlapok zipjében továbbra sincs megoldás.
 
+### Javítva
+
+- `samples/exam_09.py` (az 1.0.1-ben F.9): a lebegőpontos összehasonlítás hibájára hozott példa rossz volt, a 0,3, 0,4 és 0,5 oldalaknál az `==` éppen jó eredményt ad. Az új példa: 0,5, 1,2 és 1,3.
+
 ### Szövegváltozás a lektorált részekben
 
 Csak ott, ahol a szöveg az F függelékre hivatkozott, vagy a fájlok helyéről szólt:

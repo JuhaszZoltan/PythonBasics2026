@@ -20,8 +20,8 @@ class Racer:
 # ===== 1. feladat: a vagy az? =====
 def task_1() -> None:
     noun: str = input("Írjon be egy főnevet: ").strip().lower()
-    # Az üres bemenetet a noun[0] előtt kell megvizsgálni: üres szövegnek nincs 0. indexű
-    # karaktere, a program IndexError hibával leállna.
+    # Az üres bemenetet a noun[0] előtt kell megvizsgálni: üres szövegnek nincs
+    # 0. indexű karaktere, a program IndexError hibával leállna.
     if noun == "":
         print("Nem írt be semmit.")
     elif noun[0] in VOWELS:
@@ -47,8 +47,9 @@ def divisors(number: int) -> list[int]:
     return result
 
 
-# Eldöntés: az első közös osztónál return False, a ciklus után return True (9.4). A bejárt
-# listából az 1-et ki kell hagyni, mert az minden számnak osztója.
+# Eldöntés: az első közös osztónál return False, a ciklus után return True
+# (9.4). A bejárt listából az 1-et ki kell hagyni, mert az minden számnak
+# osztója.
 def are_coprime(first: int, second: int) -> bool:
     for divisor in divisors(first):
         if divisor > 1 and second % divisor == 0:
@@ -85,8 +86,8 @@ def task_3() -> None:
     for racer in racers:
         if racer.time < winner.time:
             winner = racer
-    # 3.3: a perc egész osztással jön ki; mivel az idő valós szám, a // eredménye is valós,
-    # ezért kell köré az int().
+    # 3.3: a perc egész osztással jön ki; mivel az idő valós szám, a //
+    # eredménye is valós, ezért kell köré az int().
     minutes: int = int(winner.time // 60)
     seconds: float = winner.time - minutes * 60
     print(f"#3.3: A győztes: {winner.name}")
@@ -95,9 +96,9 @@ def task_3() -> None:
 
     scoring_teams: list[str] = []
     for racer in racers:
-        # 3.4: a kiválogatás feltétele kettős: a versenyzőnek van pontja, és a csapata még
-        # nincs a listában. A Kanyar Kör mindkét versenyzője pont nélkül ért célba, ezért
-        # nem szerepel.
+        # 3.4: a kiválogatás feltétele kettős: a versenyzőnek van pontja, és a
+        # csapata még nincs a listában. A Kanyar Kör mindkét versenyzője pont
+        # nélkül ért célba, ezért nem szerepel.
         if racer.points > 0 and racer.team not in scoring_teams:
             scoring_teams.append(racer.team)
     print("#3.4: Pontot szerző csapatok:")

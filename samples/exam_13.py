@@ -16,8 +16,9 @@ class Movie:
         parts: list[str] = row.strip().split(";")
         self.title: str = parts[0]
         self.year: int = int(parts[1])
-        # A műfajokat egy második split() bontja listává. Így a genre in movie.genres teljes
-        # műfajt keres; a nyers szövegben a „sci” is találat lenne.
+        # A műfajokat egy második split() bontja listává. Így a genre in
+        # movie.genres teljes műfajt keres; a nyers szövegben a „sci” is
+        # találat lenne.
         self.genres: list[str] = parts[2].split(", ")
 
 
@@ -48,8 +49,8 @@ def wants_roll() -> bool:
 def player_turn() -> int:
     total: int = 0
     is_rolling: bool = True
-    # Egy logikai változó vezérli a ciklust: 21-nél vagy fölötte kérdés nélkül hamis lesz,
-    # különben a játékos válasza dönt.
+    # Egy logikai változó vezérli a ciklust: 21-nél vagy fölötte kérdés nélkül
+    # hamis lesz, különben a játékos válasza dönt.
     while is_rolling:
         dice: int = randint(1, 6)
         total += dice
@@ -75,9 +76,9 @@ def task_2() -> None:
     else:
         computer: int = computer_turn()
         print(f"A gép összege: {computer}")
-        # A vizsgálat sorrendje számít: mire a két összeget összehasonlítjuk, a játékos
-        # túllépését már kizártuk. A gép túllépése és a nagyobb összeg ugyanahhoz az
-        # eredményhez vezet, ezért áll köztük or.
+        # A vizsgálat sorrendje számít: mire a két összeget összehasonlítjuk, a
+        # játékos túllépését már kizártuk. A gép túllépése és a nagyobb összeg
+        # ugyanahhoz az eredményhez vezet, ezért áll köztük or.
         if computer > LIMIT or player > computer:
             print("NYERT!")
         elif player == computer:

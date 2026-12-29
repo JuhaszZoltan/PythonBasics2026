@@ -1,6 +1,7 @@
 # Vacsorasorsoló, nyári paralimpiák
 # Egy lehetséges megoldás a kiegészítők E.12 feladatsorára.
-# A paralympics.txt fájlt és a dishes.py modult a data mappából másold e mellé a program mellé.
+# A paralympics.txt fájlt és a dishes.py modult a data mappából másold e mellé
+# a program mellé.
 # A megjegyzésekben zárójelben álló számok a jegyzet szakaszai (például 7.5).
 
 from random import choice
@@ -9,8 +10,8 @@ from dishes import DISHES
 
 # Az adatok forrása a Nemzetközi Paralimpiai Bizottság adatbázisa:
 # https://db.ipc-services.org/hira/countries/profile/code/HUN
-# A 2020-as játékokat 2021-ben rendezték meg; 1984-ben New York mellett az angliai Stoke
-# Mandeville is rendező volt, az érmek száma a kettő összege.
+# A 2020-as játékokat 2021-ben rendezték meg; 1984-ben New York mellett az
+# angliai Stoke Mandeville is rendező volt, az érmek száma a kettő összege.
 FILE_NAME: str = "paralympics.txt"
 
 
@@ -55,9 +56,9 @@ def read_yes_no(prompt: str) -> bool:
 
 
 def task_2() -> None:
-    # Az elutasított ételt a remaining listából vesszük ki, nem a DISHES listából. A
-    # remaining: list[str] = DISHES sor nem készítene másolatot: a két név ugyanazt a listát
-    # jelentené (7.8), ezért másoljuk át elemenként.
+    # Az elutasított ételt a remaining listából vesszük ki, nem a DISHES
+    # listából. A remaining: list[str] = DISHES sor nem készítene másolatot: a
+    # két név ugyanazt a listát jelentené (7.8), ezért másoljuk át elemenként.
     remaining: list[str] = []
     for dish in DISHES:
         remaining.append(dish)
@@ -73,8 +74,8 @@ def task_2() -> None:
         else:
             remaining.remove(suggestion)
 
-    # A ciklusnak két oka lehet a leállásra: megvan a vacsora, vagy elfogytak az ötletek. A
-    # chosen értéke mutatja meg, melyik történt.
+    # A ciklusnak két oka lehet a leállásra: megvan a vacsora, vagy elfogytak
+    # az ötletek. A chosen értéke mutatja meg, melyik történt.
     if chosen == "":
         print("Elfogytak az ötletek.")
     else:
@@ -90,8 +91,8 @@ def task_3() -> None:
 
     print(f"#3.1: A nyári paralimpiák száma: {len(all_games)}")
 
-    # 3.2: az állomány időrendben van, ezért a legutóbbi az utolsó elem. Ha a sorrend nem
-    # lenne biztos, maximumkiválasztás kellene az évre.
+    # 3.2: az állomány időrendben van, ezért a legutóbbi az utolsó elem. Ha a
+    # sorrend nem lenne biztos, maximumkiválasztás kellene az évre.
     last: Games = all_games[-1]
     print(f"#3.2: A legutóbbi: {last.year}, {last.city} ({last.country})")
 

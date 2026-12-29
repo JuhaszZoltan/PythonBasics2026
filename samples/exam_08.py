@@ -35,8 +35,9 @@ def task_1() -> None:
         larger = first
 
     count: int = 0
-    # A sorrendet a ciklus előtt rendeztük, így a bejárást csak egyszer kell megírni. A
-    # range() záróértéke larger + 1, különben a felső határ kimaradna.
+    # A sorrendet a ciklus előtt rendeztük, így a bejárást csak egyszer kell
+    # megírni. A range() záróértéke larger + 1, különben a felső határ
+    # kimaradna.
     for number in range(smaller, larger + 1):
         if number % DIVISOR == 0:
             print(number)
@@ -73,8 +74,8 @@ def task_2() -> None:
     print(f"Felszín: {surface:.2f} négyzetméter")
 
     longest: float = longest_edge(a, b, c)
-    # Az elágazás a legszűkebb határral indul: mire a második feltételre kerül a sor, már
-    # biztos, hogy az él 35 cm-nél hosszabb.
+    # Az elágazás a legszűkebb határral indul: mire a második feltételre kerül
+    # a sor, már biztos, hogy az él 35 cm-nél hosszabb.
     if longest <= SMALL_LIMIT:
         print("Méret: S, díj: 1290 Ft")
     elif longest <= MEDIUM_LIMIT:
@@ -109,8 +110,8 @@ def task_3() -> None:
     for player in players:
         if player.position == "átlövő":
             count += 1
-    # 3.4: a százalék a megszámolt darab osztva az összes elem számával, szorozva százzal
-    # (8.4).
+    # 3.4: a százalék a megszámolt darab osztva az összes elem számával,
+    # szorozva százzal (8.4).
     percent: float = count / len(players) * 100
     print(f"#3.4: A játékosok {percent:.1f}%-a átlövő.")
 

@@ -13,8 +13,8 @@ FILE_NAME: str = "vending.txt"
 class Product:
     def __init__(self, row: str) -> None:
         parts: list[str] = row.strip().split(";")
-        # A kiszerelést („500 ml”) egy második split() bontja szét, így a 3.3 kérdésnél már
-        # szám és mértékegység áll rendelkezésre.
+        # A kiszerelést („500 ml”) egy második split() bontja szét, így a 3.3
+        # kérdésnél már szám és mértékegység áll rendelkezésre.
         size_parts: list[str] = parts[2].split(" ")
         self.code: str = parts[0]
         self.name: str = parts[1]
@@ -36,8 +36,9 @@ def task_1() -> None:
 
 # ===== 2. feladat: parkolóautomata =====
 def parking_fee(minutes: int) -> int:
-    # A megkezdett óra: az egész osztás után megnézzük, maradt-e perc. Így 60 perc egy óra,
-    # 61 perc már kettő. A minutes // 60 + 1 képlet a 60 percnél hibás lenne.
+    # A megkezdett óra: az egész osztás után megnézzük, maradt-e perc. Így 60
+    # perc egy óra, 61 perc már kettő. A minutes // 60 + 1 képlet a 60 percnél
+    # hibás lenne.
     hours: int = minutes // 60
     if minutes % 60 > 0:
         hours += 1
@@ -54,8 +55,8 @@ def task_2() -> None:
     print(f"Fizetendő: {fee} Ft")
     paid: int = 0
     coin_count: int = 0
-    # A feltétel a bedobott összeget figyeli, nem az érmék számát: előre nem tudjuk, hány
-    # érme kell.
+    # A feltétel a bedobott összeget figyeli, nem az érmék számát: előre nem
+    # tudjuk, hány érme kell.
     while paid < fee:
         coin: int = int(input("Érme: "))
         if coin not in COINS:
@@ -105,8 +106,8 @@ def task_3() -> None:
         if products[i].code == code:
             index = i
             break
-    # 3.5: három ág van. Az index vizsgálata álljon elöl: csak meglévő terméknek nézhető meg
-    # a darabszáma.
+    # 3.5: három ág van. Az index vizsgálata álljon elöl: csak meglévő
+    # terméknek nézhető meg a darabszáma.
     if index == -1:
         print("      Nincs ilyen kódú termék.")
     elif products[index].count == 0:

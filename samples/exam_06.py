@@ -20,14 +20,15 @@ class Game:
         self.cost: int = int(parts[3])
         self.income: int = int(parts[4])
 
-    # 3.5: az év a dátum első darabja, számmá alakítva. Aki a dátum szövegében keresi a
-    # beírt évet ("05" in release), az hónapokra és napokra is találatot kap. Próbáld ki az
-    # 5 bemenettel: a helyes válasz az, hogy nem jelent meg játék.
+    # 3.5: az év a dátum első darabja, számmá alakítva. Aki a dátum szövegében
+    # keresi a beírt évet ("05" in release), az hónapokra és napokra is
+    # találatot kap. Próbáld ki az 5 bemenettel: a helyes válasz az, hogy nem
+    # jelent meg játék.
     def year(self) -> int:
         return int(self.release.split("-")[0])
 
-    # 3.3: a hányados metódus, így a maximumkiválasztás ciklusa ugyanúgy néz ki, mint egy
-    # attribútumnál (10.6).
+    # 3.3: a hányados metódus, így a maximumkiválasztás ciklusa ugyanúgy néz
+    # ki, mint egy attribútumnál (10.6).
     def ratio(self) -> float:
         return self.income / self.cost
 
@@ -42,8 +43,8 @@ def task_1() -> None:
 
 
 # ===== 2. feladat: pizzarendelés =====
-# Keresés függvényként: az első találatnál return, a ciklus után −1. A −1 ár nem lehet
-# valódi, ezért jelezheti, hogy nincs ilyen pizza.
+# Keresés függvényként: az első találatnál return, a ciklus után −1. A −1 ár
+# nem lehet valódi, ezért jelezheti, hogy nincs ilyen pizza.
 def price_of(name: str) -> int:
     for i in range(len(PIZZAS)):
         if PIZZAS[i] == name:

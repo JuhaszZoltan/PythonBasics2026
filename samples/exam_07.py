@@ -41,9 +41,9 @@ def read_positive(prompt: str) -> int:
     return number
 
 
-# A legnagyobb közös osztót a legegyszerűbb módon keressük: 1-től indulva minden közös
-# osztót megjegyzünk, a végén az utolsó, vagyis a legnagyobb marad meg. Gyorsabb módszer a
-# kiegészítők A.5 feladatában van.
+# A legnagyobb közös osztót a legegyszerűbb módon keressük: 1-től indulva
+# minden közös osztót megjegyzünk, a végén az utolsó, vagyis a legnagyobb marad
+# meg. Gyorsabb módszer a kiegészítők A.5 feladatában van.
 def greatest_common_divisor(a: int, b: int) -> int:
     result: int = 1
     for i in range(1, a + 1):
@@ -61,13 +61,14 @@ def task_2() -> None:
     if divisor == 1:
         print("A tört nem egyszerűsíthető.")
     else:
-        # Egész osztás: a / valós számot adna, és a kiírásban 7.0/2.0 jelenne meg.
+        # Egész osztás: a / valós számot adna, és a kiírásban 7.0/2.0 jelenne
+        # meg.
         numerator //= divisor
         denominator //= divisor
         print(f"Egyszerűsítve: {numerator}/{denominator}")
 
-    # A tört értékét az egyszerűsítés után vizsgáljuk, így a vegyes számban is az
-    # egyszerűsített tört áll.
+    # A tört értékét az egyszerűsítés után vizsgáljuk, így a vegyes számban is
+    # az egyszerűsített tört áll.
     whole: int = numerator // denominator
     rest: int = numerator % denominator
     if rest == 0:
