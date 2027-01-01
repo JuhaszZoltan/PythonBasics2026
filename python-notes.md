@@ -459,10 +459,26 @@ Helló, világ!
 >
 > A program azóta próba is. Ha lefut, akkor a szerkesztő és az értelmező is rendben van a gépeden.
 
+> **Jó tudni: miért gépeld be, ha másolni is lehet?**
+>
+> Másolni gyorsabb, de a jegyzet arra épít, hogy közben rutint szerzel a kódírásban, és azt a másolás nem adja meg. Gépelés közben minden jelet észreveszel: hol van idézőjel, zárójel, vessző. Néha el is rontasz valamit, és ezekből a hibákból tanulod meg olvasni a hibaüzeneteket.
+>
+> A mozdulatokat a kezed is megjegyzi, ugyanúgy, mint rajzolásnál vagy hangszeren: ez az izommemória. Eleinte lassú leszel, és sok jelet keresned kell a billentyűzeten. Ez mindenkinél így kezdődik. Később a gyakori sorok maguktól jönnek, és a figyelmed a feladatra marad.
+
+> **Jó tudni: a szerkesztő is ír helyetted**
+>
+> A kódot nem mindig balról jobbra írjuk, mint egy levelet, és a VS Code is besegít. Eleinte ez szokatlan, ezért tudd, mire számíts:
+>
+> - **A párokat bezárja.** Ha leírod a `(` vagy a `"` jelet, rögtön megjelenik mögötte a párja, a kurzor pedig a kettő között marad. Írd be a tartalmat, utána begépelheted a záró jelet is: a szerkesztő ilyenkor átlép a meglévőn, nem ír be még egyet.
+> - **Kétszer is ott lehet a záró jel.** Ha a nyilakkal, az **End** billentyűvel vagy az egérrel már a záró jel mögé léptél, ne gépeld be újra, mert megduplázódik. Ebből `SyntaxError` lesz, pedig te azt gépelted, ami a jegyzetben áll.
+> - **Neveket ajánl.** Néhány betű után lista nyílik; az **Enter** és a **Tab** beírja a kijelölt nevet, az **Esc** bezárja a listát.
+>
+> Sok programozó előbb a párt írja meg, `print("")`, és csak utána tölti ki: így nem marad le a záró jel. Próbáld ki te is. Bármelyik módszert választod, minden zárójel és idézőjel után nézz fel a képernyőre, és azt olvasd el, ami ott áll, ne azt, amit gépelni akartál.
+
 **Működés:**
 
 1. Hozd létre a `ch01` mappában a `hello.py` fájlt.
-2. Írd bele a fenti egy sort. Gépeld be, ne másold: a kezednek is tanulnia kell.
+2. Írd bele a fenti egy sort. Gépeld be, ne másold, és figyeld meg, mikor jelenik meg a záró zárójel és a záró idézőjel.
 3. Futtasd a programot.
 
 **Ellenőrizd:**
@@ -473,6 +489,7 @@ Helló, világ!
 | Átírod a szöveget a saját nevedre, és újra futtatod | a terminálban az új szöveg áll |
 | A `print` szót nagy `P`-vel írod, és futtatod | a program nem ír ki semmit, hibaüzenetet kapsz (`NameError`); javítsd vissza |
 | Kitörlöd a záró idézőjelet, és futtatod | hibaüzenetet kapsz (`SyntaxError`); javítsd vissza |
+| A sor végére még egy `)` jelet írsz, és futtatod | megint `SyntaxError`: a fölösleges jel ugyanúgy hiba, mint a hiányzó; javítsd vissza |
 
 **Továbbfejlesztési lehetőségek:**
 
@@ -536,6 +553,8 @@ Kelt: Budapest
 > | `;` | pontosvessző | AltGr + , |
 >
 > Az **AltGr** a szóköz jobb oldalán lévő billentyű. A számbillentyűzeten a `+`, `-`, `*`, `/` jelek kombináció nélkül is elérhetők.
+>
+> Amíg a jeleket keresed, a billentyűzetet nézed, és könnyű nem észrevenni, hogy a VS Code a záró jelet már beírta (1.2). Minden zárójel és idézőjel után nézz vissza a képernyőre.
 
 **Működés:**
 
@@ -691,7 +710,7 @@ print(5. vaj)
 >
 > | Hiba | Mit jelent? | Tipikus ok |
 > |---|---|---|
-> | `SyntaxError` | szintaktikai hiba (syntax error): a sor nem szabályos Python | hiányzó idézőjel, zárójel vagy vessző |
+> | `SyntaxError` | szintaktikai hiba (syntax error): a sor nem szabályos Python | hiányzó vagy fölösleges idézőjel, zárójel, vessző |
 > | `IndentationError` | hibás behúzás (indentation) | szóköz a sor elején, ahol nem kell |
 > | `NameError` | a Python nem ismeri ezt a nevet | elgépelt név, nagybetű kisbetű helyett, lemaradt idézőjel |
 > | `TypeError` | a művelet nem végezhető el ilyen típusú adatokkal | szöveg és szám összeadása |
