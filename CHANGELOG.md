@@ -6,11 +6,15 @@ A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását köve
 
 ### Szövegváltozás a lektorált részekben
 
+- 2.1: új „Jó tudni” doboz arról, hogy a minta kimenetben a `«…»` közötti választ futás közben, a terminálba kell begépelni, nem a kódba. Rövid emlékeztető ugyanerről: 2.2, 3.1, 4.2.
+- 2.2, Ellenőrizd: két új sor, az üres válasz (csak Enter) és a kérdésbe beleírt minta esete.
 - 11. fejezet bevezetője és 11.1: kiderül, hogy a `names.txt` fájlt itt az olvasó maga írja meg.
 - kiegészítők, B.8: a bináris keresés kódrészlete a teljes függvényt mutatja, a fejsorával együtt.
 
 ### Módosítva
 
+- A jegyzet eleje, „A minta kimenetek jelölései”: kiemelve, hogy a `«…»` közötti rész nem kerül bele a kódba.
+- 0.1, a Python nevének eredete: érthetőbb mondat.
 - 14.6: a betöltő kódrészlet a teljes `load_expenses()` függvényt mutatja, a fejsorával együtt.
 
 ## [1.1.0] – 2026-12-29

@@ -87,8 +87,10 @@ A fejezetek végén négy rövid rész áll: az **Összefoglalás** egy helyre g
 | Jelölés | Jelentés |
 |---|---|
 | sima szöveg | amit a program ír ki |
-| `«valami»` | amit **te** gépelsz be a billentyűzeten (a « » jeleket nem kell beírni) |
+| `«valami»` | amit **te** gépelsz be a terminálba, miközben a program fut; a végén Entert nyomsz |
 | `← megjegyzés` | magyarázat a mintához, nem része a kimenetnek |
+
+**Ami a `«…»` jelek között áll, az nem kerül bele a kódba.** Csak azt mutatja, mit válaszolhat a felhasználó a futó programnak. Magukat a `«` és `»` jeleket sehová nem kell beírni, a terminálba sem.
 
 A feladatokban szereplő nevek és adatok kitaláltak, és csak példák: a saját programodban nyugodtan használj másokat.
 
@@ -140,7 +142,7 @@ Ez a fejezet azoknak szól, akik még soha nem programoztak. Először néhány 
 
 > **Háttér: honnan kapta a nevét a Python?**
 >
-> Nem a kígyóról. Guido van Rossum holland programozó 1989 karácsonyán, amikor zárva volt az irodája, szabadidős munkaként kezdett új nyelvet írni. Rajongott a *Monty Python Repülő Cirkusza* című angol humoros sorozatért, a nyelvet pedig kissé tiszteletlen kedvében erről nevezte el. A kígyós logó később született.
+> Nem a kígyóról. Guido van Rossum holland programozó 1989 karácsonyán, amikor zárva volt az irodája, szabadidős munkaként kezdett új nyelvet írni. Rajongott a *Monty Python Repülő Cirkusza* című angol humoros sorozatért, és tréfás kedvében erről nevezte el a nyelvet. A kígyós logó később született.
 >
 > A nyelv első nyilvános változata 1991-ben jelent meg. Ma a világ egyik legtöbbet használt programozási nyelve: adatelemzéshez, webes alkalmazásokhoz, tudományos számításokhoz és oktatáshoz is ezt választják.
 
@@ -901,6 +903,17 @@ Szia, Boglárka!
 Vác szép hely. Üdv a tanfolyamon!
 ```
 
+> **Jó tudni: mi kerül a kódba, és mi a terminálba?**
+>
+> Ez az első program, amely választ vár tőled. A mintában a `«…»` jelek között az áll, amit **futás közben, a terminálba** gépelsz be:
+>
+> | A mintában | Ki írja? | Hová kerül? |
+> |---|---|---|
+> | `Hogy hívnak?` | a program | a kódodba, az `input()` zárójelei közé |
+> | `«Boglárka»` | te, a felhasználó szerepében | a terminálba, a kérdés után, a `« »` jelek nélkül; a végén Entert nyomsz |
+>
+> A kódban tehát sem a `Boglárka` szó, sem a `« »` jel nem szerepel. A válasz minden futtatáskor más lehet, éppen ezért kéri be a program. Ugyanez érvényes a jegyzet összes mintájára.
+
 > **Új elem: változó és értékadás**
 >
 > A **változó** (variable) egy névvel ellátott tároló a gép memóriájában: adatot teszel bele, és később a nevével hivatkozol rá.
@@ -975,6 +988,8 @@ Havi bruttó fizetés (Ft): «450000»
 Éves fizetés: 5400000 Ft
 ```
 
+*Emlékeztető: a `«450000»` a te válaszod. Ne a kódba írd, hanem a futó programnak, a terminálba, a `« »` jelek nélkül, majd nyomj Entert (2.1 feladat).*
+
 > **Új elem: típuskonverzió (`int()`)**
 >
 > Az `input()` mindig szöveget (`str`) ad vissza, akkor is, ha számjegyeket gépeltél be. Próbáld ki:
@@ -1033,6 +1048,8 @@ Havi bruttó fizetés (Ft): «450000»
 | `0` | `Éves fizetés: 0 Ft` |
 | `sok` | a program leáll: `ValueError: invalid literal for int()…` |
 | `450 000` (szóközzel) | ugyanúgy `ValueError` |
+| Szám nélkül, csak Entert nyomsz | `ValueError: invalid literal for int() with base 10: ''`. A két aposztróf között nincs semmi: üres szöveget kapott az `int()` |
+| A kérdésbe beleírod a mintabeli választ is: `"Havi bruttó fizetés (Ft): «450000» "` | a program kiírja, de ez csak a kérdés szövege: a választ ugyanúgy neked kell begépelned. Ha csak Entert nyomsz, az előző sor hibáját kapod |
 | Kitörlöd az `int( )` hívást, a type hint marad | a VS Code aláhúzza a sort: a változó `int`, de szöveget kapna |
 
 **Továbbfejlesztési lehetőségek:**
@@ -1592,6 +1609,8 @@ Egy másik futtatás:
 Külső hőmérséklet (°C): «5»
 Jó utat!
 ```
+
+*Emlékeztető: a `«…»` közötti választ futás közben, a terminálba gépeled be, nem a kódba (2.1 feladat).*
 
 > **Új elem: logikai érték és relációs operátorok**
 >
@@ -2487,6 +2506,8 @@ A négyzet oldala (cm): «4.5»
 Kerület: 18.00 cm
 Terület: 20.25 cm2
 ```
+
+*Emlékeztető: itt háromszor válaszolsz egymás után, mindig a terminálba. A kódban egyik szám sem szerepel (2.1 feladat).*
 
 > **Új elem: a hibás bemenet újrakérése**
 >
