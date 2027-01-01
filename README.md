@@ -2,7 +2,7 @@
 
 Jegyzet és feladatgyűjtemény az ágazati alapvizsga „Programozás Pythonban” feladatához. Teljesen kezdőknek szól: a 00. fejezet az alapfogalmakkal, a telepítéssel és az első beállításokkal indul, a 12. a vizsgára készít fel, a 13. és a 14. ráadás. Egy fejezet egy alkalom anyaga.
 
-**Verzió:** [1.1.0](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.1.0) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
+**Verzió:** [1.1.1](https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.1.1) (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
 
 Legfrissebb verzió: https://github.com/JuhaszZoltan/PythonBasics2026/releases/latest
 
@@ -100,14 +100,14 @@ Kell hozzá: Python 3, [pandoc](https://pandoc.org/), Node.js és [Playwright](h
 sh tools/build.sh
 ```
 
-Az eredmény a `python-notes.pdf` és a `python-appendices.pdf`, amelyeket a `.gitignore` kihagy a repóból. A kiadás letölthető fájljait a `sh tools/release.sh 1.1.0` parancs készíti el a `release` mappába.
+Az eredmény a `python-notes.pdf` és a `python-appendices.pdf`, amelyeket a `.gitignore` kihagy a repóból. A kiadás letölthető fájljait a `sh tools/release.sh 1.1.1` parancs készíti el a `release` mappába.
 
 A jegyzet ábráit a `tools/figures.py` állítja elő (`python tools/figures.py`, csak a standard library kell hozzá). A C függelék képei a feladatok programjaiból készültek a `tools/turtle_shot.py` szkripttel (Linux, képernyő nélkül: `python3-tk`, `xvfb` és Pillow kell hozzá). A használata a fájl elején olvasható.
 
 ## Verziószámozás
 
 - **1.0:** a jegyzet minden tervezett fejezete (00–14.) és minden függelék kész. Az egyes részek lektori állapotát a fenti táblázatok mutatják.
-- **1.N:** új fejezet, függelék, nagyobb bővítés vagy átszervezés; **1.N.P:** javítás.
+- **1.N:** új fejezet, függelék, nagyobb bővítés vagy átszervezés; **1.N.P:** javítás, pontosítás, rövid kiegészítés.
 - A korábbi **0.N** kiadásokban az N az elkészült fejezetek száma volt. (Az első kettő, a 0.1 és a 0.2 még más szabály szerint kapott számot.)
 
 A változások részletei a [CHANGELOG.md](CHANGELOG.md) fájlban vannak.

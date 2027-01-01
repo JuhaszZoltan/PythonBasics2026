@@ -2,7 +2,9 @@
 
 A formátum a [Keep a Changelog](https://keepachangelog.com/) ajánlását követi; a verziószámok jelentése a README „Verziószámozás” részében olvasható.
 
-## [Kiadatlan]
+## [1.1.1] – 2027-01-01
+
+Pontosítások és rövid kiegészítések, főként az első három fejezetben: miért érdemes begépelni a kódot, mit ír be magától a szerkesztő, és mi kerül a minta kimenetből a terminálba.
 
 ### Szövegváltozás a lektorált részekben
 
@@ -172,6 +174,7 @@ Az első változat.
 - Adatfájlok és kapott kódok a `data` mappában (UTF-8, pontosvesszővel tagolt, fejléc nélküli, kitalált adatok), leírásuk a `data/README.md` fájlban.
 - PDF-építés: `tools/build.sh` (pandoc és Chromium), a teknőcgrafikás képekhez `tools/turtle_shot.py`.
 
+[1.1.1]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.1.1
 [1.1.0]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.1.0
 [1.0.1]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.0.1
 [1.0.0]: https://github.com/JuhaszZoltan/PythonBasics2026/releases/tag/v1.0.0
