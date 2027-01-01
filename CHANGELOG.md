@@ -10,9 +10,10 @@ Pontosítások és rövid kiegészítések, főként az első három fejezetben:
 
 - 1.2: két új „Jó tudni” doboz: miért érdemes begépelni a kódot, és mit ír be magától a szerkesztő (záró zárójel és idézőjel, felajánlott nevek). A Működés 2. lépése és az Ellenőrizd egy új sora ehhez igazodik.
 - 1.3: emlékeztető a billentyűzet táblázata alatt: a záró jelet a VS Code már beírhatta.
-- 1.5: a `SyntaxError` tipikus okai között a fölösleges jel is szerepel.
-- 2.1: új „Jó tudni” doboz arról, hogy a minta kimenetben a `«…»` közötti választ futás közben, a terminálba kell begépelni, nem a kódba. Rövid emlékeztető ugyanerről: 2.2, 3.1, 4.2.
+- 1.5: a `SyntaxError` tipikus okai között a fölösleges jel is szerepel. A Működés 1. lépése és az 1. fejezet 6. gyakorló feladata jelzi, hogy a hibás program begépelésekor ki kell törölni, amit a szerkesztő hozzátesz.
+- 2.1: új „Jó tudni” doboz arról, hogy a minta kimenetben a `«…»` közötti választ futás közben, a terminálba kell begépelni, nem a kódba. Rövid emlékeztető ugyanerről: 2.2, 3.1, 4.2. A változó példája előtt egy mondat jelzi, hogy ott még a kódban áll az érték.
 - 2.2, Ellenőrizd: két új sor, az üres válasz (csak Enter) és a kérdésbe beleírt minta esete.
+- 3.3: a minta és az Ellenőrizd táblázat a 2026-os évvel készült.
 - 11. fejezet bevezetője és 11.1: kiderül, hogy a `names.txt` fájlt itt az olvasó maga írja meg.
 - kiegészítők, B.8: a bináris keresés kódrészlete a teljes függvényt mutatja, a fejsorával együtt.
 

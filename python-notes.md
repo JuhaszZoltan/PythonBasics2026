@@ -87,7 +87,7 @@ A fejezetek végén négy rövid rész áll: az **Összefoglalás** egy helyre g
 | Jelölés | Jelentés |
 |---|---|
 | sima szöveg | amit a program ír ki |
-| `«valami»` | amit **te** gépelsz be a terminálba, miközben a program fut; a végén Entert nyomsz |
+| `«valami»` | amit **te** gépelsz be a terminálba, legtöbbször egy futó program kérdésére; a végén Entert nyomsz |
 | `← megjegyzés` | magyarázat a mintához, nem része a kimenetnek |
 
 **Ami a `«…»` jelek között áll, az nem kerül bele a kódba.** Csak azt mutatja, mit válaszolhat a felhasználó a futó programnak. Magukat a `«` és `»` jeleket sehová nem kell beírni, a terminálba sem.
@@ -471,7 +471,7 @@ Helló, világ!
 >
 > - **A párokat bezárja.** Ha leírod a `(` vagy a `"` jelet, rögtön megjelenik mögötte a párja, a kurzor pedig a kettő között marad. Írd be a tartalmat, utána begépelheted a záró jelet is: a szerkesztő ilyenkor átlép a meglévőn, nem ír be még egyet.
 > - **Kétszer is ott lehet a záró jel.** Ha a nyilakkal, az **End** billentyűvel vagy az egérrel már a záró jel mögé léptél, ne gépeld be újra, mert megduplázódik. Ebből `SyntaxError` lesz, pedig te azt gépelted, ami a jegyzetben áll.
-> - **Neveket ajánl.** Néhány betű után lista nyílik; az **Enter** és a **Tab** beírja a kijelölt nevet, az **Esc** bezárja a listát.
+> - **Neveket ajánl.** Néhány betű után lista nyílik; az **Enter** és a **Tab** beírja a kijelölt nevet, az **Esc** bezárja a listát. Ha új sort szeretnél kezdeni, de a lista nyitva van, előbb nyomj **Esc**-et.
 >
 > Sok programozó előbb a párt írja meg, `print("")`, és csak utána tölti ki: így nem marad le a záró jel. Próbáld ki te is. Bármelyik módszert választod, minden zárójel és idézőjel után nézz fel a képernyőre, és azt olvasd el, ami ott áll, ne azt, amit gépelni akartál.
 
@@ -727,7 +727,7 @@ print(5. vaj)
 
 **Működés:**
 
-1. Gépeld be a hibás programot, és futtasd.
+1. Gépeld be a hibás programot. A VS Code közben beírja a hiányzó záró jeleket (1.2), és a 7. sort is beljebb kezdi: ezeket most töröld ki. Akkor jó, ha a programod betűre olyan, mint a fenti. Ezután futtasd.
 2. Olvasd el a hibaüzenet utolsó sorát és a sor számát. Javítsd ki a hibát, és futtasd újra.
 3. Ismételd, amíg a program hibaüzenet nélkül le nem fut. Jegyezd fel megjegyzésként a program végére, melyik sorban mi volt a hiba.
 
@@ -882,7 +882,7 @@ print(9 / 3)
    ```
 
    Ha a két sor jól jelenik meg, de mellettük egy `SyntaxWarning: invalid escape sequence` figyelmeztetést is látsz, akkor a `\` jelet csak egyszer írtad le. Ez itt véletlenül működik; egy `C:\new` nevű mappánál a `\n` már új sort kezdene.
-6. **Javítsd ki!** Az alábbi program négy hibát tartalmaz. Javítás után az első sora ez legyen: `Összesen: 12 alma`
+6. **Javítsd ki!** Az alábbi program négy hibát tartalmaz. Gépeld be betűre így, és töröld ki, amit a szerkesztő hozzátesz. Javítás után az első sora ez legyen: `Összesen: 12 alma`
 
    ```python
    # Almák összeszámolása
@@ -928,7 +928,7 @@ Vác szép hely. Üdv a tanfolyamon!
 >
 > | A mintában | Ki írja? | Hová kerül? |
 > |---|---|---|
-> | `Hogy hívnak?` | a program | a kódodba, az `input()` zárójelei közé |
+> | `Hogy hívnak?` | a program | a kódodba, az `input()` zárójelei közé (ezt mindjárt megtanulod) |
 > | `«Boglárka»` | te, a felhasználó szerepében | a terminálba, a kérdés után, a `« »` jelek nélkül; a végén Entert nyomsz |
 >
 > A kódban tehát sem a `Boglárka` szó, sem a `« »` jel nem szerepel. A válasz minden futtatáskor más lehet, éppen ezért kéri be a program. Ugyanez érvényes a jegyzet összes mintájára.
@@ -936,6 +936,8 @@ Vác szép hely. Üdv a tanfolyamon!
 > **Új elem: változó és értékadás**
 >
 > A **változó** (variable) egy névvel ellátott tároló a gép memóriájában: adatot teszel bele, és később a nevével hivatkozol rá.
+>
+> Ebben a kis példában még mi írjuk be az értéket a kódba. A feladatban majd a felhasználó adja meg, az `input()` segítségével (lásd lejjebb).
 >
 > ```python
 > name = "Boglárka"
@@ -1792,7 +1794,7 @@ Hibás adat: a születési év csak 2026 előtti lehet.
 
 **Működés:**
 
-1. Új fájl: `age.py`. Az aktuális év legyen konstans.
+1. Új fájl: `age.py`. Az aktuális év legyen konstans. A minta és az Ellenőrizd táblázat 2026-tal készült: ha ugyanezeket az eredményeket szeretnéd látni, te is ezt írd be.
 2. Kérd be a születési évet egész számként.
 3. Az `is_valid` változóba tedd el, hogy a születési év korábbi-e az aktuálisnál. Aki idén született, annak még nincs betöltött életéve, ezért az idei évet sem fogadjuk el.
 4. Ha az adat érvényes, számold ki és írd ki az életkort. Különben írj ki hibaüzenetet; az évszámot a konstansból vedd.
